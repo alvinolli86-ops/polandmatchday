@@ -215,6 +215,21 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Académico de Viseu": {
+  "league": "Primeira Liga",
+  "venue": "Estádio do Fontelo",
+  "source": "manual (hand-compiled, verify)",
+  "city": "Viseu",
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Porto Airport",
+    "city": "Porto",
+    "km": 95
+   }
+  ],
+  "note": "approx straight-line km, hand-compiled"
+ },
  "Ajax": {
   "league": "Eredivisie",
   "venue": "Johan Cruijff ArenA",
@@ -302,6 +317,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Arsenal": {
+  "league": "Premier League",
+  "venue": "Emirates Stadium",
+  "wikidata": "Q9617",
+  "wikidata_name": "Arsenal F.C.",
+  "stadium_wikidata": "Emirates Stadium",
+  "lat": 51.555,
+  "lon": -0.108333333,
+  "nearest_airports": [
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 13
+   },
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 26
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 40
+   },
+   {
+    "iata": "STN",
+    "name": "London Stansted Airport",
+    "city": "London, Essex",
+    "km": 44
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Aston Villa": {
   "league": "Premier League",
   "venue": "Villa Park",
@@ -370,6 +421,42 @@
     "name": "Bodensee Airport Friedrichshafen",
     "city": "Friedrichshafen",
     "km": 125
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Austria Lustenau": {
+  "league": "Austrian Bundesliga",
+  "venue": "Sun Minimeal Arena",
+  "wikidata": "Q696507",
+  "wikidata_name": "SC Austria Lustenau",
+  "stadium_wikidata": "Reichshofstadion",
+  "lat": 47.4211,
+  "lon": 9.65278,
+  "nearest_airports": [
+   {
+    "iata": "ACH",
+    "name": "Sankt Gallen Altenrhein Airport",
+    "city": "St. Gallen",
+    "km": 10
+   },
+   {
+    "iata": "FDH",
+    "name": "Bodensee Airport Friedrichshafen",
+    "city": "Friedrichshafen",
+    "km": 30
+   },
+   {
+    "iata": "FMM",
+    "name": "Memmingen Allgau Airport",
+    "city": "Memmingen",
+    "km": 77
+   },
+   {
+    "iata": "ZRH",
+    "name": "Zürich Airport",
+    "city": "Zurich",
+    "km": 83
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -508,6 +595,42 @@
     "name": "Portimão Airport",
     "city": "Portimão",
     "km": 186
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Blackburn Rovers": {
+  "league": "Championship",
+  "venue": "Ewood Park",
+  "wikidata": "Q19446",
+  "wikidata_name": "Blackburn Rovers F.C.",
+  "stadium_wikidata": "Ewood Park",
+  "lat": 53.728611111,
+  "lon": -2.489166666,
+  "nearest_airports": [
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 44
+   },
+   {
+    "iata": "LPL",
+    "name": "Liverpool John Lennon Airport",
+    "city": "Liverpool",
+    "km": 50
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 57
+   },
+   {
+    "iata": "MME",
+    "name": "Teesside International Airport",
+    "city": "Darlington, Durham",
+    "km": 111
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -692,6 +815,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Brighton and Hove Albion": {
+  "league": "Premier League",
+  "venue": "American Express Stadium",
+  "wikidata": "Q19453",
+  "wikidata_name": "Brighton & Hove Albion F.C.",
+  "stadium_wikidata": "Brighton Community Stadium",
+  "lat": 50.861822222,
+  "lon": -0.083277777,
+  "nearest_airports": [
+   {
+    "iata": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "London",
+    "km": 33
+   },
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 72
+   },
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 73
+   },
+   {
+    "iata": "SOU",
+    "name": "Southampton Airport",
+    "city": "Southampton",
+    "km": 90
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Bristol City": {
   "league": "Championship",
   "venue": "Ashton Gate",
@@ -796,36 +955,6 @@
     "name": "Teesside International Airport",
     "city": "Darlington, Durham",
     "km": 96
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
- "Cagliari": {
-  "league": "Serie A",
-  "venue": "Unipol Domus",
-  "wikidata": "Q1900",
-  "wikidata_name": "Cagliari Calcio",
-  "stadium_wikidata": "Unipol Domus",
-  "lat": 39.199694444,
-  "lon": 9.137416666,
-  "nearest_airports": [
-   {
-    "iata": "CAG",
-    "name": "Cagliari Elmas Airport",
-    "city": "Cagliari",
-    "km": 9
-   },
-   {
-    "iata": "AHO",
-    "name": "Alghero-Fertilia Airport",
-    "city": "Alghero",
-    "km": 175
-   },
-   {
-    "iata": "OLB",
-    "name": "Olbia Costa Smeralda Airport",
-    "city": "Olbia (SS)",
-    "km": 192
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -989,6 +1118,78 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Coventry City": {
+  "league": "Premier League",
+  "venue": "The Coventry Building Society Arena",
+  "wikidata": "Q19580",
+  "wikidata_name": "Coventry City F.C.",
+  "stadium_wikidata": "Coventry Building Society Arena",
+  "lat": 52.448056,
+  "lon": -1.495556,
+  "nearest_airports": [
+   {
+    "iata": "BHX",
+    "name": "Birmingham Airport",
+    "city": "Birmingham, West Midlands",
+    "km": 17
+   },
+   {
+    "iata": "EMA",
+    "name": "East Midlands Airport",
+    "city": "Nottingham, Leicestershire",
+    "km": 44
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 100
+   },
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 113
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Crystal Palace": {
+  "league": "Premier League",
+  "venue": "Selhurst Park",
+  "wikidata": "Q19467",
+  "wikidata_name": "Crystal Palace F.C.",
+  "stadium_wikidata": "Selhurst Park",
+  "lat": 51.398333333,
+  "lon": -0.085555555,
+  "nearest_airports": [
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 15
+   },
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 27
+   },
+   {
+    "iata": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "London",
+    "km": 29
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 56
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Darmstadt": {
   "league": "2. Bundesliga",
   "venue": "Merck-Stadion am Böllenfalltor",
@@ -1051,6 +1252,42 @@
     "name": "Aberdeen International Airport",
     "city": "Aberdeen",
     "km": 94
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 113
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Dundee United": {
+  "league": "Scottish Premiership",
+  "venue": "Tannadice Park",
+  "wikidata": "Q192873",
+  "wikidata_name": "Dundee United F.C.",
+  "stadium_wikidata": "Tannadice Park",
+  "lat": 56.474703,
+  "lon": -2.968961,
+  "nearest_airports": [
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 4
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 63
+   },
+   {
+    "iata": "ABZ",
+    "name": "Aberdeen International Airport",
+    "city": "Aberdeen",
+    "km": 93
    },
    {
     "iata": "GLA",
@@ -1337,6 +1574,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Falkirk": {
+  "league": "Scottish Premiership",
+  "venue": "Falkirk Community Stadium",
+  "wikidata": "Q219241",
+  "wikidata_name": "Falkirk F.C.",
+  "stadium_wikidata": "Brockville Park",
+  "lat": 56.003442,
+  "lon": -3.789306,
+  "nearest_airports": [
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 27
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 43
+   },
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 69
+   },
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 74
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Famalicao": {
   "league": "Primeira Liga",
   "venue": "Estádio Municipal 22 de Junho",
@@ -1517,6 +1790,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Fulham": {
+  "league": "Premier League",
+  "venue": "Craven Cottage",
+  "wikidata": "Q18708",
+  "wikidata_name": "Fulham F.C.",
+  "stadium_wikidata": "Craven Cottage",
+  "lat": 51.475,
+  "lon": -0.221666666,
+  "nearest_airports": [
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 17
+   },
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 19
+   },
+   {
+    "iata": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "London",
+    "km": 36
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 46
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Genoa": {
   "league": "Serie A",
   "venue": "Stadio Luigi Ferraris",
@@ -1549,6 +1858,42 @@
     "name": "Milano Linate Airport",
     "city": "Segrate (MI)",
     "km": 117
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Gil Vicente": {
+  "league": "Primeira Liga",
+  "venue": "Estádio Cidade de Barcelos",
+  "wikidata": "Q926438",
+  "wikidata_name": "Gil Vicente F.C.",
+  "stadium_wikidata": "Estádio Cidade de Barcelos",
+  "lat": 41.551111111,
+  "lon": -8.622777777,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 34
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 76
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 81
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 110
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1589,6 +1934,78 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Grazer AK": {
+  "league": "Austrian Bundesliga",
+  "venue": "Merkur Arena Graz",
+  "wikidata": "Q659780",
+  "wikidata_name": "Grazer AK",
+  "stadium_wikidata": "Merkur Arena",
+  "lat": 47.046111,
+  "lon": 15.454444,
+  "nearest_airports": [
+   {
+    "iata": "GRZ",
+    "name": "Graz Airport",
+    "city": "Feldkirchen bei Graz",
+    "km": 6
+   },
+   {
+    "iata": "MBX",
+    "name": "Maribor Edvard Rusjan Airport",
+    "city": "Maribor",
+    "km": 65
+   },
+   {
+    "iata": "KLU",
+    "name": "Klagenfurt Airport",
+    "city": "Klagenfurt am Wörthersee",
+    "km": 96
+   },
+   {
+    "iata": "LJU",
+    "name": "Ljubljana Jože Pučnik Airport",
+    "city": "Zgornji Brnik",
+    "km": 119
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Groningen": {
+  "league": "Eredivisie",
+  "venue": "Euroborg",
+  "wikidata": "Q24711",
+  "wikidata_name": "FC Groningen",
+  "stadium_wikidata": "Euroborg",
+  "lat": 53.206111111,
+  "lon": 6.591388888,
+  "nearest_airports": [
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 10
+   },
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 140
+   },
+   {
+    "iata": "BRE",
+    "name": "Bremen Airport",
+    "city": "Bremen",
+    "km": 148
+   },
+   {
+    "iata": "FCN",
+    "name": "Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase",
+    "city": "Wurster Nordseeküste",
+    "km": 150
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Hannover 96": {
   "league": "2. Bundesliga",
   "venue": "Heinz-von-Heiden-Arena",
@@ -1621,6 +2038,42 @@
     "name": "Paderborn Lippstadt Airport",
     "city": "Büren",
     "km": 113
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Heart of Midlothian": {
+  "league": "Scottish Premiership",
+  "venue": "Tynecastle Park",
+  "wikidata": "Q202093",
+  "wikidata_name": "Heart of Midlothian F.C.",
+  "stadium_wikidata": "Tynecastle Park",
+  "lat": 55.939055555,
+  "lon": -3.232444444,
+  "nearest_airports": [
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 9
+   },
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 59
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 75
+   },
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 97
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1693,6 +2146,78 @@
     "name": "Glasgow Prestwick Airport",
     "city": "Prestwick, South Ayrshire",
     "km": 102
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Hull City": {
+  "league": "Premier League",
+  "venue": "The MKM Stadium",
+  "wikidata": "Q19477",
+  "wikidata_name": "Hull City A.F.C.",
+  "stadium_wikidata": "MKM Stadium",
+  "lat": 53.746111111,
+  "lon": -0.367777777,
+  "nearest_airports": [
+   {
+    "iata": "HUY",
+    "name": "Humberside Airport",
+    "city": "Grimsby, Lincolnshire",
+    "km": 19
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 86
+   },
+   {
+    "iata": "MME",
+    "name": "Teesside International Airport",
+    "city": "Darlington, Durham",
+    "km": 109
+   },
+   {
+    "iata": "EMA",
+    "name": "East Midlands Airport",
+    "city": "Nottingham, Leicestershire",
+    "km": 120
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Ipswich Town": {
+  "league": "Premier League",
+  "venue": "Portman Road",
+  "wikidata": "Q9653",
+  "wikidata_name": "Ipswich Town F.C.",
+  "stadium_wikidata": "Portman Road",
+  "lat": 52.055,
+  "lon": 1.145277777,
+  "nearest_airports": [
+   {
+    "iata": "SEN",
+    "name": "London Southend Airport",
+    "city": "Southend-on-Sea, Essex",
+    "km": 62
+   },
+   {
+    "iata": "STN",
+    "name": "London Stansted Airport",
+    "city": "London, Essex",
+    "km": 65
+   },
+   {
+    "iata": "NWI",
+    "name": "Norwich Airport",
+    "city": "Norwich, Norfolk",
+    "km": 70
+   },
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 97
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1805,6 +2330,78 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Kilmarnock": {
+  "league": "Scottish Premiership",
+  "venue": "Rugby Park",
+  "wikidata": "Q210961",
+  "wikidata_name": "Kilmarnock F.C.",
+  "stadium_wikidata": "Rugby Park",
+  "lat": 55.604225,
+  "lon": -4.508122,
+  "nearest_airports": [
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 12
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 30
+   },
+   {
+    "iata": "CAL",
+    "name": "Campbeltown Airport",
+    "city": "Campbeltown",
+    "km": 76
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 81
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "LASK": {
+  "league": "Austrian Bundesliga",
+  "venue": "Raiffeisen Arena Linz",
+  "wikidata": "Q392310",
+  "wikidata_name": "LASK Linz",
+  "stadium_wikidata": "Linzer Stadion",
+  "lat": 48.293333,
+  "lon": 14.276389,
+  "nearest_airports": [
+   {
+    "iata": "LNZ",
+    "name": "Linz-Hörsching Airport",
+    "city": "Linz",
+    "km": 9
+   },
+   {
+    "iata": "JCL",
+    "name": "České Budějovice South Bohemian Airport",
+    "city": "České Budějovice",
+    "km": 74
+   },
+   {
+    "iata": "SZG",
+    "name": "Salzburg Airport",
+    "city": "Salzburg",
+    "km": 110
+   },
+   {
+    "iata": "GRZ",
+    "name": "Graz Airport",
+    "city": "Feldkirchen bei Graz",
+    "km": 169
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Lausanne-Sport": {
   "league": "Swiss Super League",
   "venue": "Stade de la Tuilière",
@@ -1873,42 +2470,6 @@
     "name": "Abruzzo Airport",
     "city": "Pescara",
     "km": 153
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
- "Lecce": {
-  "league": "Serie A",
-  "venue": "Stadio Via del mare",
-  "wikidata": "Q13391",
-  "wikidata_name": "US Lecce",
-  "stadium_wikidata": "Stadio Via del Mare",
-  "lat": 40.365278,
-  "lon": 18.208889,
-  "nearest_airports": [
-   {
-    "iata": "BDS",
-    "name": "Brindisi Airport",
-    "city": "Brindisi",
-    "km": 39
-   },
-   {
-    "iata": "BRI",
-    "name": "Bari Karol Wojtyła International Airport",
-    "city": "Bari",
-    "km": 149
-   },
-   {
-    "iata": "CFU",
-    "name": "Corfu Ioannis Kapodistrias International Airport",
-    "city": "Kerkyra (Corfu)",
-    "km": 168
-   },
-   {
-    "iata": "TIA",
-    "name": "Tirana International Airport Mother Teresa",
-    "city": "Rinas",
-    "km": 173
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2021,6 +2582,186 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Lincoln City": {
+  "league": "Championship",
+  "venue": "LNER Stadium",
+  "wikidata": "Q18519",
+  "wikidata_name": "Lincoln City F.C.",
+  "stadium_wikidata": "Sincil Bank",
+  "lat": 53.218289,
+  "lon": -0.540811,
+  "nearest_airports": [
+   {
+    "iata": "HUY",
+    "name": "Humberside Airport",
+    "city": "Grimsby, Lincolnshire",
+    "km": 42
+   },
+   {
+    "iata": "EMA",
+    "name": "East Midlands Airport",
+    "city": "Nottingham, Leicestershire",
+    "km": 68
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 103
+   },
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 116
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Liverpool": {
+  "league": "Premier League",
+  "venue": "Anfield",
+  "wikidata": "Q1130849",
+  "wikidata_name": "Liverpool F.C.",
+  "stadium_wikidata": "Anfield",
+  "lat": 53.430833333,
+  "lon": -2.960833333,
+  "nearest_airports": [
+   {
+    "iata": "LPL",
+    "name": "Liverpool John Lennon Airport",
+    "city": "Liverpool",
+    "km": 13
+   },
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 46
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 98
+   },
+   {
+    "iata": "EMA",
+    "name": "East Midlands Airport",
+    "city": "Nottingham, Leicestershire",
+    "km": 128
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Lugano": {
+  "league": "Swiss Super League",
+  "venue": "AIL Arena",
+  "wikidata": "Q633521",
+  "wikidata_name": "FC Lugano",
+  "stadium_wikidata": "AIL Arena",
+  "lat": 46.0230878,
+  "lon": 8.9601204,
+  "nearest_airports": [
+   {
+    "iata": "LUG",
+    "name": "Lugano Airport",
+    "city": "Agno",
+    "km": 4
+   },
+   {
+    "iata": "MXP",
+    "name": "Milan Malpensa International Airport",
+    "city": "Ferno (VA)",
+    "km": 47
+   },
+   {
+    "iata": "LIN",
+    "name": "Milano Linate Airport",
+    "city": "Segrate (MI)",
+    "km": 69
+   },
+   {
+    "iata": "BGY",
+    "name": "Il Caravaggio International Airport",
+    "city": "Orio al Serio (BG)",
+    "km": 70
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Luzern": {
+  "league": "Swiss Super League",
+  "venue": "Thermoplan Arena",
+  "wikidata": "Q223262",
+  "wikidata_name": "FC Luzern",
+  "stadium_wikidata": "thermoplan arena",
+  "lat": 47.033264,
+  "lon": 8.305187,
+  "nearest_airports": [
+   {
+    "iata": "ZRH",
+    "name": "Zürich Airport",
+    "city": "Zurich",
+    "km": 51
+   },
+   {
+    "iata": "BRN",
+    "name": "Bern Airport",
+    "city": "Bern",
+    "km": 63
+   },
+   {
+    "iata": "BSL",
+    "name": "EuroAirport Basel–Mulhouse–Freiburg",
+    "city": "Bâle / Mulhouse",
+    "km": 86
+   },
+   {
+    "iata": "ACH",
+    "name": "Sankt Gallen Altenrhein Airport",
+    "city": "St. Gallen",
+    "km": 107
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Manchester City": {
+  "league": "Premier League",
+  "venue": "Etihad Stadium",
+  "wikidata": "Q50602",
+  "wikidata_name": "Manchester City F.C.",
+  "stadium_wikidata": "Etihad Stadium",
+  "lat": 53.483055555,
+  "lon": -2.200277777,
+  "nearest_airports": [
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 16
+   },
+   {
+    "iata": "LPL",
+    "name": "Liverpool John Lennon Airport",
+    "city": "Liverpool",
+    "km": 46
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 55
+   },
+   {
+    "iata": "EMA",
+    "name": "East Midlands Airport",
+    "city": "Nottingham, Leicestershire",
+    "km": 93
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Manchester United": {
   "league": "Premier League",
   "venue": "Old Trafford",
@@ -2089,6 +2830,30 @@
     "name": "Nîmes-Arles-Camargue Airport",
     "city": "Nîmes/Garons",
     "km": 96
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Marítimo": {
+  "league": "Primeira Liga",
+  "venue": "Estádio do Marítimo",
+  "wikidata": "Q216503",
+  "wikidata_name": "C.S. Marítimo",
+  "stadium_wikidata": "Estádio do Marítimo",
+  "lat": 32.645561,
+  "lon": -16.928331,
+  "nearest_airports": [
+   {
+    "iata": "FNC",
+    "name": "Cristiano Ronaldo International Airport",
+    "city": "Funchal",
+    "km": 16
+   },
+   {
+    "iata": "PXO",
+    "name": "Porto Santo Airport",
+    "city": "Vila Baleira",
+    "km": 72
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2197,6 +2962,42 @@
     "name": "Lugano Airport",
     "city": "Agno",
     "km": 56
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Moreirense": {
+  "league": "Primeira Liga",
+  "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+  "wikidata": "Q1346314",
+  "wikidata_name": "Moreirense F.C.",
+  "stadium_wikidata": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+  "lat": 41.378089,
+  "lon": -8.354761,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 31
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 54
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 82
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 98
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2441,38 +3242,74 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
- "Odense BK": {
-  "league": "Danish Superliga",
-  "venue": "Nature Energy Park",
-  "wikidata": "Q211912",
-  "wikidata_name": "Odense Boldklub",
-  "stadium_wikidata": "Odense Stadium",
-  "lat": 55.397771,
-  "lon": 10.350055,
+ "PEC Zwolle": {
+  "league": "Eredivisie",
+  "venue": "MAC³PARK Stadion",
+  "wikidata": "Q269151",
+  "wikidata_name": "PEC Zwolle",
+  "stadium_wikidata": "MAC³PARK stadion",
+  "lat": 52.517292,
+  "lon": 6.121911,
   "nearest_airports": [
    {
-    "iata": "ODE",
-    "name": "Odense Hans Christian Andersen Airport",
-    "city": "Odense",
-    "km": 9
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 74
    },
    {
-    "iata": "SGD",
-    "name": "Sønderborg Airport",
-    "city": "Sønderborg",
-    "km": 60
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 95
    },
    {
-    "iata": "BLL",
-    "name": "Billund Airport",
-    "city": "Billund",
-    "km": 84
-   },
-   {
-    "iata": "AAR",
-    "name": "Aarhus Airport",
-    "city": "Aarhus",
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
     "km": 102
+   },
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 115
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "PSV Eindhoven": {
+  "league": "Eredivisie",
+  "venue": "Philips Stadion",
+  "wikidata": "Q11938",
+  "wikidata_name": "PSV Eindhoven",
+  "stadium_wikidata": "Philips Stadion",
+  "lat": 51.4417,
+  "lon": 5.4674,
+  "nearest_airports": [
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 7
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 50
+   },
+   {
+    "iata": "MST",
+    "name": "Maastricht Aachen Airport",
+    "city": "Maastricht",
+    "km": 63
+   },
+   {
+    "iata": "ANR",
+    "name": "Antwerp International Airport (Deurne)",
+    "city": "Antwerp",
+    "km": 75
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2513,6 +3350,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Porto": {
+  "league": "Primeira Liga",
+  "venue": "Estádio do Dragão",
+  "wikidata": "Q128446",
+  "wikidata_name": "FC Porto",
+  "stadium_wikidata": "Estádio do Dragão",
+  "lat": 41.161758,
+  "lon": -8.583933,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 13
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 73
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 76
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 119
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Portsmouth": {
   "league": "Championship",
   "venue": "Fratton Park",
@@ -2545,6 +3418,78 @@
     "name": "London Heathrow Airport",
     "city": "London",
     "km": 86
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Preston North End": {
+  "league": "Championship",
+  "venue": "Deepdale",
+  "wikidata": "Q19612",
+  "wikidata_name": "Preston North End F.C.",
+  "stadium_wikidata": "Deepdale",
+  "lat": 53.772222222,
+  "lon": -2.688055555,
+  "nearest_airports": [
+   {
+    "iata": "LPL",
+    "name": "Liverpool John Lennon Airport",
+    "city": "Liverpool",
+    "km": 50
+   },
+   {
+    "iata": "MAN",
+    "name": "Manchester Airport",
+    "city": "Manchester, Greater Manchester",
+    "km": 54
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 68
+   },
+   {
+    "iata": "MME",
+    "name": "Teesside International Airport",
+    "city": "Darlington, Durham",
+    "km": 116
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Queens Park Rangers": {
+  "league": "Championship",
+  "venue": "MATRADE Loftus Road",
+  "wikidata": "Q18723",
+  "wikidata_name": "Queens Park Rangers F.C.",
+  "stadium_wikidata": "Kiyan Prince Foundation Stadium",
+  "lat": 51.509166666,
+  "lon": -0.232222222,
+  "nearest_airports": [
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 16
+   },
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 20
+   },
+   {
+    "iata": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "London",
+    "km": 40
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 42
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2617,6 +3562,42 @@
     "name": "Graz Airport",
     "city": "Feldkirchen bei Graz",
     "km": 148
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Red Bull Salzburg": {
+  "league": "Austrian Bundesliga",
+  "venue": "Red Bull Arena Salzburg",
+  "wikidata": "Q994811",
+  "wikidata_name": "FC Red Bull Salzburg",
+  "stadium_wikidata": "Red Bull Arena",
+  "lat": 47.81625,
+  "lon": 12.998222222,
+  "nearest_airports": [
+   {
+    "iata": "SZG",
+    "name": "Salzburg Airport",
+    "city": "Salzburg",
+    "km": 3
+   },
+   {
+    "iata": "LNZ",
+    "name": "Linz-Hörsching Airport",
+    "city": "Linz",
+    "km": 100
+   },
+   {
+    "iata": "MUC",
+    "name": "Munich Airport",
+    "city": "Munich",
+    "km": 108
+   },
+   {
+    "iata": "INN",
+    "name": "Innsbruck Airport",
+    "city": "Innsbruck",
+    "km": 139
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2858,6 +3839,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Sion": {
+  "league": "Swiss Super League",
+  "venue": "Stade de Tourbillon",
+  "wikidata": "Q321061",
+  "wikidata_name": "FC Sion",
+  "stadium_wikidata": "Stade de Tourbillon",
+  "lat": 46.233333,
+  "lon": 7.376389,
+  "nearest_airports": [
+   {
+    "iata": "BRN",
+    "name": "Bern Airport",
+    "city": "Bern",
+    "km": 76
+   },
+   {
+    "iata": "GVA",
+    "name": "Geneva International Airport",
+    "city": "Geneva",
+    "km": 97
+   },
+   {
+    "iata": "NCY",
+    "name": "Annecy Meythet airport",
+    "city": "Annecy",
+    "km": 104
+   },
+   {
+    "iata": "TRN",
+    "name": "Turin Airport",
+    "city": "Caselle Torinese (TO)",
+    "km": 117
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Sparta Rotterdam": {
   "league": "Eredivisie",
   "venue": "Spartastadion",
@@ -2920,6 +3937,42 @@
     "name": "Portimão Airport",
     "city": "Portimão",
     "km": 186
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "St Johnstone": {
+  "league": "Scottish Premiership",
+  "venue": "McDiarmid Park",
+  "wikidata": "Q268776",
+  "wikidata_name": "St Johnstone F.C.",
+  "stadium_wikidata": "McDiarmid Park",
+  "lat": 56.409686,
+  "lon": -3.476928,
+  "nearest_airports": [
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 28
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 52
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 84
+   },
+   {
+    "iata": "ABZ",
+    "name": "Aberdeen International Airport",
+    "city": "Aberdeen",
+    "km": 118
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -3140,6 +4193,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Sunderland": {
+  "league": "Premier League",
+  "venue": "Stadium of Light",
+  "wikidata": "Q18739",
+  "wikidata_name": "Sunderland A.F.C.",
+  "stadium_wikidata": "Stadium of Light",
+  "lat": 54.914429068,
+  "lon": -1.388172971,
+  "nearest_airports": [
+   {
+    "iata": "NCL",
+    "name": "Newcastle International Airport",
+    "city": "Newcastle upon Tyne, Tyne and Wear",
+    "km": 24
+   },
+   {
+    "iata": "MME",
+    "name": "Teesside International Airport",
+    "city": "Darlington, Durham",
+    "km": 45
+   },
+   {
+    "iata": "LBA",
+    "name": "Leeds Bradford Airport",
+    "city": "Leeds, West Yorkshire",
+    "km": 118
+   },
+   {
+    "iata": "HUY",
+    "name": "Humberside Airport",
+    "city": "Grimsby, Lincolnshire",
+    "km": 163
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "TSV Hartberg": {
   "league": "Austrian Bundesliga",
   "venue": "Profertil Arena Hartberg",
@@ -3356,6 +4445,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Twente": {
+  "league": "Eredivisie",
+  "venue": "De Grolsch Veste",
+  "wikidata": "Q19603",
+  "wikidata_name": "FC Twente",
+  "stadium_wikidata": "De Grolsch Veste",
+  "lat": 52.236666666,
+  "lon": 6.8375,
+  "nearest_airports": [
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 59
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 85
+   },
+   {
+    "iata": "DTM",
+    "name": "Dortmund Airport",
+    "city": "Dortmund",
+    "km": 96
+   },
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 100
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Union Berlin": {
   "league": "Bundesliga",
   "venue": "Stadion An der Alten Försterei",
@@ -3388,6 +4513,42 @@
     "name": "Solidarity Szczecin–Goleniów Airport",
     "city": "Szczecin(Glewice)",
     "km": 154
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Utrecht": {
+  "league": "Eredivisie",
+  "venue": "Stadion Galgenwaard",
+  "wikidata": "Q24680",
+  "wikidata_name": "FC Utrecht",
+  "stadium_wikidata": "Stadion Galgenwaard",
+  "lat": 52.078333333,
+  "lon": 5.145833333,
+  "nearest_airports": [
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 37
+   },
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 50
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 72
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 87
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -3500,6 +4661,78 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Vitória de Guimarães": {
+  "league": "Primeira Liga",
+  "venue": "Estádio D. Afonso Henriques",
+  "wikidata": "Q223450",
+  "wikidata_name": "Vitória S.C.",
+  "stadium_wikidata": "Estádio D. Afonso Henriques",
+  "lat": 41.445833333,
+  "lon": -8.300972222,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 39
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 52
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 87
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 91
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "WSG Tirol": {
+  "league": "Austrian Bundesliga",
+  "venue": "Tivoli Stadion Tirol",
+  "wikidata": "Q686659",
+  "wikidata_name": "WSG Tirol",
+  "stadium_wikidata": "Tivoli Stadion Tirol",
+  "lat": 47.255972,
+  "lon": 11.410789,
+  "nearest_airports": [
+   {
+    "iata": "INN",
+    "name": "Innsbruck Airport",
+    "city": "Innsbruck",
+    "km": 5
+   },
+   {
+    "iata": "BZO",
+    "name": "Bolzano Airport",
+    "city": "Bolzano (BZ)",
+    "km": 89
+   },
+   {
+    "iata": "FMM",
+    "name": "Memmingen Allgau Airport",
+    "city": "Memmingen",
+    "km": 120
+   },
+   {
+    "iata": "MUC",
+    "name": "Munich Airport",
+    "city": "Munich",
+    "km": 125
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Watford": {
   "league": "Championship",
   "venue": "Vicarage Road",
@@ -3532,6 +4765,42 @@
     "name": "London Stansted Airport",
     "city": "London, Essex",
     "km": 51
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "West Ham United": {
+  "league": "Championship",
+  "venue": "London Stadium",
+  "wikidata": "Q18747",
+  "wikidata_name": "West Ham United F.C.",
+  "stadium_wikidata": "London Stadium",
+  "lat": 51.538611111,
+  "lon": -0.016388888,
+  "nearest_airports": [
+   {
+    "iata": "LCY",
+    "name": "London City Airport",
+    "city": "London",
+    "km": 6
+   },
+   {
+    "iata": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "km": 32
+   },
+   {
+    "iata": "STN",
+    "name": "London Stansted Airport",
+    "city": "London, Essex",
+    "km": 42
+   },
+   {
+    "iata": "LTN",
+    "name": "London Luton Airport",
+    "city": "Luton, Luton",
+    "km": 45
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -3676,6 +4945,42 @@
     "name": "Liverpool John Lennon Airport",
     "city": "Liverpool",
     "km": 96
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Young Boys": {
+  "league": "Swiss Super League",
+  "venue": "Wankdorf Stadium",
+  "wikidata": "Q190526",
+  "wikidata_name": "BSC Young Boys",
+  "stadium_wikidata": "Stadion Wankdorf",
+  "lat": 46.962778,
+  "lon": 7.465,
+  "nearest_airports": [
+   {
+    "iata": "BRN",
+    "name": "Bern Airport",
+    "city": "Bern",
+    "km": 6
+   },
+   {
+    "iata": "BSL",
+    "name": "EuroAirport Basel–Mulhouse–Freiburg",
+    "city": "Bâle / Mulhouse",
+    "km": 71
+   },
+   {
+    "iata": "ZRH",
+    "name": "Zürich Airport",
+    "city": "Zurich",
+    "km": 99
+   },
+   {
+    "iata": "GVA",
+    "name": "Geneva International Airport",
+    "city": "Geneva",
+    "km": 131
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
