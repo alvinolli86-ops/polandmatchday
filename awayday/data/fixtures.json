@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:50:42+00:00",
+ "generated": "2026-12-03T18:07:50+00:00",
  "window": [
   "2026-12-04",
   "2026-12-14"
@@ -48,17 +48,17 @@
   "La Liga": {
    "thesportsdb_id": 4335,
    "rounds_fetched": [
-    28
+    20
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 23: HTTP Error 429: Too Many Requests",
-    "round 24: HTTP Error 429: Too Many Requests",
-    "round 25: HTTP Error 429: Too Many Requests",
-    "round 26: HTTP Error 429: Too Many Requests",
-    "round 27: HTTP Error 429: Too Many Requests"
+    "round 15: HTTP Error 429: Too Many Requests",
+    "round 16: HTTP Error 429: Too Many Requests",
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
@@ -146,7 +146,6 @@
   "Scottish Premiership": {
    "thesportsdb_id": 4330,
    "rounds_fetched": [
-    16,
     17,
     18,
     19
@@ -170,59 +169,89 @@
   },
   "Czech First League": {
    "thesportsdb_id": 4631,
-   "rounds_fetched": [],
-   "matches": 0,
+   "rounds_fetched": [
+    17,
+    23
+   ],
+   "matches": 8,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests"
    ]
   },
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
-   "rounds_fetched": [],
-   "matches": 6,
+   "rounds_fetched": [
+    17,
+    18,
+    19
+   ],
+   "matches": 12,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 6
+   "errors": []
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
-   "rounds_fetched": [],
-   "matches": 0,
+   "rounds_fetched": [
+    14,
+    15,
+    16
+   ],
+   "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    21
+   ],
    "matches": 12,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 16: HTTP Error 429: Too Many Requests",
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests"
    ],
    "kept_previous": 12
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    17,
+    18
+   ],
    "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 6
+   "errors": []
   }
  },
  "matches": [
+  {
+   "league": "Czech First League",
+   "home": "Pardubice",
+   "away": "Slavia Prague",
+   "venue": "CFIG Arena",
+   "kickoff_utc": "2026-12-04T16:00:00+00:00",
+   "kickoff_local": "Fri 04 Dec 17:00",
+   "kickoff_pl": "Fri 04 Dec 17:00",
+   "date_local": "2026-12-04",
+   "round": "17",
+   "thesportsdb_event": "2497858",
+   "flags": [],
+   "crosscheck": null
+  },
   {
    "league": "2. Bundesliga",
    "home": "Arminia Bielefeld",
@@ -474,6 +503,48 @@
    "thesportsdb_event": "2482277",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Czech First League",
+   "home": "Slovan Liberec",
+   "away": "Zbrojovka Brno",
+   "venue": "Stadion U Nisy",
+   "kickoff_utc": "2026-12-05T14:00:00+00:00",
+   "kickoff_local": "Sat 05 Dec 15:00",
+   "kickoff_pl": "Sat 05 Dec 15:00",
+   "date_local": "2026-12-05",
+   "round": "17",
+   "thesportsdb_event": "2497853",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Czech First League",
+   "home": "Slovácko",
+   "away": "Jablonec",
+   "venue": "Městský fotbalový stadion Miroslava Valenty",
+   "kickoff_utc": "2026-12-05T14:00:00+00:00",
+   "kickoff_local": "Sat 05 Dec 15:00",
+   "kickoff_pl": "Sat 05 Dec 15:00",
+   "date_local": "2026-12-05",
+   "round": "17",
+   "thesportsdb_event": "2497857",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Czech First League",
+   "home": "Sigma Olomouc",
+   "away": "Artis Brno",
+   "venue": "Andrův stadion",
+   "kickoff_utc": "2026-12-05T14:00:00+00:00",
+   "kickoff_local": "Sat 05 Dec 15:00",
+   "kickoff_pl": "Sat 05 Dec 15:00",
+   "date_local": "2026-12-05",
+   "round": "17",
+   "thesportsdb_event": "2519362",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Bundesliga",
@@ -868,6 +939,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Czech First League",
+   "home": "Sparta Prague",
+   "away": "Mladá Boleslav",
+   "venue": "epet ARENA",
+   "kickoff_utc": "2026-12-05T17:00:00+00:00",
+   "kickoff_local": "Sat 05 Dec 18:00",
+   "kickoff_pl": "Sat 05 Dec 18:00",
+   "date_local": "2026-12-05",
+   "round": "17",
+   "thesportsdb_event": "2497852",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Slovak First Football League",
    "home": "Žilina",
    "away": "Spartak Trnava",
@@ -1190,6 +1275,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Czech First League",
+   "home": "Bohemians 1905",
+   "away": "Zlín",
+   "venue": "Ďolíček",
+   "kickoff_utc": "2026-12-06T12:00:00+00:00",
+   "kickoff_local": "Sun 06 Dec 13:00",
+   "kickoff_pl": "Sun 06 Dec 13:00",
+   "date_local": "2026-12-06",
+   "round": "17",
+   "thesportsdb_event": "2497856",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "2. Bundesliga",
    "home": "Wolfsburg",
    "away": "Magdeburg",
@@ -1232,20 +1331,6 @@
    "crosscheck": null
   },
   {
-   "league": "Swiss Super League",
-   "home": "Basel",
-   "away": "Servette",
-   "venue": "St. Jakob-Park",
-   "kickoff_utc": "2026-12-06T13:00:00+00:00",
-   "kickoff_local": "Sun 06 Dec 14:00",
-   "kickoff_pl": "Sun 06 Dec 14:00",
-   "date_local": "2026-12-06",
-   "round": "16",
-   "thesportsdb_event": "2493416",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Danish Superliga",
    "home": "FC Midtjylland",
    "away": "Silkeborg IF",
@@ -1270,6 +1355,20 @@
    "date_local": "2026-12-06",
    "round": "17",
    "thesportsdb_event": "2481889",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Swiss Super League",
+   "home": "Basel",
+   "away": "Servette",
+   "venue": "St. Jakob-Park",
+   "kickoff_utc": "2026-12-06T13:00:00+00:00",
+   "kickoff_local": "Sun 06 Dec 14:00",
+   "kickoff_pl": "Sun 06 Dec 14:00",
+   "date_local": "2026-12-06",
+   "round": "16",
+   "thesportsdb_event": "2493416",
    "flags": [],
    "crosscheck": null
   },
@@ -1384,6 +1483,20 @@
    "thesportsdb_event": "2489576",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Czech First League",
+   "home": "Viktoria Plzeň",
+   "away": "Teplice",
+   "venue": "Doosan Aréna",
+   "kickoff_utc": "2026-12-06T14:00:00+00:00",
+   "kickoff_local": "Sun 06 Dec 15:00",
+   "kickoff_pl": "Sun 06 Dec 15:00",
+   "date_local": "2026-12-06",
+   "round": "17",
+   "thesportsdb_event": "2497851",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Bundesliga",
@@ -1566,6 +1679,20 @@
    "thesportsdb_event": "2482272",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Czech First League",
+   "home": "Baník Ostrava",
+   "away": "Hradec Králové",
+   "venue": "Městský stadion v Ostravě-Vítkovicích",
+   "kickoff_utc": "2026-12-06T17:00:00+00:00",
+   "kickoff_local": "Sun 06 Dec 18:00",
+   "kickoff_pl": "Sun 06 Dec 18:00",
+   "date_local": "2026-12-06",
+   "round": "17",
+   "thesportsdb_event": "2497855",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Slovak First Football League",
@@ -1778,6 +1905,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "venue": "Cegeka Arena",
+   "kickoff_utc": "2026-12-11T19:45:00+00:00",
+   "kickoff_local": "Fri 11 Dec 20:45",
+   "kickoff_pl": "Fri 11 Dec 20:45",
+   "date_local": "2026-12-11",
+   "round": "14",
+   "thesportsdb_event": "2496814",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Championship",
    "home": "Bolton Wanderers",
    "away": "Wrexham",
@@ -1916,6 +2057,48 @@
    "thesportsdb_event": "2508845",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Slovak First Football League",
+   "home": "Trenčín",
+   "away": "Zemplín Michalovce",
+   "venue": "Štadión na Sihoti",
+   "kickoff_utc": "2026-12-12T14:30:00+00:00",
+   "kickoff_local": "Sat 12 Dec 15:30",
+   "kickoff_pl": "Sat 12 Dec 15:30",
+   "date_local": "2026-12-12",
+   "round": "18",
+   "thesportsdb_event": "2488583",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Slovak First Football League",
+   "home": "Spartak Trnava",
+   "away": "Ružomberok",
+   "venue": "Anton Malatinský Stadium",
+   "kickoff_utc": "2026-12-12T14:30:00+00:00",
+   "kickoff_local": "Sat 12 Dec 15:30",
+   "kickoff_pl": "Sat 12 Dec 15:30",
+   "date_local": "2026-12-12",
+   "round": "18",
+   "thesportsdb_event": "2488585",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Slovak First Football League",
+   "home": "Skalica",
+   "away": "Komárno",
+   "venue": "Mestský štadión Skalica",
+   "kickoff_utc": "2026-12-12T14:30:00+00:00",
+   "kickoff_local": "Sat 12 Dec 15:30",
+   "kickoff_pl": "Sat 12 Dec 15:30",
+   "date_local": "2026-12-12",
+   "round": "18",
+   "thesportsdb_event": "2488588",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Premier League",
@@ -2100,6 +2283,20 @@
    "crosscheck": null
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Kortrijk",
+   "away": "Lommel",
+   "venue": "Guldensporenstadion",
+   "kickoff_utc": "2026-12-12T15:00:00+00:00",
+   "kickoff_local": "Sat 12 Dec 16:00",
+   "kickoff_pl": "Sat 12 Dec 16:00",
+   "date_local": "2026-12-12",
+   "round": "14",
+   "thesportsdb_event": "2496812",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Eredivisie",
    "home": "Utrecht",
    "away": "Fortuna Sittard",
@@ -2170,6 +2367,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Slovak First Football League",
+   "home": "Železiarne Podbrezová",
+   "away": "Žilina",
+   "venue": "ZELPO Aréna",
+   "kickoff_utc": "2026-12-12T17:00:00+00:00",
+   "kickoff_local": "Sat 12 Dec 18:00",
+   "kickoff_pl": "Sat 12 Dec 18:00",
+   "date_local": "2026-12-12",
+   "round": "18",
+   "thesportsdb_event": "2488586",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Swiss Super League",
    "home": "Zürich",
    "away": "Grasshoppers",
@@ -2194,6 +2405,20 @@
    "date_local": "2026-12-12",
    "round": "17",
    "thesportsdb_event": "2493427",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "RAAL La Louvière",
+   "away": "Antwerp",
+   "venue": "Easi Arena",
+   "kickoff_utc": "2026-12-12T17:15:00+00:00",
+   "kickoff_local": "Sat 12 Dec 18:15",
+   "kickoff_pl": "Sat 12 Dec 18:15",
+   "date_local": "2026-12-12",
+   "round": "14",
+   "thesportsdb_event": "2496815",
    "flags": [],
    "crosscheck": null
   },
@@ -2352,6 +2577,34 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Zulte Waregem",
+   "away": "Standard Liège",
+   "venue": "Elindus Arena",
+   "kickoff_utc": "2026-12-12T19:45:00+00:00",
+   "kickoff_local": "Sat 12 Dec 20:45",
+   "kickoff_pl": "Sat 12 Dec 20:45",
+   "date_local": "2026-12-12",
+   "round": "14",
+   "thesportsdb_event": "2496810",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Beveren",
+   "away": "Cercle Brugge",
+   "venue": "Freethiel Stadion",
+   "kickoff_utc": "2026-12-12T19:45:00+00:00",
+   "kickoff_local": "Sat 12 Dec 20:45",
+   "kickoff_pl": "Sat 12 Dec 20:45",
+   "date_local": "2026-12-12",
+   "round": "14",
+   "thesportsdb_event": "2496813",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Eredivisie",
    "home": "PEC Zwolle",
    "away": "Excelsior",
@@ -2418,6 +2671,20 @@
    "date_local": "2026-12-13",
    "round": "18",
    "thesportsdb_event": "2494515",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Anderlecht",
+   "away": "Charleroi",
+   "venue": "Lotto Park",
+   "kickoff_utc": "2026-12-13T12:30:00+00:00",
+   "kickoff_local": "Sun 13 Dec 13:30",
+   "kickoff_pl": "Sun 13 Dec 13:30",
+   "date_local": "2026-12-13",
+   "round": "14",
+   "thesportsdb_event": "2496808",
    "flags": [],
    "crosscheck": null
   },
@@ -2590,6 +2857,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Slovak First Football League",
+   "home": "Dukla Banská Bystrica",
+   "away": "Košice",
+   "venue": "Štadión SNP Štiavničky",
+   "kickoff_utc": "2026-12-13T14:30:00+00:00",
+   "kickoff_local": "Sun 13 Dec 15:30",
+   "kickoff_pl": "Sun 13 Dec 15:30",
+   "date_local": "2026-12-13",
+   "round": "18",
+   "thesportsdb_event": "2488587",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Celtic",
    "away": "Hibernian",
@@ -2614,6 +2895,20 @@
    "date_local": "2026-12-13",
    "round": "18",
    "thesportsdb_event": "2494514",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "venue": "Jan Breydel Stadium",
+   "kickoff_utc": "2026-12-13T15:00:00+00:00",
+   "kickoff_local": "Sun 13 Dec 16:00",
+   "kickoff_pl": "Sun 13 Dec 16:00",
+   "date_local": "2026-12-13",
+   "round": "14",
+   "thesportsdb_event": "2496809",
    "flags": [],
    "crosscheck": null
   },
@@ -2772,6 +3067,34 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Slovak First Football League",
+   "home": "Slovan Bratislava",
+   "away": "DAC 1904 Dunajská Streda",
+   "venue": "Tehelné pole",
+   "kickoff_utc": "2026-12-13T17:00:00+00:00",
+   "kickoff_local": "Sun 13 Dec 18:00",
+   "kickoff_pl": "Sun 13 Dec 18:00",
+   "date_local": "2026-12-13",
+   "round": "18",
+   "thesportsdb_event": "2488584",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Mechelen",
+   "away": "Union Saint-Gilloise",
+   "venue": "AFAS Stadion Mechelen",
+   "kickoff_utc": "2026-12-13T17:30:00+00:00",
+   "kickoff_local": "Sun 13 Dec 18:30",
+   "kickoff_pl": "Sun 13 Dec 18:30",
+   "date_local": "2026-12-13",
+   "round": "14",
+   "thesportsdb_event": "2496807",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Primeira Liga",
    "home": "Vitória de Guimarães",
    "away": "Alverca",
@@ -2784,6 +3107,20 @@
    "thesportsdb_event": "2514055",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "venue": "Planet Group Arena",
+   "kickoff_utc": "2026-12-13T18:15:00+00:00",
+   "kickoff_local": "Sun 13 Dec 19:15",
+   "kickoff_pl": "Sun 13 Dec 19:15",
+   "date_local": "2026-12-13",
+   "round": "14",
+   "thesportsdb_event": "2496811",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Bundesliga",
