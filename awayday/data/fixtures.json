@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:54:09+00:00",
+ "generated": "2026-12-04T23:14:17+00:00",
  "window": [
   "2026-12-04",
   "2026-12-14"
@@ -210,19 +210,19 @@
   "Swiss Super League": {
    "thesportsdb_id": 4675,
    "rounds_fetched": [
-    21
+    16,
+    22
    ],
-   "matches": 12,
+   "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 16: HTTP Error 429: Too Many Requests",
     "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 12
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
@@ -952,20 +952,6 @@
    "crosscheck": null
   },
   {
-   "league": "Czech First League",
-   "home": "Sparta Prague",
-   "away": "Mladá Boleslav",
-   "venue": "epet ARENA",
-   "kickoff_utc": "2026-12-05T17:00:00+00:00",
-   "kickoff_local": "Sat 05 Dec 18:00",
-   "kickoff_pl": "Sat 05 Dec 18:00",
-   "date_local": "2026-12-05",
-   "round": "17",
-   "thesportsdb_event": "2497852",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Swiss Super League",
    "home": "Vaduz",
    "away": "Young Boys",
@@ -990,6 +976,20 @@
    "date_local": "2026-12-05",
    "round": "16",
    "thesportsdb_event": "2493420",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Czech First League",
+   "home": "Sparta Prague",
+   "away": "Mladá Boleslav",
+   "venue": "epet ARENA",
+   "kickoff_utc": "2026-12-05T17:00:00+00:00",
+   "kickoff_local": "Sat 05 Dec 18:00",
+   "kickoff_pl": "Sat 05 Dec 18:00",
+   "date_local": "2026-12-05",
+   "round": "17",
+   "thesportsdb_event": "2497852",
    "flags": [],
    "crosscheck": null
   },
@@ -1092,20 +1092,6 @@
    "crosscheck": "not found in openfootball"
   },
   {
-   "league": "2. Bundesliga",
-   "home": "Hannover 96",
-   "away": "Hertha",
-   "venue": "Heinz-von-Heiden-Arena",
-   "kickoff_utc": "2026-12-05T19:30:00+00:00",
-   "kickoff_local": "Sat 05 Dec 20:30",
-   "kickoff_pl": "Sat 05 Dec 20:30",
-   "date_local": "2026-12-05",
-   "round": "14",
-   "thesportsdb_event": "2511855",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Swiss Super League",
    "home": "Zürich",
    "away": "Lugano",
@@ -1116,6 +1102,20 @@
    "date_local": "2026-12-05",
    "round": "16",
    "thesportsdb_event": "2493418",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Hannover 96",
+   "away": "Hertha",
+   "venue": "Heinz-von-Heiden-Arena",
+   "kickoff_utc": "2026-12-05T19:30:00+00:00",
+   "kickoff_local": "Sat 05 Dec 20:30",
+   "kickoff_pl": "Sat 05 Dec 20:30",
+   "date_local": "2026-12-05",
+   "round": "14",
+   "thesportsdb_event": "2511855",
    "flags": [],
    "crosscheck": null
   },
@@ -1330,6 +1330,20 @@
    "crosscheck": null
   },
   {
+   "league": "Swiss Super League",
+   "home": "Basel",
+   "away": "Servette",
+   "venue": "St. Jakob-Park",
+   "kickoff_utc": "2026-12-06T13:00:00+00:00",
+   "kickoff_local": "Sun 06 Dec 14:00",
+   "kickoff_pl": "Sun 06 Dec 14:00",
+   "date_local": "2026-12-06",
+   "round": "16",
+   "thesportsdb_event": "2493416",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Danish Superliga",
    "home": "FC Midtjylland",
    "away": "Silkeborg IF",
@@ -1354,20 +1368,6 @@
    "date_local": "2026-12-06",
    "round": "17",
    "thesportsdb_event": "2481889",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Basel",
-   "away": "Servette",
-   "venue": "St. Jakob-Park",
-   "kickoff_utc": "2026-12-06T13:00:00+00:00",
-   "kickoff_local": "Sun 06 Dec 14:00",
-   "kickoff_pl": "Sun 06 Dec 14:00",
-   "date_local": "2026-12-06",
-   "round": "16",
-   "thesportsdb_event": "2493416",
    "flags": [],
    "crosscheck": null
   },
@@ -2352,34 +2352,6 @@
    "crosscheck": null
   },
   {
-   "league": "Swiss Super League",
-   "home": "Zürich",
-   "away": "Grasshoppers",
-   "venue": "Letzigrund",
-   "kickoff_utc": "2026-12-12T17:00:00+00:00",
-   "kickoff_local": "Sat 12 Dec 18:00",
-   "kickoff_pl": "Sat 12 Dec 18:00",
-   "date_local": "2026-12-12",
-   "round": "17",
-   "thesportsdb_event": "2493426",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "St. Gallen",
-   "away": "Vaduz",
-   "venue": "Kybunpark",
-   "kickoff_utc": "2026-12-12T17:00:00+00:00",
-   "kickoff_local": "Sat 12 Dec 18:00",
-   "kickoff_pl": "Sat 12 Dec 18:00",
-   "date_local": "2026-12-12",
-   "round": "17",
-   "thesportsdb_event": "2493427",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Belgian Pro League",
    "home": "RAAL La Louvière",
    "away": "Antwerp",
@@ -2446,20 +2418,6 @@
    "date_local": "2026-12-12",
    "round": "16",
    "thesportsdb_event": "2499794",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Young Boys",
-   "away": "Lausanne-Sport",
-   "venue": "Wankdorf Stadium",
-   "kickoff_utc": "2026-12-12T19:30:00+00:00",
-   "kickoff_local": "Sat 12 Dec 20:30",
-   "kickoff_pl": "Sat 12 Dec 20:30",
-   "date_local": "2026-12-12",
-   "round": "17",
-   "thesportsdb_event": "2493422",
    "flags": [],
    "crosscheck": null
   },
@@ -2628,20 +2586,6 @@
    "date_local": "2026-12-13",
    "round": "14",
    "thesportsdb_event": "2496808",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Luzern",
-   "away": "Servette",
-   "venue": "Thermoplan Arena",
-   "kickoff_utc": "2026-12-13T13:00:00+00:00",
-   "kickoff_local": "Sun 13 Dec 14:00",
-   "kickoff_pl": "Sun 13 Dec 14:00",
-   "date_local": "2026-12-13",
-   "round": "17",
-   "thesportsdb_event": "2493425",
    "flags": [],
    "crosscheck": null
   },
@@ -2852,34 +2796,6 @@
    "date_local": "2026-12-13",
    "round": "14",
    "thesportsdb_event": "2496809",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Lugano",
-   "away": "Thun",
-   "venue": "AIL Arena",
-   "kickoff_utc": "2026-12-13T15:30:00+00:00",
-   "kickoff_local": "Sun 13 Dec 16:30",
-   "kickoff_pl": "Sun 13 Dec 16:30",
-   "date_local": "2026-12-13",
-   "round": "17",
-   "thesportsdb_event": "2493423",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Sion",
-   "away": "Basel",
-   "venue": "Stade de Tourbillon",
-   "kickoff_utc": "2026-12-13T15:30:00+00:00",
-   "kickoff_local": "Sun 13 Dec 16:30",
-   "kickoff_pl": "Sun 13 Dec 16:30",
-   "date_local": "2026-12-13",
-   "round": "17",
-   "thesportsdb_event": "2493424",
    "flags": [],
    "crosscheck": null
   },
