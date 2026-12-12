@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:47:57+00:00",
+ "generated": "2026-12-12T19:34:04+00:00",
  "window": [
   "2026-12-11",
   "2026-12-21"
@@ -38,8 +38,8 @@
     22,
     23
    ],
-   "matches": 24,
-   "crosschecked": 36,
+   "matches": 23,
+   "crosschecked": 35,
    "conflicts": 1,
    "errors": []
   },
@@ -47,18 +47,17 @@
    "thesportsdb_id": 4335,
    "rounds_fetched": [
     16,
-    17,
-    23
+    22
    ],
-   "matches": 20,
-   "crosschecked": 18,
+   "matches": 9,
+   "crosschecked": 8,
    "conflicts": 0,
    "errors": [
+    "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
     "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
+    "round 21: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
@@ -68,8 +67,8 @@
     16,
     17
    ],
-   "matches": 20,
-   "crosschecked": 30,
+   "matches": 19,
+   "crosschecked": 29,
    "conflicts": 0,
    "errors": []
   },
@@ -80,8 +79,8 @@
     14,
     15
    ],
-   "matches": 18,
-   "crosschecked": 24,
+   "matches": 17,
+   "crosschecked": 23,
    "conflicts": 0,
    "errors": []
   },
@@ -90,7 +89,7 @@
    "rounds_fetched": [
     20
    ],
-   "matches": 18,
+   "matches": 16,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
@@ -100,7 +99,7 @@
     "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests"
    ],
-   "kept_previous": 18
+   "kept_previous": 16
   },
   "Ligue 1": {
    "thesportsdb_id": 4334,
@@ -109,8 +108,8 @@
     15,
     16
    ],
-   "matches": 9,
-   "crosschecked": 24,
+   "matches": 8,
+   "crosschecked": 23,
    "conflicts": 0,
    "errors": []
   },
@@ -131,7 +130,7 @@
    "rounds_fetched": [
     19
    ],
-   "matches": 18,
+   "matches": 17,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
@@ -141,7 +140,7 @@
     "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests"
    ],
-   "kept_previous": 18
+   "kept_previous": 17
   },
   "Scottish Premiership": {
    "thesportsdb_id": 4330,
@@ -159,9 +158,10 @@
    "thesportsdb_id": 4621,
    "rounds_fetched": [
     16,
-    17
+    17,
+    18
    ],
-   "matches": 6,
+   "matches": 5,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": []
@@ -201,7 +201,7 @@
     15,
     16
    ],
-   "matches": 18,
+   "matches": 17,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": []
@@ -236,146 +236,6 @@
   }
  },
  "matches": [
-  {
-   "league": "2. Bundesliga",
-   "home": "Magdeburg",
-   "away": "Nürnberg",
-   "venue": "Avnet Arena",
-   "kickoff_utc": "2026-12-11T17:30:00+00:00",
-   "kickoff_local": "Fri 11 Dec 18:30",
-   "kickoff_pl": "Fri 11 Dec 18:30",
-   "date_local": "2026-12-11",
-   "round": "15",
-   "thesportsdb_event": "2511866",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Arminia Bielefeld",
-   "away": "Kaiserslautern",
-   "venue": "SchücoArena",
-   "kickoff_utc": "2026-12-11T17:30:00+00:00",
-   "kickoff_local": "Fri 11 Dec 18:30",
-   "kickoff_pl": "Fri 11 Dec 18:30",
-   "date_local": "2026-12-11",
-   "round": "15",
-   "thesportsdb_event": "2511868",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Austrian Bundesliga",
-   "home": "Austria Lustenau",
-   "away": "TSV Hartberg",
-   "venue": "Sun Minimeal Arena",
-   "kickoff_utc": "2026-12-11T18:30:00+00:00",
-   "kickoff_local": "Fri 11 Dec 19:30",
-   "kickoff_pl": "Fri 11 Dec 19:30",
-   "date_local": "2026-12-11",
-   "round": "16",
-   "thesportsdb_event": "2499797",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Hamburg",
-   "away": "Schalke 04",
-   "venue": "Volksparkstadion",
-   "kickoff_utc": "2026-12-11T19:30:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:30",
-   "kickoff_pl": "Fri 11 Dec 20:30",
-   "date_local": "2026-12-11",
-   "round": "13",
-   "thesportsdb_event": "2508843",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Serie A",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "venue": "Bluenergy Stadium",
-   "kickoff_utc": "2026-12-11T19:45:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:45",
-   "kickoff_pl": "Fri 11 Dec 20:45",
-   "date_local": "2026-12-11",
-   "round": "15",
-   "thesportsdb_event": "2482281",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Auxerre",
-   "away": "Toulouse",
-   "venue": "Stade de l'Abbé Deschamps",
-   "kickoff_utc": "2026-12-11T19:45:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:45",
-   "kickoff_pl": "Fri 11 Dec 20:45",
-   "date_local": "2026-12-11",
-   "round": "14",
-   "thesportsdb_event": "2489585",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Genk",
-   "away": "Oud-Heverlee Leuven",
-   "venue": "Cegeka Arena",
-   "kickoff_utc": "2026-12-11T19:45:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:45",
-   "kickoff_pl": "Fri 11 Dec 20:45",
-   "date_local": "2026-12-11",
-   "round": "14",
-   "thesportsdb_event": "2496814",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Championship",
-   "home": "Bolton Wanderers",
-   "away": "Wrexham",
-   "venue": "Toughsheet Community Stadium",
-   "kickoff_utc": "2026-12-11T20:00:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:00",
-   "kickoff_pl": "Fri 11 Dec 21:00",
-   "date_local": "2026-12-11",
-   "round": "21",
-   "thesportsdb_event": "2501495",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "La Liga",
-   "home": "Elche",
-   "away": "Sevilla",
-   "venue": "Estadio Martínez Valero",
-   "kickoff_utc": "2026-12-11T20:00:00+00:00",
-   "kickoff_local": "Fri 11 Dec 21:00",
-   "kickoff_pl": "Fri 11 Dec 21:00",
-   "date_local": "2026-12-11",
-   "round": "16",
-   "thesportsdb_event": "2506328",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Académico de Viseu",
-   "away": "Arouca",
-   "venue": "Estádio do Fontelo",
-   "kickoff_utc": "2026-12-11T20:15:00+00:00",
-   "kickoff_local": "Fri 11 Dec 20:15",
-   "kickoff_pl": "Fri 11 Dec 21:15",
-   "date_local": "2026-12-11",
-   "round": "14",
-   "thesportsdb_event": "2514057",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
   {
    "league": "2. Bundesliga",
    "home": "Hertha",
@@ -2267,20 +2127,6 @@
    "crosscheck": "agrees (date+time)"
   },
   {
-   "league": "La Liga",
-   "home": "Sevilla",
-   "away": "Racing de Santander",
-   "venue": "Estadio Ramón Sánchez Pizjuán",
-   "kickoff_utc": "2026-12-19T13:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 14:00",
-   "kickoff_pl": "Sat 19 Dec 14:00",
-   "date_local": "2026-12-19",
-   "round": "17",
-   "thesportsdb_event": "2506332",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Serie A",
    "home": "Sassuolo",
    "away": "Parma",
@@ -2547,20 +2393,6 @@
    "crosscheck": null
   },
   {
-   "league": "La Liga",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "venue": "Estadio de Mestalla",
-   "kickoff_utc": "2026-12-19T15:15:00+00:00",
-   "kickoff_local": "Sat 19 Dec 16:15",
-   "kickoff_pl": "Sat 19 Dec 16:15",
-   "date_local": "2026-12-19",
-   "round": "17",
-   "thesportsdb_event": "2506331",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Eredivisie",
    "home": "Excelsior",
    "away": "AZ Alkmaar",
@@ -2615,20 +2447,6 @@
    "thesportsdb_event": "2494151",
    "flags": [],
    "crosscheck": "CONFLICT: openfootball time 15:00 local"
-  },
-  {
-   "league": "La Liga",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "venue": "Estadio El Sadar",
-   "kickoff_utc": "2026-12-19T17:30:00+00:00",
-   "kickoff_local": "Sat 19 Dec 18:30",
-   "kickoff_pl": "Sat 19 Dec 18:30",
-   "date_local": "2026-12-19",
-   "round": "17",
-   "thesportsdb_event": "2506337",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Bundesliga",
@@ -2713,20 +2531,6 @@
    "thesportsdb_event": "2496820",
    "flags": [],
    "crosscheck": null
-  },
-  {
-   "league": "La Liga",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "venue": "Spotify Camp Nou",
-   "kickoff_utc": "2026-12-19T20:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 21:00",
-   "kickoff_pl": "Sat 19 Dec 21:00",
-   "date_local": "2026-12-19",
-   "round": "17",
-   "thesportsdb_event": "2506329",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Eredivisie",
@@ -2839,20 +2643,6 @@
    "thesportsdb_event": "2511877",
    "flags": [],
    "crosscheck": null
-  },
-  {
-   "league": "La Liga",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "venue": "Estadio de Vallecas",
-   "kickoff_utc": "2026-12-20T13:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 14:00",
-   "kickoff_pl": "Sun 20 Dec 14:00",
-   "date_local": "2026-12-20",
-   "round": "17",
-   "thesportsdb_event": "2506338",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Eredivisie",
@@ -2993,20 +2783,6 @@
    "thesportsdb_event": "2496819",
    "flags": [],
    "crosscheck": null
-  },
-  {
-   "league": "La Liga",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "venue": "Estadio Abanca-Balaídos",
-   "kickoff_utc": "2026-12-20T15:15:00+00:00",
-   "kickoff_local": "Sun 20 Dec 16:15",
-   "kickoff_pl": "Sun 20 Dec 16:15",
-   "date_local": "2026-12-20",
-   "round": "17",
-   "thesportsdb_event": "2506333",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Eredivisie",
@@ -3191,34 +2967,6 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
-   "league": "La Liga",
-   "home": "Deportivo Alavés",
-   "away": "Elche",
-   "venue": "Estadio de Mendizorroza",
-   "kickoff_utc": "2026-12-20T17:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 18:30",
-   "kickoff_pl": "Sun 20 Dec 18:30",
-   "date_local": "2026-12-20",
-   "round": "17",
-   "thesportsdb_event": "2506334",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "La Liga",
-   "home": "Getafe",
-   "away": "Levante",
-   "venue": "Estadio Coliseum",
-   "kickoff_utc": "2026-12-20T17:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 18:30",
-   "kickoff_pl": "Sun 20 Dec 18:30",
-   "date_local": "2026-12-20",
-   "round": "17",
-   "thesportsdb_event": "2506336",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Belgian Pro League",
    "home": "Union Saint-Gilloise",
    "away": "Club Brugge",
@@ -3289,20 +3037,6 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
-   "league": "La Liga",
-   "home": "Deportivo de A Coruña",
-   "away": "Real Madrid",
-   "venue": "Estadio Abanca-Riazor",
-   "kickoff_utc": "2026-12-20T20:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 21:00",
-   "kickoff_pl": "Sun 20 Dec 21:00",
-   "date_local": "2026-12-20",
-   "round": "17",
-   "thesportsdb_event": "2506335",
-   "flags": [],
-   "crosscheck": "not found in openfootball"
-  },
-  {
    "league": "Premier League",
    "home": "Chelsea",
    "away": "Aston Villa",
@@ -3315,20 +3049,6 @@
    "thesportsdb_event": "2494153",
    "flags": [],
    "crosscheck": "CONFLICT: openfootball has 2026-12-19 15:00"
-  },
-  {
-   "league": "La Liga",
-   "home": "Athletic Bilbao",
-   "away": "Real Betis",
-   "venue": "San Mamés Barria",
-   "kickoff_utc": "2026-12-21T20:00:00+00:00",
-   "kickoff_local": "Mon 21 Dec 21:00",
-   "kickoff_pl": "Mon 21 Dec 21:00",
-   "date_local": "2026-12-21",
-   "round": "17",
-   "thesportsdb_event": "2506330",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   }
  ]
 }
