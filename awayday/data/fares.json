@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T15:29:45+00:00",
+ "fetched": "2026-12-16T23:12:21+00:00",
  "provider": "Travelpayouts Aviasales Data API v3 prices_for_dates (market=pl, currency=pln, direct only; month range if exact dates are empty)",
  "quotes": {
   "GDN|BGY|2026-12-19|2026-12-20": {
@@ -272,6 +272,21 @@
    "out_date": "2026-12-18",
    "ret_date": "2026-12-20"
   },
+  "POZ|BGY|2026-12-20|2026-12-21": {
+   "status": "cached",
+   "price": 236,
+   "currency": "PLN",
+   "airline": "FR",
+   "flight_number": "3868",
+   "departure_at": "2026-12-20T16:20:00+01:00",
+   "return_at": "2026-12-21T05:45:00+01:00",
+   "duration_to": 110,
+   "found_on": "2026-12-16",
+   "link": "https://www.aviasales.com/search/POZ2012BGY21121?t=FR17977836001797790200000110POZBGY17978319001797838200000105BGYPOZ_1a3d99cafe4f5d6854f3f1087d1f5caa_4725&search_date=16122026&expected_price_uuid=01a2807d-a6f7-8030-24da-2a486fdf5d6f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnN3W1aUPutRr9-mI9dNwg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=236",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-20",
+   "ret_date": "2026-12-21"
+  },
   "POZ|CIA|2026-12-17|2026-12-19": {
    "status": "cached",
    "price": 562,
@@ -529,15 +544,15 @@
   },
   "WAW|FCO|2026-12-18|2026-12-20": {
    "status": "cached",
-   "price": 406,
+   "price": 409,
    "currency": "PLN",
    "airline": "W4",
    "flight_number": "1445",
    "departure_at": "2026-12-18T21:20:00+01:00",
    "return_at": "2026-12-20T08:40:00+01:00",
    "duration_to": 145,
-   "found_on": "2026-12-13",
-   "link": "https://www.aviasales.com/search/WAW1812FCO20121?t=W417976288001797637500000145WAWFCO17977560001797764700000145FCOWAW_f8eb992f89a1e12f0369f4cd6d3ce3bf_8132&search_date=13122026&expected_price_uuid=01a27118-d4b0-8030-e4b2-afa48acf2254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=406",
+   "found_on": "2026-12-16",
+   "link": "https://www.aviasales.com/search/WAW1812FCO20121?t=W417976288001797637500000145WAWFCO17977560001797764700000145FCOWAW_f8eb992f89a1e12f0369f4cd6d3ce3bf_8191&search_date=16122026&expected_price_uuid=01a27fa9-a748-8030-6b64-174b2c2a1564&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=409",
    "note": "Cached fare found by Aviasales users, not live.",
    "out_date": "2026-12-18",
    "ret_date": "2026-12-20"
@@ -904,15 +919,15 @@
   },
   "WMI|CIA|2026-12-18|2026-12-20": {
    "status": "cached",
-   "price": 277,
+   "price": 461,
    "currency": "PLN",
    "airline": "FR",
    "flight_number": "7026",
    "departure_at": "2026-12-18T19:20:00+01:00",
    "return_at": "2026-12-20T06:30:00+01:00",
    "duration_to": 140,
-   "found_on": "2026-12-13",
-   "link": "https://www.aviasales.com/search/WMI1812CIA20121?t=FR17976216001797630000000140WMICIA17977482001797756300000135CIAWMI_3c12d264fdd750c7b758444aa166bfda_5554&search_date=13122026&expected_price_uuid=01a27118-d4b0-8030-e4b2-afa48acf2254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=277",
+   "found_on": "2026-12-16",
+   "link": "https://www.aviasales.com/search/WMI1812CIA20121?t=FR17976216001797630000000140WMICIA17977482001797756300000135CIAWMI_3c12d264fdd750c7b758444aa166bfda_9232&search_date=16122026&expected_price_uuid=01a27fa9-a748-8030-6b64-174b2c2a1564&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=461",
    "note": "Cached fare found by Aviasales users, not live.",
    "out_date": "2026-12-18",
    "ret_date": "2026-12-20"

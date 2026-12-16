@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T15:29:45+00:00",
- "fares_fetched": "2026-12-16T15:29:45+00:00",
+ "generated": "2026-12-16T23:12:22+00:00",
+ "fares_fetched": "2026-12-16T23:12:21+00:00",
  "ecb_pln_per_eur": 4.4683,
  "ecb_date": "2026-12-16",
  "weekends": [
@@ -4502,186 +4502,6 @@
    "cheapest": null
   },
   {
-   "league": "Belgian Pro League",
-   "home": "Beveren",
-   "away": "Mechelen",
-   "venue": "Freethiel Stadion",
-   "kickoff_utc": "2026-12-19T15:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 16:00",
-   "kickoff_pl": "Sat 19 Dec 16:00",
-   "date_local": "2026-12-19",
-   "round": "15",
-   "thesportsdb_event": "2496821",
-   "flags": [],
-   "crosscheck": null,
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 39,
-     "airlines": [
-      "Brussels Airlines",
-      "LOT Polish Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": {
-      "status": "cached",
-      "price": 1285,
-      "currency": "PLN",
-      "airline": "SN",
-      "flight_number": "2556",
-      "departure_at": "2026-12-18T18:05:00+01:00",
-      "return_at": "2026-12-20T15:20:00+01:00",
-      "duration_to": 125,
-      "found_on": "2026-12-12",
-      "link": "https://www.aviasales.com/search/WAW1812BRU20121?t=SN17976171001797624600000125WAWBRU17977800001797786900000115BRUWAW_54900e2bd22cf72056a1109711d433b6_25764&search_date=12122026&expected_price_uuid=01a26a0c-262a-8030-29e3-e04bca633e36&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7k2PNmh5pcf8WHCLarpdOA&expected_price_source=share&expected_price_currency=pln&expected_price=1285",
-      "note": "Cached fare found by Aviasales users, not live.",
-      "out_date": "2026-12-18",
-      "ret_date": "2026-12-20",
-      "out_kind": "day before"
-     },
-     "checked": true,
-     "check_link": "https://www.aviasales.com/search/WAW1812BRU20121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 39,
-     "airlines": [
-      "Brussels Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK1812BRU20121?marker=792630"
-    },
-    {
-     "origin": "GDN",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 39,
-     "airlines": [
-      "LOT Polish Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/GDN1812BRU20121?marker=792630"
-    },
-    {
-     "origin": "WAW",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW1812EIN20121?marker=792630"
-    },
-    {
-     "origin": "WMI",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WMI1812EIN20121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Ryanair",
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK1812EIN20121?marker=792630"
-    },
-    {
-     "origin": "KTW",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KTW1812EIN20121?marker=792630"
-    },
-    {
-     "origin": "GDN",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/GDN1812EIN20121?marker=792630"
-    },
-    {
-     "origin": "WRO",
-     "dest": "EIN",
-     "dest_name": "Eindhoven Airport",
-     "km_to_stadium": 83,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WRO1812EIN20121?marker=792630"
-    }
-   ],
-   "cheapest": {
-    "origin": "WAW",
-    "dest": "BRU",
-    "dest_name": "Brussels Airport",
-    "km_to_stadium": 39,
-    "airlines": [
-     "Brussels Airlines",
-     "LOT Polish Airlines"
-    ],
-    "seasonal_flag": false,
-    "fare": {
-     "status": "cached",
-     "price": 1285,
-     "currency": "PLN",
-     "airline": "SN",
-     "flight_number": "2556",
-     "departure_at": "2026-12-18T18:05:00+01:00",
-     "return_at": "2026-12-20T15:20:00+01:00",
-     "duration_to": 125,
-     "found_on": "2026-12-12",
-     "link": "https://www.aviasales.com/search/WAW1812BRU20121?t=SN17976171001797624600000125WAWBRU17977800001797786900000115BRUWAW_54900e2bd22cf72056a1109711d433b6_25764&search_date=12122026&expected_price_uuid=01a26a0c-262a-8030-29e3-e04bca633e36&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7k2PNmh5pcf8WHCLarpdOA&expected_price_source=share&expected_price_currency=pln&expected_price=1285",
-     "note": "Cached fare found by Aviasales users, not live.",
-     "out_date": "2026-12-18",
-     "ret_date": "2026-12-20",
-     "out_kind": "day before"
-    },
-    "checked": true,
-    "check_link": "https://www.aviasales.com/search/WAW1812BRU20121?marker=792630"
-   }
-  },
-  {
    "league": "Scottish Premiership",
    "home": "Hibernian",
    "away": "St Johnstone",
@@ -5382,6 +5202,186 @@
     },
     "checked": true,
     "check_link": "https://www.aviasales.com/search/KRK1812EDI20121?marker=792630"
+   }
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "venue": "Freethiel Stadion",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "kickoff_local": "Sat 19 Dec 16:00",
+   "kickoff_pl": "Sat 19 Dec 16:00",
+   "date_local": "2026-12-19",
+   "round": "15",
+   "thesportsdb_event": "2496821",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 0,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 39,
+     "airlines": [
+      "Brussels Airlines",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": {
+      "status": "cached",
+      "price": 1285,
+      "currency": "PLN",
+      "airline": "SN",
+      "flight_number": "2556",
+      "departure_at": "2026-12-18T18:05:00+01:00",
+      "return_at": "2026-12-20T15:20:00+01:00",
+      "duration_to": 125,
+      "found_on": "2026-12-12",
+      "link": "https://www.aviasales.com/search/WAW1812BRU20121?t=SN17976171001797624600000125WAWBRU17977800001797786900000115BRUWAW_54900e2bd22cf72056a1109711d433b6_25764&search_date=12122026&expected_price_uuid=01a26a0c-262a-8030-29e3-e04bca633e36&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7k2PNmh5pcf8WHCLarpdOA&expected_price_source=share&expected_price_currency=pln&expected_price=1285",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-18",
+      "ret_date": "2026-12-20",
+      "out_kind": "day before"
+     },
+     "checked": true,
+     "check_link": "https://www.aviasales.com/search/WAW1812BRU20121?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 39,
+     "airlines": [
+      "Brussels Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1812BRU20121?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 39,
+     "airlines": [
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN1812BRU20121?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1812EIN20121?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI1812EIN20121?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1812EIN20121?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW1812EIN20121?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN1812EIN20121?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EIN",
+     "dest_name": "Eindhoven Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1812EIN20121?marker=792630"
+    }
+   ],
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "BRU",
+    "dest_name": "Brussels Airport",
+    "km_to_stadium": 39,
+    "airlines": [
+     "Brussels Airlines",
+     "LOT Polish Airlines"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1285,
+     "currency": "PLN",
+     "airline": "SN",
+     "flight_number": "2556",
+     "departure_at": "2026-12-18T18:05:00+01:00",
+     "return_at": "2026-12-20T15:20:00+01:00",
+     "duration_to": 125,
+     "found_on": "2026-12-12",
+     "link": "https://www.aviasales.com/search/WAW1812BRU20121?t=SN17976171001797624600000125WAWBRU17977800001797786900000115BRUWAW_54900e2bd22cf72056a1109711d433b6_25764&search_date=12122026&expected_price_uuid=01a26a0c-262a-8030-29e3-e04bca633e36&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7k2PNmh5pcf8WHCLarpdOA&expected_price_source=share&expected_price_currency=pln&expected_price=1285",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-18",
+     "ret_date": "2026-12-20",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW1812BRU20121?marker=792630"
    }
   },
   {
@@ -7077,15 +7077,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 277,
+      "price": 461,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "7026",
       "departure_at": "2026-12-18T19:20:00+01:00",
       "return_at": "2026-12-20T06:30:00+01:00",
       "duration_to": 140,
-      "found_on": "2026-12-13",
-      "link": "https://www.aviasales.com/search/WMI1812CIA20121?t=FR17976216001797630000000140WMICIA17977482001797756300000135CIAWMI_3c12d264fdd750c7b758444aa166bfda_5554&search_date=13122026&expected_price_uuid=01a27118-d4b0-8030-e4b2-afa48acf2254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=277",
+      "found_on": "2026-12-16",
+      "link": "https://www.aviasales.com/search/WMI1812CIA20121?t=FR17976216001797630000000140WMICIA17977482001797756300000135CIAWMI_3c12d264fdd750c7b758444aa166bfda_9232&search_date=16122026&expected_price_uuid=01a27fa9-a748-8030-6b64-174b2c2a1564&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=461",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-18",
       "ret_date": "2026-12-20",
@@ -7162,15 +7162,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 406,
+      "price": 409,
       "currency": "PLN",
       "airline": "W4",
       "flight_number": "1445",
       "departure_at": "2026-12-18T21:20:00+01:00",
       "return_at": "2026-12-20T08:40:00+01:00",
       "duration_to": 145,
-      "found_on": "2026-12-13",
-      "link": "https://www.aviasales.com/search/WAW1812FCO20121?t=W417976288001797637500000145WAWFCO17977560001797764700000145FCOWAW_f8eb992f89a1e12f0369f4cd6d3ce3bf_8132&search_date=13122026&expected_price_uuid=01a27118-d4b0-8030-e4b2-afa48acf2254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=406",
+      "found_on": "2026-12-16",
+      "link": "https://www.aviasales.com/search/WAW1812FCO20121?t=W417976288001797637500000145WAWFCO17977560001797764700000145FCOWAW_f8eb992f89a1e12f0369f4cd6d3ce3bf_8191&search_date=16122026&expected_price_uuid=01a27fa9-a748-8030-6b64-174b2c2a1564&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=409",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-18",
       "ret_date": "2026-12-20",
@@ -7277,32 +7277,33 @@
     }
    ],
    "cheapest": {
-    "origin": "WMI",
-    "dest": "CIA",
-    "dest_name": "Ciampino–G. B. Pastine International Airport",
-    "km_to_stadium": 19,
+    "origin": "KRK",
+    "dest": "FCO",
+    "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+    "km_to_stadium": 22,
     "airlines": [
-     "Ryanair"
+     "LOT Polish Airlines",
+     "Wizz Air"
     ],
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 277,
+     "price": 333,
      "currency": "PLN",
-     "airline": "FR",
-     "flight_number": "7026",
-     "departure_at": "2026-12-18T19:20:00+01:00",
-     "return_at": "2026-12-20T06:30:00+01:00",
-     "duration_to": 140,
-     "found_on": "2026-12-13",
-     "link": "https://www.aviasales.com/search/WMI1812CIA20121?t=FR17976216001797630000000140WMICIA17977482001797756300000135CIAWMI_3c12d264fdd750c7b758444aa166bfda_5554&search_date=13122026&expected_price_uuid=01a27118-d4b0-8030-e4b2-afa48acf2254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=277",
+     "airline": "W6",
+     "flight_number": "2061",
+     "departure_at": "2026-12-18T18:40:00+01:00",
+     "return_at": "2026-12-20T05:40:00+01:00",
+     "duration_to": 125,
+     "found_on": "2026-12-11",
+     "link": "https://www.aviasales.com/search/KRK1812FCO20121?t=W417976192001797626700000125KRKFCO17977452001797753000000130FCOKRK_d927b4dc119e211093b7e32f0538e009_6647&search_date=11122026&expected_price_uuid=01a26757-113b-8031-65e7-95aaa6280825&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oQ3XH7Ka_FM48fIXIZOpFQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=333",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2026-12-18",
      "ret_date": "2026-12-20",
      "out_kind": "day before"
     },
     "checked": true,
-    "check_link": "https://www.aviasales.com/search/WMI1812CIA20121?marker=792630"
+    "check_link": "https://www.aviasales.com/search/KRK1812FCO20121?marker=792630"
    }
   },
   {
@@ -8496,6 +8497,161 @@
    "cheapest": null
   },
   {
+   "league": "2. Bundesliga",
+   "home": "Heidenheim",
+   "away": "Eintracht Braunschweig",
+   "venue": "Voith-Arena",
+   "kickoff_utc": "2026-12-20T12:30:00+00:00",
+   "kickoff_local": "Sun 20 Dec 13:30",
+   "kickoff_pl": "Sun 20 Dec 13:30",
+   "date_local": "2026-12-20",
+   "round": "16",
+   "thesportsdb_event": "2511876",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 0,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "STR",
+     "dest_name": "Stuttgart Airport",
+     "km_to_stadium": 67,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1912STR21121?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "FMM",
+     "dest_name": "Memmingen Allgau Airport",
+     "km_to_stadium": 76,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1912FMM21121?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Darmstadt",
+   "away": "Greuther Fürth",
+   "venue": "Merck-Stadion am Böllenfalltor",
+   "kickoff_utc": "2026-12-20T12:30:00+00:00",
+   "kickoff_local": "Sun 20 Dec 13:30",
+   "kickoff_pl": "Sun 20 Dec 13:30",
+   "date_local": "2026-12-20",
+   "round": "16",
+   "thesportsdb_event": "2511877",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 0,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Air Dolomiti",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "El Al"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ1912FRA21121?marker=792630"
+    },
+    {
+     "origin": "BZG",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/BZG1912FRA21121?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
    "league": "Belgian Pro League",
    "home": "Standard Liège",
    "away": "Anderlecht",
@@ -8728,161 +8884,6 @@
     "checked": true,
     "check_link": "https://www.aviasales.com/search/WAW1912CRL21121?marker=792630"
    }
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Heidenheim",
-   "away": "Eintracht Braunschweig",
-   "venue": "Voith-Arena",
-   "kickoff_utc": "2026-12-20T12:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 13:30",
-   "kickoff_pl": "Sun 20 Dec 13:30",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2511876",
-   "flags": [],
-   "crosscheck": null,
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "KRK",
-     "dest": "STR",
-     "dest_name": "Stuttgart Airport",
-     "km_to_stadium": 67,
-     "airlines": [
-      "Eurowings"
-     ],
-     "seasonal_flag": true,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK1912STR21121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "FMM",
-     "dest_name": "Memmingen Allgau Airport",
-     "km_to_stadium": 76,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK1912FMM21121?marker=792630"
-    }
-   ],
-   "cheapest": null
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Darmstadt",
-   "away": "Greuther Fürth",
-   "venue": "Merck-Stadion am Böllenfalltor",
-   "kickoff_utc": "2026-12-20T12:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 13:30",
-   "kickoff_pl": "Sun 20 Dec 13:30",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2511877",
-   "flags": [],
-   "crosscheck": null,
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "LOT Polish Airlines",
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "GDN",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/GDN1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "WRO",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "Air Dolomiti",
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WRO1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "POZ",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/POZ1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "LUZ",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "El Al"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/LUZ1912FRA21121?marker=792630"
-    },
-    {
-     "origin": "BZG",
-     "dest": "FRA",
-     "dest_name": "Frankfurt Main Airport",
-     "km_to_stadium": 20,
-     "airlines": [
-      "Lufthansa"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/BZG1912FRA21121?marker=792630"
-    }
-   ],
-   "cheapest": null
   },
   {
    "league": "La Liga",
@@ -12362,7 +12363,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ1912BGY21121?marker=792630"
     },
     {
@@ -16693,64 +16694,6 @@
    "cheapest": null
   },
   {
-   "league": "Belgian Pro League",
-   "home": "Kortrijk",
-   "away": "Cercle Brugge",
-   "venue": "Guldensporenstadion",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 16:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "16",
-   "thesportsdb_event": "2496831",
-   "flags": [],
-   "crosscheck": null,
-   "weekend": 1,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 87,
-     "airlines": [
-      "Brussels Airlines",
-      "LOT Polish Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW2512BRU27121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 87,
-     "airlines": [
-      "Brussels Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK2512BRU27121?marker=792630"
-    },
-    {
-     "origin": "GDN",
-     "dest": "BRU",
-     "dest_name": "Brussels Airport",
-     "km_to_stadium": 87,
-     "airlines": [
-      "LOT Polish Airlines"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/GDN2512BRU27121?marker=792630"
-    }
-   ],
-   "cheapest": null
-  },
-  {
    "league": "Scottish Premiership",
    "home": "Celtic",
    "away": "Motherwell",
@@ -17277,6 +17220,64 @@
      "fare": null,
      "checked": false,
      "check_link": "https://www.aviasales.com/search/WRO2512GLA27121?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "venue": "Guldensporenstadion",
+   "kickoff_utc": "2026-12-26T15:00:00+00:00",
+   "kickoff_local": "Sat 26 Dec 16:00",
+   "kickoff_pl": "Sat 26 Dec 16:00",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496831",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 87,
+     "airlines": [
+      "Brussels Airlines",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW2512BRU27121?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 87,
+     "airlines": [
+      "Brussels Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK2512BRU27121?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BRU",
+     "dest_name": "Brussels Airport",
+     "km_to_stadium": 87,
+     "airlines": [
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN2512BRU27121?marker=792630"
     }
    ],
    "cheapest": null
