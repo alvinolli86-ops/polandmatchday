@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:18:26+00:00",
+ "generated": "2026-12-16T15:21:08+00:00",
  "window": [
   "2026-12-18",
   "2026-12-28"
@@ -87,72 +87,56 @@
   },
   "2. Bundesliga": {
    "thesportsdb_id": 4399,
-   "rounds_fetched": [
-    21
-   ],
+   "rounds_fetched": [],
    "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 16: HTTP Error 429: Too Many Requests",
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
    ],
    "kept_previous": 9
   },
   "Ligue 1": {
    "thesportsdb_id": 4334,
-   "rounds_fetched": [
-    15,
-    16,
-    17
-   ],
-   "matches": 0,
-   "crosschecked": 24,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Eredivisie": {
-   "thesportsdb_id": 4337,
-   "rounds_fetched": [
-    17,
-    18,
-    19
-   ],
-   "matches": 9,
-   "crosschecked": 18,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Primeira Liga": {
-   "thesportsdb_id": 4344,
-   "rounds_fetched": [
-    20
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 15: HTTP Error 429: Too Many Requests",
-    "round 16: HTTP Error 429: Too Many Requests",
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Eredivisie": {
+   "thesportsdb_id": 4337,
+   "rounds_fetched": [],
+   "matches": 9,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 9
+  },
+  "Primeira Liga": {
+   "thesportsdb_id": 4344,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
    ]
   },
   "Scottish Premiership": {
    "thesportsdb_id": 4330,
-   "rounds_fetched": [
-    19,
-    20,
-    21
-   ],
+   "rounds_fetched": [],
    "matches": 12,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 12
   },
   "Austrian Bundesliga": {
    "thesportsdb_id": 4621,
@@ -177,24 +161,25 @@
   },
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    19
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
-   "rounds_fetched": [],
-   "matches": 9,
+   "rounds_fetched": [
+    15,
+    16,
+    17
+   ],
+   "matches": 18,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 9
+   "errors": []
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
@@ -668,6 +653,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "venue": "Freethiel Stadion",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "kickoff_local": "Sat 19 Dec 16:00",
+   "kickoff_pl": "Sat 19 Dec 16:00",
+   "date_local": "2026-12-19",
+   "round": "15",
+   "thesportsdb_event": "2496821",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Hibernian",
    "away": "St Johnstone",
@@ -720,20 +719,6 @@
    "date_local": "2026-12-19",
    "round": "19",
    "thesportsdb_event": "2494523",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Beveren",
-   "away": "Mechelen",
-   "venue": "Freethiel Stadion",
-   "kickoff_utc": "2026-12-19T15:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 16:00",
-   "kickoff_pl": "Sat 19 Dec 16:00",
-   "date_local": "2026-12-19",
-   "round": "15",
-   "thesportsdb_event": "2496821",
    "flags": [],
    "crosscheck": null
   },
@@ -1018,6 +1003,20 @@
    "crosscheck": null
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Standard Liège",
+   "away": "Anderlecht",
+   "venue": "Stade Maurice Dufrasne",
+   "kickoff_utc": "2026-12-20T12:30:00+00:00",
+   "kickoff_local": "Sun 20 Dec 13:30",
+   "kickoff_pl": "Sun 20 Dec 13:30",
+   "date_local": "2026-12-20",
+   "round": "15",
+   "thesportsdb_event": "2496818",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "2. Bundesliga",
    "home": "Hannover 96",
    "away": "Kaiserslautern",
@@ -1056,20 +1055,6 @@
    "date_local": "2026-12-20",
    "round": "16",
    "thesportsdb_event": "2511877",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Standard Liège",
-   "away": "Anderlecht",
-   "venue": "Stade Maurice Dufrasne",
-   "kickoff_utc": "2026-12-20T12:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 13:30",
-   "kickoff_pl": "Sun 20 Dec 13:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2496818",
    "flags": [],
    "crosscheck": null
   },
@@ -1522,6 +1507,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "venue": "Jan Breydel Stadium",
+   "kickoff_utc": "2026-12-26T12:30:00+00:00",
+   "kickoff_local": "Sat 26 Dec 13:30",
+   "kickoff_pl": "Sat 26 Dec 13:30",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496828",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Premier League",
    "home": "Fulham",
    "away": "Brighton and Hove Albion",
@@ -1718,6 +1717,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "venue": "Guldensporenstadion",
+   "kickoff_utc": "2026-12-26T15:00:00+00:00",
+   "kickoff_local": "Sat 26 Dec 16:00",
+   "kickoff_pl": "Sat 26 Dec 16:00",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496831",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Celtic",
    "away": "Motherwell",
@@ -1774,6 +1787,20 @@
    "crosscheck": null
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "venue": "King Power at Den Dreef Stadion",
+   "kickoff_utc": "2026-12-26T17:15:00+00:00",
+   "kickoff_local": "Sat 26 Dec 18:15",
+   "kickoff_pl": "Sat 26 Dec 18:15",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496825",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Premier League",
    "home": "Hull City",
    "away": "Liverpool",
@@ -1798,6 +1825,34 @@
    "date_local": "2026-12-26",
    "round": "20",
    "thesportsdb_event": "2494525",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Standard Liège",
+   "away": "Union Saint-Gilloise",
+   "venue": "Stade Maurice Dufrasne",
+   "kickoff_utc": "2026-12-26T19:45:00+00:00",
+   "kickoff_local": "Sat 26 Dec 20:45",
+   "kickoff_pl": "Sat 26 Dec 20:45",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496830",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "RAAL La Louvière",
+   "away": "Beveren",
+   "venue": "Easi Arena",
+   "kickoff_utc": "2026-12-26T19:45:00+00:00",
+   "kickoff_local": "Sat 26 Dec 20:45",
+   "kickoff_pl": "Sat 26 Dec 20:45",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496833",
    "flags": [],
    "crosscheck": null
   },
@@ -1830,6 +1885,20 @@
    "crosscheck": null
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "venue": "Lotto Park",
+   "kickoff_utc": "2026-12-27T12:30:00+00:00",
+   "kickoff_local": "Sun 27 Dec 13:30",
+   "kickoff_pl": "Sun 27 Dec 13:30",
+   "date_local": "2026-12-27",
+   "round": "16",
+   "thesportsdb_event": "2496827",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Chelsea",
@@ -1844,6 +1913,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Belgian Pro League",
+   "home": "Genk",
+   "away": "Lommel",
+   "venue": "Cegeka Arena",
+   "kickoff_utc": "2026-12-27T15:00:00+00:00",
+   "kickoff_local": "Sun 27 Dec 16:00",
+   "kickoff_pl": "Sun 27 Dec 16:00",
+   "date_local": "2026-12-27",
+   "round": "16",
+   "thesportsdb_event": "2496832",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Premier League",
    "home": "Manchester United",
    "away": "Nottingham Forest",
@@ -1856,6 +1939,34 @@
    "thesportsdb_event": "2494160",
    "flags": [],
    "crosscheck": "agrees (date+time)"
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Gent",
+   "away": "Antwerp",
+   "venue": "Planet Group Arena",
+   "kickoff_utc": "2026-12-27T17:30:00+00:00",
+   "kickoff_local": "Sun 27 Dec 18:30",
+   "kickoff_pl": "Sun 27 Dec 18:30",
+   "date_local": "2026-12-27",
+   "round": "16",
+   "thesportsdb_event": "2496829",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "venue": "AFAS Stadion Mechelen",
+   "kickoff_utc": "2026-12-27T18:15:00+00:00",
+   "kickoff_local": "Sun 27 Dec 19:15",
+   "kickoff_pl": "Sun 27 Dec 19:15",
+   "date_local": "2026-12-27",
+   "round": "16",
+   "thesportsdb_event": "2496826",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Premier League",

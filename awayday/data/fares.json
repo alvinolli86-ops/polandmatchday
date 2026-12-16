@@ -1,22 +1,7 @@
 {
- "fetched": "2026-12-16T00:29:39+00:00",
+ "fetched": "2026-12-16T15:29:45+00:00",
  "provider": "Travelpayouts Aviasales Data API v3 prices_for_dates (market=pl, currency=pln, direct only; month range if exact dates are empty)",
  "quotes": {
-  "GDN|AMS|2026-12-19|2026-12-20": {
-   "status": "cached",
-   "price": 1706,
-   "currency": "PLN",
-   "airline": "KL",
-   "flight_number": "1304",
-   "departure_at": "2026-12-19T11:45:00+01:00",
-   "return_at": "2026-12-20T15:55:00+01:00",
-   "duration_to": 110,
-   "found_on": "2026-12-09",
-   "link": "https://www.aviasales.com/search/GDN1912AMS20121?t=KL17976807001797687300000110GDNAMS17977821001797788100000100AMSGDN_0f1b168969e3ad624bc0cac9e2be49c9_34589&search_date=09122026&expected_price_uuid=01a258ff-fd8e-8031-2f52-c0922cfdcc4c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YzUP4BG5NYshovdNOxFlvQ&expected_price_source=share&expected_price_currency=pln&expected_price=1706",
-   "note": "Cached fare found by Aviasales users, not live.",
-   "out_date": "2026-12-19",
-   "ret_date": "2026-12-20"
-  },
   "GDN|BGY|2026-12-19|2026-12-20": {
    "status": "cached",
    "price": 315,
@@ -287,21 +272,6 @@
    "out_date": "2026-12-18",
    "ret_date": "2026-12-20"
   },
-  "POZ|BGY|2026-12-19|2026-12-20": {
-   "status": "cached",
-   "price": 258,
-   "currency": "PLN",
-   "airline": "FR",
-   "flight_number": "3594",
-   "departure_at": "2026-12-19T15:05:00+01:00",
-   "return_at": "2026-12-20T18:35:00+01:00",
-   "duration_to": 110,
-   "found_on": "2026-12-09",
-   "link": "https://www.aviasales.com/search/POZ1912BGY20121?t=FR17976927001797699300000110POZBGY17977917001797798000000105BGYPOZ_2587d334f315d458645b03d88dffefa8_5220&search_date=09122026&expected_price_uuid=01a25a04-8275-8030-e0c8-c5dd54065853&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WyoFp5ECvswX1irQYilWeg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=258",
-   "note": "Cached fare found by Aviasales users, not live.",
-   "out_date": "2026-12-19",
-   "ret_date": "2026-12-20"
-  },
   "POZ|CIA|2026-12-17|2026-12-19": {
    "status": "cached",
    "price": 562,
@@ -343,36 +313,6 @@
    "duration_to": 130,
    "found_on": "2026-12-15",
    "link": "https://www.aviasales.com/search/POZ1912CIA20121?t=FR17976909001797698700000130POZCIA17977599001797767700000130CIAPOZ_85e10fdfe1511f0506a7a84d00d51746_6828&search_date=15122026&expected_price_uuid=01a27a9b-b36b-8030-6ca3-286f632e78a3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ijXacJ6Cau_WGtYcWWzZvA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=340",
-   "note": "Cached fare found by Aviasales users, not live.",
-   "out_date": "2026-12-19",
-   "ret_date": "2026-12-20"
-  },
-  "POZ|LTN|2026-12-19|2026-12-20": {
-   "status": "cached",
-   "price": 706,
-   "currency": "PLN",
-   "airline": "W9",
-   "flight_number": "5390",
-   "departure_at": "2026-12-19T11:25:00+01:00",
-   "return_at": "2026-12-20T07:45:00Z",
-   "duration_to": 135,
-   "found_on": "2026-12-09",
-   "link": "https://www.aviasales.com/search/POZ1912LTN20121?t=W917976795001797684000000135POZLTN17977527001797763800000125LTNPOZ_e9e20ab76250aadc1c620e6cf0c84d77_14308&search_date=09122026&expected_price_uuid=01a25a04-827a-8031-6d56-6a6168e265fb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Gj0cBbtLlXwkz62sB4gYQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=706",
-   "note": "Cached fare found by Aviasales users, not live.",
-   "out_date": "2026-12-19",
-   "ret_date": "2026-12-20"
-  },
-  "POZ|STN|2026-12-19|2026-12-20": {
-   "status": "cached",
-   "price": 574,
-   "currency": "PLN",
-   "airline": "FR",
-   "flight_number": "1751",
-   "departure_at": "2026-12-19T20:45:00+01:00",
-   "return_at": "2026-12-20T07:35:00Z",
-   "duration_to": 130,
-   "found_on": "2026-12-09",
-   "link": "https://www.aviasales.com/search/POZ1912STN20121?t=FR17977131001797717300000130POZSTN17977521001797762900000120STNPOZ_404f4e6cdb11b7175969ae3717efce05_11628&search_date=09122026&expected_price_uuid=01a25a04-827a-8031-6d56-6a6168e265fb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FrBO4qRsyUa9qb6QiOx03w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=574",
    "note": "Cached fare found by Aviasales users, not live.",
    "out_date": "2026-12-19",
    "ret_date": "2026-12-20"
