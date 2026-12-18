@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:30:00+00:00",
+ "generated": "2026-12-18T20:29:45+00:00",
  "window": [
   "2026-12-18",
   "2026-12-28"
@@ -47,18 +47,18 @@
    "thesportsdb_id": 4335,
    "rounds_fetched": [
     17,
-    23,
+    18,
     24
    ],
    "matches": 10,
-   "crosschecked": 9,
+   "crosschecked": 18,
    "conflicts": 0,
    "errors": [
-    "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
     "round 20: HTTP Error 429: Too Many Requests",
     "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
@@ -87,57 +87,73 @@
   },
   "2. Bundesliga": {
    "thesportsdb_id": 4399,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    21
+   ],
    "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 16: HTTP Error 429: Too Many Requests",
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests"
    ],
    "kept_previous": 9
   },
   "Ligue 1": {
    "thesportsdb_id": 4334,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    15,
+    16,
+    17
+   ],
    "matches": 0,
-   "crosschecked": 0,
+   "crosschecked": 24,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Eredivisie": {
    "thesportsdb_id": 4337,
-   "rounds_fetched": [],
-   "matches": 9,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+   "rounds_fetched": [
+    17,
+    18,
+    19
    ],
-   "kept_previous": 9
+   "matches": 9,
+   "crosschecked": 18,
+   "conflicts": 0,
+   "errors": []
   },
   "Primeira Liga": {
    "thesportsdb_id": 4344,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    20
+   ],
    "matches": 7,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 15: HTTP Error 429: Too Many Requests",
+    "round 16: HTTP Error 429: Too Many Requests",
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests"
    ],
    "kept_previous": 7
   },
   "Scottish Premiership": {
    "thesportsdb_id": 4330,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    19,
+    20,
+    21
+   ],
    "matches": 12,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 12
+   "errors": []
   },
   "Austrian Bundesliga": {
    "thesportsdb_id": 4621,
@@ -163,42 +179,50 @@
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
    "rounds_fetched": [
-    19
+    24,
+    25,
+    26
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
    "rounds_fetched": [
     15,
     16,
-    22
+    17
    ],
    "matches": 18,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
    "rounds_fetched": [
     18,
     19,
-    20
+    25
    ],
    "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests",
+    "round 24: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
@@ -661,20 +685,6 @@
    "crosscheck": "agrees (date+time)"
   },
   {
-   "league": "Belgian Pro League",
-   "home": "Beveren",
-   "away": "Mechelen",
-   "venue": "Freethiel Stadion",
-   "kickoff_utc": "2026-12-19T15:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 16:00",
-   "kickoff_pl": "Sat 19 Dec 16:00",
-   "date_local": "2026-12-19",
-   "round": "15",
-   "thesportsdb_event": "2496821",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Scottish Premiership",
    "home": "Hibernian",
    "away": "St Johnstone",
@@ -727,6 +737,20 @@
    "date_local": "2026-12-19",
    "round": "19",
    "thesportsdb_event": "2494523",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "venue": "Freethiel Stadion",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "kickoff_local": "Sat 19 Dec 16:00",
+   "kickoff_pl": "Sat 19 Dec 16:00",
+   "date_local": "2026-12-19",
+   "round": "15",
+   "thesportsdb_event": "2496821",
    "flags": [],
    "crosscheck": null
   },
@@ -1823,20 +1847,6 @@
    "crosscheck": "agrees (date+time)"
   },
   {
-   "league": "Belgian Pro League",
-   "home": "Kortrijk",
-   "away": "Cercle Brugge",
-   "venue": "Guldensporenstadion",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 16:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "16",
-   "thesportsdb_event": "2496831",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
    "league": "Scottish Premiership",
    "home": "Celtic",
    "away": "Motherwell",
@@ -1889,6 +1899,20 @@
    "date_local": "2026-12-26",
    "round": "20",
    "thesportsdb_event": "2494529",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Belgian Pro League",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "venue": "Guldensporenstadion",
+   "kickoff_utc": "2026-12-26T15:00:00+00:00",
+   "kickoff_local": "Sat 26 Dec 16:00",
+   "kickoff_pl": "Sat 26 Dec 16:00",
+   "date_local": "2026-12-26",
+   "round": "16",
+   "thesportsdb_event": "2496831",
    "flags": [],
    "crosscheck": null
   },
