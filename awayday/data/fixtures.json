@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:29:45+00:00",
+ "generated": "2026-12-19T09:59:49+00:00",
  "window": [
   "2026-12-18",
   "2026-12-28"
@@ -38,8 +38,8 @@
     23,
     24
    ],
-   "matches": 24,
-   "crosschecked": 24,
+   "matches": 23,
+   "crosschecked": 23,
    "conflicts": 0,
    "errors": []
   },
@@ -48,100 +48,78 @@
    "rounds_fetched": [
     17,
     18,
-    24
+    19
    ],
    "matches": 10,
-   "crosschecked": 18,
+   "crosschecked": 27,
    "conflicts": 0,
-   "errors": [
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Serie A": {
    "thesportsdb_id": 4332,
-   "rounds_fetched": [
-    16,
-    17,
-    18
-   ],
-   "matches": 10,
-   "crosschecked": 20,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Bundesliga": {
-   "thesportsdb_id": 4331,
-   "rounds_fetched": [
-    14,
-    15,
-    16
-   ],
-   "matches": 9,
-   "crosschecked": 16,
-   "conflicts": 0,
-   "errors": []
-  },
-  "2. Bundesliga": {
-   "thesportsdb_id": 4399,
-   "rounds_fetched": [
-    21
-   ],
-   "matches": 9,
+   "rounds_fetched": [],
+   "matches": 8,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 16: HTTP Error 429: Too Many Requests",
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
    ],
-   "kept_previous": 9
+   "kept_previous": 8
+  },
+  "Bundesliga": {
+   "thesportsdb_id": 4331,
+   "rounds_fetched": [],
+   "matches": 8,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 8
+  },
+  "2. Bundesliga": {
+   "thesportsdb_id": 4399,
+   "rounds_fetched": [],
+   "matches": 7,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 7
   },
   "Ligue 1": {
    "thesportsdb_id": 4334,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Eredivisie": {
+   "thesportsdb_id": 4337,
+   "rounds_fetched": [],
+   "matches": 8,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 8
+  },
+  "Primeira Liga": {
+   "thesportsdb_id": 4344,
    "rounds_fetched": [
     15,
     16,
     17
    ],
-   "matches": 0,
-   "crosschecked": 24,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Eredivisie": {
-   "thesportsdb_id": 4337,
-   "rounds_fetched": [
-    17,
-    18,
-    19
-   ],
-   "matches": 9,
+   "matches": 11,
    "crosschecked": 18,
-   "conflicts": 0,
+   "conflicts": 2,
    "errors": []
-  },
-  "Primeira Liga": {
-   "thesportsdb_id": 4344,
-   "rounds_fetched": [
-    20
-   ],
-   "matches": 7,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "round 15: HTTP Error 429: Too Many Requests",
-    "round 16: HTTP Error 429: Too Many Requests",
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 7
   },
   "Scottish Premiership": {
    "thesportsdb_id": 4330,
@@ -159,17 +137,25 @@
    "thesportsdb_id": 4621,
    "rounds_fetched": [
     17,
-    18
+    23,
+    24
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Czech First League": {
    "thesportsdb_id": 4631,
    "rounds_fetched": [
-    19
+    19,
+    20
    ],
    "matches": 0,
    "crosschecked": 0,
@@ -179,50 +165,42 @@
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
    "rounds_fetched": [
-    24,
-    25,
-    26
+    19
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
    "rounds_fetched": [
     15,
     16,
-    17
+    22
    ],
-   "matches": 18,
+   "matches": 17,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
    "rounds_fetched": [
     18,
     19,
-    25
+    20
    ],
    "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests",
-    "round 24: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
@@ -236,118 +214,6 @@
   }
  },
  "matches": [
-  {
-   "league": "Serie A",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "venue": "Stadio Benito Stirpe",
-   "kickoff_utc": "2026-12-18T17:30:00+00:00",
-   "kickoff_local": "Fri 18 Dec 18:30",
-   "kickoff_pl": "Fri 18 Dec 18:30",
-   "date_local": "2026-12-18",
-   "round": "16",
-   "thesportsdb_event": "2482295",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Nürnberg",
-   "away": "Osnabrück",
-   "venue": "Max-Morlock-Stadion",
-   "kickoff_utc": "2026-12-18T17:30:00+00:00",
-   "kickoff_local": "Fri 18 Dec 18:30",
-   "kickoff_pl": "Fri 18 Dec 18:30",
-   "date_local": "2026-12-18",
-   "round": "16",
-   "thesportsdb_event": "2511874",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Energie Cottbus",
-   "away": "Holstein Kiel",
-   "venue": "LEAG Energie Stadion",
-   "kickoff_utc": "2026-12-18T17:30:00+00:00",
-   "kickoff_local": "Fri 18 Dec 18:30",
-   "kickoff_pl": "Fri 18 Dec 18:30",
-   "date_local": "2026-12-18",
-   "round": "16",
-   "thesportsdb_event": "2511880",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Telstar",
-   "away": "Willem II",
-   "venue": "711 Stadion",
-   "kickoff_utc": "2026-12-18T19:00:00+00:00",
-   "kickoff_local": "Fri 18 Dec 20:00",
-   "kickoff_pl": "Fri 18 Dec 20:00",
-   "date_local": "2026-12-18",
-   "round": "17",
-   "thesportsdb_event": "2489218",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "venue": "Allianz Arena",
-   "kickoff_utc": "2026-12-18T19:30:00+00:00",
-   "kickoff_local": "Fri 18 Dec 20:30",
-   "kickoff_pl": "Fri 18 Dec 20:30",
-   "date_local": "2026-12-18",
-   "round": "14",
-   "thesportsdb_event": "2508846",
-   "flags": [],
-   "crosscheck": "not found in openfootball"
-  },
-  {
-   "league": "Serie A",
-   "home": "Lecce",
-   "away": "Inter Milan",
-   "venue": "Stadio Via del mare",
-   "kickoff_utc": "2026-12-18T19:45:00+00:00",
-   "kickoff_local": "Fri 18 Dec 20:45",
-   "kickoff_pl": "Fri 18 Dec 20:45",
-   "date_local": "2026-12-18",
-   "round": "16",
-   "thesportsdb_event": "2482297",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Antwerp",
-   "away": "Oud-Heverlee Leuven",
-   "venue": "Bosuilstadion",
-   "kickoff_utc": "2026-12-18T19:45:00+00:00",
-   "kickoff_local": "Fri 18 Dec 20:45",
-   "kickoff_pl": "Fri 18 Dec 20:45",
-   "date_local": "2026-12-18",
-   "round": "15",
-   "thesportsdb_event": "2496822",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Championship",
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "venue": "The Hawthorns",
-   "kickoff_utc": "2026-12-18T20:00:00+00:00",
-   "kickoff_local": "Fri 18 Dec 20:00",
-   "kickoff_pl": "Fri 18 Dec 21:00",
-   "date_local": "2026-12-18",
-   "round": "22",
-   "thesportsdb_event": "2501507",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
   {
    "league": "2. Bundesliga",
    "home": "Wolfsburg",
@@ -783,20 +649,6 @@
    "crosscheck": "not found in openfootball"
   },
   {
-   "league": "Serie A",
-   "home": "AC Milan",
-   "away": "Como",
-   "venue": "Stadio Giuseppe Meazza",
-   "kickoff_utc": "2026-12-19T17:00:00+00:00",
-   "kickoff_local": "Sat 19 Dec 18:00",
-   "kickoff_pl": "Sat 19 Dec 18:00",
-   "date_local": "2026-12-19",
-   "round": "16",
-   "thesportsdb_event": "2482289",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Swiss Super League",
    "home": "Grasshoppers",
    "away": "Luzern",
@@ -823,6 +675,20 @@
    "thesportsdb_event": "2493432",
    "flags": [],
    "crosscheck": null
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Como",
+   "venue": "Stadio Giuseppe Meazza",
+   "kickoff_utc": "2026-12-19T17:00:00+00:00",
+   "kickoff_local": "Sat 19 Dec 18:00",
+   "kickoff_pl": "Sat 19 Dec 18:00",
+   "date_local": "2026-12-19",
+   "round": "16",
+   "thesportsdb_event": "2482289",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Belgian Pro League",
@@ -937,20 +803,6 @@
    "crosscheck": null
   },
   {
-   "league": "Serie A",
-   "home": "Roma",
-   "away": "Juventus",
-   "venue": "Stadio Olimpico",
-   "kickoff_utc": "2026-12-19T19:45:00+00:00",
-   "kickoff_local": "Sat 19 Dec 20:45",
-   "kickoff_pl": "Sat 19 Dec 20:45",
-   "date_local": "2026-12-19",
-   "round": "16",
-   "thesportsdb_event": "2482291",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Belgian Pro League",
    "home": "Lommel",
    "away": "RAAL La Louvière",
@@ -977,6 +829,20 @@
    "thesportsdb_event": "2496820",
    "flags": [],
    "crosscheck": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Roma",
+   "away": "Juventus",
+   "venue": "Stadio Olimpico",
+   "kickoff_utc": "2026-12-19T19:45:00+00:00",
+   "kickoff_local": "Sat 19 Dec 20:45",
+   "kickoff_pl": "Sat 19 Dec 20:45",
+   "date_local": "2026-12-19",
+   "round": "16",
+   "thesportsdb_event": "2482291",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "La Liga",
@@ -1245,20 +1111,6 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
-   "league": "Bundesliga",
-   "home": "Freiburg",
-   "away": "Stuttgart",
-   "venue": "Europa-Park Stadion",
-   "kickoff_utc": "2026-12-20T14:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 15:30",
-   "kickoff_pl": "Sun 20 Dec 15:30",
-   "date_local": "2026-12-20",
-   "round": "14",
-   "thesportsdb_event": "2508847",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
    "league": "Scottish Premiership",
    "home": "Rangers",
    "away": "Heart of Midlothian",
@@ -1271,6 +1123,20 @@
    "thesportsdb_event": "2494522",
    "flags": [],
    "crosscheck": null
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "venue": "Europa-Park Stadion",
+   "kickoff_utc": "2026-12-20T14:30:00+00:00",
+   "kickoff_local": "Sun 20 Dec 15:30",
+   "kickoff_pl": "Sun 20 Dec 15:30",
+   "date_local": "2026-12-20",
+   "round": "14",
+   "thesportsdb_event": "2508847",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Belgian Pro League",
@@ -1301,6 +1167,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Primeira Liga",
+   "home": "Nacional de Madeira",
+   "away": "Moreirense",
+   "venue": "Estádio da Madeira",
+   "kickoff_utc": "2026-12-20T15:30:00+00:00",
+   "kickoff_local": "Sun 20 Dec 15:30",
+   "kickoff_pl": "Sun 20 Dec 16:30",
+   "date_local": "2026-12-20",
+   "round": "15",
+   "thesportsdb_event": "2514061",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Swiss Super League",
    "home": "Thun",
    "away": "Sion",
@@ -1327,20 +1207,6 @@
    "thesportsdb_event": "2493433",
    "flags": [],
    "crosscheck": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Nacional de Madeira",
-   "away": "Moreirense",
-   "venue": "Estádio da Madeira",
-   "kickoff_utc": "2026-12-20T15:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 15:30",
-   "kickoff_pl": "Sun 20 Dec 16:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2514061",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Eredivisie",
@@ -2057,6 +1923,20 @@
    "crosscheck": null
   },
   {
+   "league": "Primeira Liga",
+   "home": "Santa Clara",
+   "away": "Estrela Amadora",
+   "venue": "Estádio de São Miguel",
+   "kickoff_utc": "2026-12-27T15:30:00+00:00",
+   "kickoff_local": "Sun 27 Dec 15:30",
+   "kickoff_pl": "Sun 27 Dec 16:30",
+   "date_local": "2026-12-27",
+   "round": "16",
+   "thesportsdb_event": "2514074",
+   "flags": [],
+   "crosscheck": "not found in openfootball"
+  },
+  {
    "league": "Premier League",
    "home": "Manchester United",
    "away": "Nottingham Forest",
@@ -2111,6 +1991,48 @@
    "thesportsdb_event": "2494165",
    "flags": [],
    "crosscheck": "agrees (date+time)"
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Marítimo",
+   "away": "Braga",
+   "venue": "Estádio do Marítimo",
+   "kickoff_utc": "2026-12-28T18:00:00+00:00",
+   "kickoff_local": "Mon 28 Dec 18:00",
+   "kickoff_pl": "Mon 28 Dec 19:00",
+   "date_local": "2026-12-28",
+   "round": "16",
+   "thesportsdb_event": "2514071",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "venue": "Estádio Cidade de Barcelos",
+   "kickoff_utc": "2026-12-28T18:45:00+00:00",
+   "kickoff_local": "Mon 28 Dec 18:45",
+   "kickoff_pl": "Mon 28 Dec 19:45",
+   "date_local": "2026-12-28",
+   "round": "16",
+   "thesportsdb_event": "2514076",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Porto",
+   "away": "Nacional de Madeira",
+   "venue": "Estádio do Dragão",
+   "kickoff_utc": "2026-12-28T20:45:00+00:00",
+   "kickoff_local": "Mon 28 Dec 20:45",
+   "kickoff_pl": "Mon 28 Dec 21:45",
+   "date_local": "2026-12-28",
+   "round": "16",
+   "thesportsdb_event": "2514070",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   }
  ]
 }
