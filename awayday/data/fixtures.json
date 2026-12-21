@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:00:04+00:00",
+ "generated": "2026-12-21T11:44:09+00:00",
  "window": [
   "2026-12-18",
   "2026-12-28"
@@ -26,9 +26,9 @@
     17,
     18
    ],
-   "matches": 15,
-   "crosschecked": 13,
-   "conflicts": 4,
+   "matches": 11,
+   "crosschecked": 10,
+   "conflicts": 1,
    "errors": []
   },
   "Championship": {
@@ -140,8 +140,8 @@
     16,
     17
    ],
-   "matches": 9,
-   "crosschecked": 16,
+   "matches": 6,
+   "crosschecked": 14,
    "conflicts": 2,
    "errors": []
   },
@@ -191,24 +191,23 @@
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
    "rounds_fetched": [],
-   "matches": 13,
+   "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
     "next: HTTP Error 429: Too Many Requests"
    ],
-   "kept_previous": 13
+   "kept_previous": 9
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
    "rounds_fetched": [],
-   "matches": 3,
+   "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
     "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 3
+   ]
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
@@ -222,202 +221,6 @@
   }
  },
  "matches": [
-  {
-   "league": "Belgian Pro League",
-   "home": "Standard Liège",
-   "away": "Anderlecht",
-   "venue": "Stade Maurice Dufrasne",
-   "kickoff_utc": "2026-12-20T12:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 13:30",
-   "kickoff_pl": "Sun 20 Dec 13:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2496818",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Vaduz",
-   "away": "Lugano",
-   "venue": "Rheinpark Stadion",
-   "kickoff_utc": "2026-12-20T13:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 14:00",
-   "kickoff_pl": "Sun 20 Dec 14:00",
-   "date_local": "2026-12-20",
-   "round": "18",
-   "thesportsdb_event": "2493429",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Premier League",
-   "home": "Brighton and Hove Albion",
-   "away": "Ipswich Town",
-   "venue": "American Express Stadium",
-   "kickoff_utc": "2026-12-20T14:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 14:00",
-   "kickoff_pl": "Sun 20 Dec 15:00",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2494155",
-   "flags": [],
-   "crosscheck": "not found in openfootball"
-  },
-  {
-   "league": "Premier League",
-   "home": "Nottingham Forest",
-   "away": "Everton",
-   "venue": "City Ground",
-   "kickoff_utc": "2026-12-20T14:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 14:00",
-   "kickoff_pl": "Sun 20 Dec 15:00",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2494158",
-   "flags": [],
-   "crosscheck": "CONFLICT: openfootball has 2026-12-19 15:00"
-  },
-  {
-   "league": "Premier League",
-   "home": "Sunderland",
-   "away": "Crystal Palace",
-   "venue": "Stadium of Light",
-   "kickoff_utc": "2026-12-20T14:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 14:00",
-   "kickoff_pl": "Sun 20 Dec 15:00",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2494159",
-   "flags": [],
-   "crosscheck": "CONFLICT: openfootball has 2026-12-19 15:00"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Sint-Truiden",
-   "away": "Kortrijk",
-   "venue": "Daio Wasabi Stayen Stadium",
-   "kickoff_utc": "2026-12-20T15:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 16:00",
-   "kickoff_pl": "Sun 20 Dec 16:00",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2496819",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Nacional de Madeira",
-   "away": "Moreirense",
-   "venue": "Estádio da Madeira",
-   "kickoff_utc": "2026-12-20T15:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 15:30",
-   "kickoff_pl": "Sun 20 Dec 16:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2514061",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Thun",
-   "away": "Sion",
-   "venue": "Stockhorn Arena",
-   "kickoff_utc": "2026-12-20T15:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 16:30",
-   "kickoff_pl": "Sun 20 Dec 16:30",
-   "date_local": "2026-12-20",
-   "round": "18",
-   "thesportsdb_event": "2493430",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Swiss Super League",
-   "home": "Servette",
-   "away": "Young Boys",
-   "venue": "Stade de Genève",
-   "kickoff_utc": "2026-12-20T15:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 16:30",
-   "kickoff_pl": "Sun 20 Dec 16:30",
-   "date_local": "2026-12-20",
-   "round": "18",
-   "thesportsdb_event": "2493433",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Premier League",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "venue": "Emirates Stadium",
-   "kickoff_utc": "2026-12-20T16:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 16:30",
-   "kickoff_pl": "Sun 20 Dec 17:30",
-   "date_local": "2026-12-20",
-   "round": "16",
-   "thesportsdb_event": "2494152",
-   "flags": [],
-   "crosscheck": "CONFLICT: openfootball has 2026-12-19 15:00"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Union Saint-Gilloise",
-   "away": "Club Brugge",
-   "venue": "Joseph Marien Stadium",
-   "kickoff_utc": "2026-12-20T17:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 18:30",
-   "kickoff_pl": "Sun 20 Dec 18:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2496824",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Estrela Amadora",
-   "away": "Marítimo",
-   "venue": "Estádio José Gomes",
-   "kickoff_utc": "2026-12-20T18:00:00+00:00",
-   "kickoff_local": "Sun 20 Dec 18:00",
-   "kickoff_pl": "Sun 20 Dec 19:00",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2514068",
-   "flags": [],
-   "crosscheck": "not found in openfootball"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Westerlo",
-   "away": "Gent",
-   "venue": "Het Kuipje",
-   "kickoff_utc": "2026-12-20T18:15:00+00:00",
-   "kickoff_local": "Sun 20 Dec 19:15",
-   "kickoff_pl": "Sun 20 Dec 19:15",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2496817",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Santa Clara",
-   "away": "Vitória de Guimarães",
-   "venue": "Estádio de São Miguel",
-   "kickoff_utc": "2026-12-20T20:30:00+00:00",
-   "kickoff_local": "Sun 20 Dec 20:30",
-   "kickoff_pl": "Sun 20 Dec 21:30",
-   "date_local": "2026-12-20",
-   "round": "15",
-   "thesportsdb_event": "2514063",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
   {
    "league": "Primeira Liga",
    "home": "Rio Ave",
