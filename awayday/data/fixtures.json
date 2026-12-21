@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:44:09+00:00",
+ "generated": "2026-12-21T22:59:42+00:00",
  "window": [
   "2026-12-18",
   "2026-12-28"
@@ -22,13 +22,14 @@
   "Premier League": {
    "thesportsdb_id": 4328,
    "rounds_fetched": [
-    16,
     17,
-    18
+    18,
+    19,
+    20
    ],
-   "matches": 11,
-   "crosschecked": 10,
-   "conflicts": 1,
+   "matches": 10,
+   "crosschecked": 18,
+   "conflicts": 0,
    "errors": []
   },
   "Championship": {
@@ -47,19 +48,18 @@
   "La Liga": {
    "thesportsdb_id": 4335,
    "rounds_fetched": [
-    22,
     23,
     24
    ],
    "matches": 0,
-   "crosschecked": 9,
+   "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
     "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests"
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
@@ -79,17 +79,18 @@
    "thesportsdb_id": 4331,
    "rounds_fetched": [
     15,
-    21
+    16,
+    22
    ],
    "matches": 0,
    "crosschecked": 8,
    "conflicts": 0,
    "errors": [
-    "round 16: HTTP Error 429: Too Many Requests",
     "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests"
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests"
    ]
   },
   "2. Bundesliga": {
@@ -119,18 +120,17 @@
   "Eredivisie": {
    "thesportsdb_id": 4337,
    "rounds_fetched": [
-    18,
-    24
+    23
    ],
    "matches": 0,
-   "crosschecked": 6,
+   "crosschecked": 0,
    "conflicts": 0,
    "errors": [
+    "round 18: HTTP Error 429: Too Many Requests",
     "round 19: HTTP Error 429: Too Many Requests",
     "round 20: HTTP Error 429: Too Many Requests",
     "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests"
+    "round 22: HTTP Error 429: Too Many Requests"
    ]
   },
   "Primeira Liga": {
@@ -234,20 +234,6 @@
    "thesportsdb_event": "2514062",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
-  },
-  {
-   "league": "Premier League",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "venue": "Stamford Bridge",
-   "kickoff_utc": "2026-12-21T20:00:00+00:00",
-   "kickoff_local": "Mon 21 Dec 20:00",
-   "kickoff_pl": "Mon 21 Dec 21:00",
-   "date_local": "2026-12-21",
-   "round": "16",
-   "thesportsdb_event": "2494153",
-   "flags": [],
-   "crosscheck": "CONFLICT: openfootball has 2026-12-19 15:00"
   },
   {
    "league": "Primeira Liga",
