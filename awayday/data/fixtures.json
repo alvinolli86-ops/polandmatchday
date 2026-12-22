@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:29:30+00:00",
+ "generated": "2026-12-22T21:26:06+00:00",
  "window": [
   "2026-12-25",
   "2027-01-04"
@@ -110,7 +110,6 @@
   "Primeira Liga": {
    "thesportsdb_id": 4344,
    "rounds_fetched": [
-    15,
     16,
     17,
     18
@@ -124,18 +123,17 @@
    "thesportsdb_id": 4330,
    "rounds_fetched": [
     20,
-    21,
-    27
+    26
    ],
    "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
+    "round 21: HTTP Error 429: Too Many Requests",
     "round 22: HTTP Error 429: Too Many Requests",
     "round 23: HTTP Error 429: Too Many Requests",
     "round 24: HTTP Error 429: Too Many Requests",
-    "round 25: HTTP Error 429: Too Many Requests",
-    "round 26: HTTP Error 429: Too Many Requests"
+    "round 25: HTTP Error 429: Too Many Requests"
    ]
   },
   "Austrian Bundesliga": {
@@ -173,34 +171,42 @@
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    21
+   ],
    "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 16: HTTP Error 429: Too Many Requests",
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests"
    ],
    "kept_previous": 9
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    19,
+    20,
+    21
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    18
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   }
  },
  "matches": [
