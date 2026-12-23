@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:25:39+00:00",
+ "generated": "2026-12-23T21:18:15+00:00",
  "window": [
   "2026-12-25",
   "2027-01-04"
@@ -123,18 +123,18 @@
    "thesportsdb_id": 4330,
    "rounds_fetched": [
     20,
-    21,
+    26,
     27
    ],
    "matches": 6,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
+    "round 21: HTTP Error 429: Too Many Requests",
     "round 22: HTTP Error 429: Too Many Requests",
     "round 23: HTTP Error 429: Too Many Requests",
     "round 24: HTTP Error 429: Too Many Requests",
-    "round 25: HTTP Error 429: Too Many Requests",
-    "round 26: HTTP Error 429: Too Many Requests"
+    "round 25: HTTP Error 429: Too Many Requests"
    ]
   },
   "Austrian Bundesliga": {
