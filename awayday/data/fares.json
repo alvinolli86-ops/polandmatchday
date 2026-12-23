@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T21:35:03+00:00",
+ "fetched": "2026-12-23T11:33:27+00:00",
  "provider": "Travelpayouts Aviasales Data API v3 prices_for_dates (market=pl, currency=pln, direct only; month range if exact dates are empty)",
  "quotes": {
   "GDN|LTN|2026-12-25|2026-12-27": {
@@ -16,21 +16,6 @@
    "note": "Cached fare found by Aviasales users, not live.",
    "out_date": "2026-12-25",
    "ret_date": "2026-12-27"
-  },
-  "GDN|LTN|2027-01-02|2027-01-04": {
-   "status": "cached",
-   "price": 670,
-   "currency": "PLN",
-   "airline": "W6",
-   "flight_number": "1601",
-   "departure_at": "2027-01-02T06:15:00+01:00",
-   "return_at": "2027-01-04T08:20:00Z",
-   "duration_to": 140,
-   "found_on": "2026-12-16",
-   "link": "https://www.aviasales.com/search/GDN0201LTN04011?t=W617988705001798875300000140GDNLTN17990508001799062200000130LTNGDN_8a4ffb9f4b6364a0cf612d2b4eb63da5_13293&search_date=16122026&expected_price_uuid=01a27dbd-5ca8-8030-e6b4-5c6f2c67becb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Q1hE0GpFqtnKOs7ae22OQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=670",
-   "note": "Cached fare found by Aviasales users, not live.",
-   "out_date": "2027-01-02",
-   "ret_date": "2027-01-04"
   },
   "KTW|LTN|2026-12-31|2027-01-02": {
    "status": "cached",
