@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T11:37:03+00:00",
- "fares_fetched": "2026-12-25T11:37:02+00:00",
+ "generated": "2026-12-25T21:25:59+00:00",
+ "fares_fetched": "2026-12-25T21:25:59+00:00",
  "ecb_pln_per_eur": 4.4243,
  "ecb_date": "2026-12-24",
  "weekends": [
@@ -806,8 +806,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -860,7 +875,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LTN27121?marker=792630"
     },
     {
@@ -971,7 +986,35 @@
      "check_link": "https://www.aviasales.com/search/BZG2512LTN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LHR",
+    "dest_name": "London Heathrow Airport",
+    "km_to_stadium": 17,
+    "airlines": [
+     "British Airways",
+     "LOT Polish Airlines"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1399,
+     "currency": "PLN",
+     "airline": "BA",
+     "flight_number": "851",
+     "departure_at": "2026-12-26T07:20:00+01:00",
+     "return_at": "2026-12-27T18:10:00Z",
+     "duration_to": 185,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
+   }
   },
   {
    "league": "Premier League",
@@ -1189,8 +1232,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -1216,7 +1274,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LTN27121?marker=792630"
     },
     {
@@ -1335,8 +1393,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1022,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1022",
+      "departure_at": "2026-12-26T10:10:00+01:00",
+      "return_at": "2026-12-27T18:55:00Z",
+      "duration_to": 150,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
     },
     {
@@ -1458,7 +1531,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2512STN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "STN",
+    "dest_name": "London Stansted Airport",
+    "km_to_stadium": 37,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1022,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "1022",
+     "departure_at": "2026-12-26T10:10:00+01:00",
+     "return_at": "2026-12-27T18:55:00Z",
+     "duration_to": 150,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
+   }
   },
   {
    "league": "Premier League",
@@ -1484,8 +1584,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1022,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1022",
+      "departure_at": "2026-12-26T10:10:00+01:00",
+      "return_at": "2026-12-27T18:55:00Z",
+      "duration_to": 150,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
     },
     {
@@ -1607,7 +1722,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2512STN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "STN",
+    "dest_name": "London Stansted Airport",
+    "km_to_stadium": 65,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1022,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "1022",
+     "departure_at": "2026-12-26T10:10:00+01:00",
+     "return_at": "2026-12-27T18:55:00Z",
+     "duration_to": 150,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
+   }
   },
   {
    "league": "Championship",
@@ -2042,8 +2184,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -2068,8 +2225,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1022,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1022",
+      "departure_at": "2026-12-26T10:10:00+01:00",
+      "return_at": "2026-12-27T18:55:00Z",
+      "duration_to": 150,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
     },
     {
@@ -2200,7 +2372,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LTN27121?marker=792630"
     },
     {
@@ -2311,7 +2483,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2512LTN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "STN",
+    "dest_name": "London Stansted Airport",
+    "km_to_stadium": 42,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1022,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "1022",
+     "departure_at": "2026-12-26T10:10:00+01:00",
+     "return_at": "2026-12-27T18:55:00Z",
+     "duration_to": 150,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
+   }
   },
   {
    "league": "Championship",
@@ -2854,8 +3053,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -2908,7 +3122,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LTN27121?marker=792630"
     },
     {
@@ -3019,7 +3233,35 @@
      "check_link": "https://www.aviasales.com/search/BZG2512LTN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LHR",
+    "dest_name": "London Heathrow Airport",
+    "km_to_stadium": 16,
+    "airlines": [
+     "British Airways",
+     "LOT Polish Airlines"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1399,
+     "currency": "PLN",
+     "airline": "BA",
+     "flight_number": "851",
+     "departure_at": "2026-12-26T07:20:00+01:00",
+     "return_at": "2026-12-27T18:10:00Z",
+     "duration_to": 185,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
+   }
   },
   {
    "league": "Championship",
@@ -3357,8 +3599,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -3410,8 +3667,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1022,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1022",
+      "departure_at": "2026-12-26T10:10:00+01:00",
+      "return_at": "2026-12-27T18:55:00Z",
+      "duration_to": 150,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
     },
     {
@@ -3533,7 +3805,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2512STN27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "STN",
+    "dest_name": "London Stansted Airport",
+    "km_to_stadium": 46,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1022,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "1022",
+     "departure_at": "2026-12-26T10:10:00+01:00",
+     "return_at": "2026-12-27T18:55:00Z",
+     "duration_to": 150,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI2512STN27121?marker=792630"
+   }
   },
   {
    "league": "Championship",
@@ -3613,8 +3912,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1399,
+      "currency": "PLN",
+      "airline": "BA",
+      "flight_number": "851",
+      "departure_at": "2026-12-26T07:20:00+01:00",
+      "return_at": "2026-12-27T18:10:00Z",
+      "duration_to": 185,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-27",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
     },
     {
@@ -3631,7 +3945,35 @@
      "check_link": "https://www.aviasales.com/search/KRK2512LHR27121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LHR",
+    "dest_name": "London Heathrow Airport",
+    "km_to_stadium": 86,
+    "airlines": [
+     "British Airways",
+     "LOT Polish Airlines"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 1399,
+     "currency": "PLN",
+     "airline": "BA",
+     "flight_number": "851",
+     "departure_at": "2026-12-26T07:20:00+01:00",
+     "return_at": "2026-12-27T18:10:00Z",
+     "duration_to": 185,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-27",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW2512LHR27121?marker=792630"
+   }
   },
   {
    "league": "Championship",
@@ -5466,8 +5808,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 714,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1305",
+      "departure_at": "2026-12-26T14:05:00+01:00",
+      "return_at": "2026-12-28T19:05:00Z",
+      "duration_to": 165,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LTN28121?t=W617982939001798300200000165WAWLTN17984847001798497000000145LTNWAW_3e1e3b306581f024e154f56953616922_14176&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=714",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-28",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2612LTN28121?marker=792630"
     },
     {
@@ -5578,7 +5935,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2612LTN28121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LTN",
+    "dest_name": "London Luton Airport",
+    "km_to_stadium": 100,
+    "airlines": [
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 714,
+     "currency": "PLN",
+     "airline": "W6",
+     "flight_number": "1305",
+     "departure_at": "2026-12-26T14:05:00+01:00",
+     "return_at": "2026-12-28T19:05:00Z",
+     "duration_to": 165,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW2612LTN28121?t=W617982939001798300200000165WAWLTN17984847001798497000000145LTNWAW_3e1e3b306581f024e154f56953616922_14176&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=714",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-28",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW2612LTN28121?marker=792630"
+   }
   },
   {
    "league": "Belgian Pro League",
@@ -6353,8 +6737,23 @@
       "LOT Polish Airlines"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1328,
+      "currency": "PLN",
+      "airline": "LO",
+      "flight_number": "279",
+      "departure_at": "2026-12-26T15:30:00+01:00",
+      "return_at": "2026-12-28T06:30:00Z",
+      "duration_to": 170,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LHR28121?t=LO17982990001798305600000170WAWLHR17984394001798452000000150LHRWAW_4829f2336e879844ca8adbfbbc1130a5_26359&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4EFpK_KGy7kx8wQDA6LsJg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1328",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-28",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2612LHR28121?marker=792630"
     },
     {
@@ -6406,8 +6805,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 714,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1305",
+      "departure_at": "2026-12-26T14:05:00+01:00",
+      "return_at": "2026-12-28T19:05:00Z",
+      "duration_to": 165,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW2612LTN28121?t=W617982939001798300200000165WAWLTN17984847001798497000000145LTNWAW_3e1e3b306581f024e154f56953616922_14176&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=714",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2026-12-26",
+      "ret_date": "2026-12-28",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW2612LTN28121?marker=792630"
     },
     {
@@ -6518,7 +6932,34 @@
      "check_link": "https://www.aviasales.com/search/BZG2612LTN28121?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LTN",
+    "dest_name": "London Luton Airport",
+    "km_to_stadium": 56,
+    "airlines": [
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 714,
+     "currency": "PLN",
+     "airline": "W6",
+     "flight_number": "1305",
+     "departure_at": "2026-12-26T14:05:00+01:00",
+     "return_at": "2026-12-28T19:05:00Z",
+     "duration_to": 165,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW2612LTN28121?t=W617982939001798300200000165WAWLTN17984847001798497000000145LTNWAW_3e1e3b306581f024e154f56953616922_14176&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=714",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2026-12-26",
+     "ret_date": "2026-12-28",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW2612LTN28121?marker=792630"
+   }
   },
   {
    "league": "Primeira Liga",

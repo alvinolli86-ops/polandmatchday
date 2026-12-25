@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T11:37:02+00:00",
+ "fetched": "2026-12-25T21:25:59+00:00",
  "provider": "Travelpayouts Aviasales Data API v3 prices_for_dates (market=pl, currency=pln, direct only; month range if exact dates are empty)",
  "quotes": {
   "KRK|BHX|2026-12-31|2027-01-02": {
@@ -137,6 +137,36 @@
    "out_date": "2026-12-31",
    "ret_date": "2027-01-02"
   },
+  "WAW|LHR|2026-12-26|2026-12-27": {
+   "status": "cached",
+   "price": 1399,
+   "currency": "PLN",
+   "airline": "BA",
+   "flight_number": "851",
+   "departure_at": "2026-12-26T07:20:00+01:00",
+   "return_at": "2026-12-27T18:10:00Z",
+   "duration_to": 185,
+   "found_on": "2026-12-25",
+   "link": "https://www.aviasales.com/search/WAW2612LHR27121?t=BA17982696001798277100000185WAWLHR17983950001798407600000150LHRWAW_643bbe04303ea82c205e1afc4024fa5f_27766&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=APvFPFiaoy1EE--2nMCGTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1399",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-26",
+   "ret_date": "2026-12-27"
+  },
+  "WAW|LHR|2026-12-26|2026-12-28": {
+   "status": "cached",
+   "price": 1328,
+   "currency": "PLN",
+   "airline": "LO",
+   "flight_number": "279",
+   "departure_at": "2026-12-26T15:30:00+01:00",
+   "return_at": "2026-12-28T06:30:00Z",
+   "duration_to": 170,
+   "found_on": "2026-12-25",
+   "link": "https://www.aviasales.com/search/WAW2612LHR28121?t=LO17982990001798305600000170WAWLHR17984394001798452000000150LHRWAW_4829f2336e879844ca8adbfbbc1130a5_26359&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4EFpK_KGy7kx8wQDA6LsJg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1328",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-26",
+   "ret_date": "2026-12-28"
+  },
   "WAW|LHR|2026-12-31|2027-01-02": {
    "status": "cached",
    "price": 1129,
@@ -152,6 +182,36 @@
    "out_date": "2026-12-31",
    "ret_date": "2027-01-02"
   },
+  "WAW|LTN|2026-12-26|2026-12-27": {
+   "status": "cached",
+   "price": 853,
+   "currency": "PLN",
+   "airline": "W6",
+   "flight_number": "1305",
+   "departure_at": "2026-12-26T14:05:00+01:00",
+   "return_at": "2026-12-27T08:30:00Z",
+   "duration_to": 165,
+   "found_on": "2026-12-25",
+   "link": "https://www.aviasales.com/search/WAW2612LTN27121?t=W617982939001798300200000165WAWLTN17983602001798372500000145LTNWAW_bad3746024fe6ea0c49d6c98f1b07bce_16930&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5yB_0xgh4XRtN2-jyFhq2A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=853",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-26",
+   "ret_date": "2026-12-27"
+  },
+  "WAW|LTN|2026-12-26|2026-12-28": {
+   "status": "cached",
+   "price": 714,
+   "currency": "PLN",
+   "airline": "W6",
+   "flight_number": "1305",
+   "departure_at": "2026-12-26T14:05:00+01:00",
+   "return_at": "2026-12-28T19:05:00Z",
+   "duration_to": 165,
+   "found_on": "2026-12-25",
+   "link": "https://www.aviasales.com/search/WAW2612LTN28121?t=W617982939001798300200000165WAWLTN17984847001798497000000145LTNWAW_3e1e3b306581f024e154f56953616922_14176&search_date=25122026&expected_price_uuid=01a2ad11-911d-8030-a5e3-79041d1a998d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=714",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-26",
+   "ret_date": "2026-12-28"
+  },
   "WAW|LTN|2026-12-31|2027-01-02": {
    "status": "cached",
    "price": 722,
@@ -166,6 +226,21 @@
    "note": "Cached fare found by Aviasales users, not live.",
    "out_date": "2026-12-31",
    "ret_date": "2027-01-02"
+  },
+  "WMI|STN|2026-12-26|2026-12-27": {
+   "status": "cached",
+   "price": 1022,
+   "currency": "PLN",
+   "airline": "FR",
+   "flight_number": "1022",
+   "departure_at": "2026-12-26T10:10:00+01:00",
+   "return_at": "2026-12-27T18:55:00Z",
+   "duration_to": 150,
+   "found_on": "2026-12-25",
+   "link": "https://www.aviasales.com/search/WMI2612STN27121?t=FR17982798001798285200000150WMISTN17983977001798409400000135STNWMI_e72881c076591987e412573c06ee13e9_20288&search_date=25122026&expected_price_uuid=01a2ad11-3d48-8031-6157-4f57706d7a8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ck-HhLtxbbCfUmD0wTygA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1022",
+   "note": "Cached fare found by Aviasales users, not live.",
+   "out_date": "2026-12-26",
+   "ret_date": "2026-12-27"
   },
   "WMI|STN|2026-12-31|2027-01-02": {
    "status": "cached",
