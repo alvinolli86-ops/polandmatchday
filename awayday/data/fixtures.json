@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:18:11+00:00",
+ "generated": "2026-12-26T10:56:16+00:00",
  "window": [
   "2026-12-25",
   "2027-01-04"
@@ -153,7 +153,8 @@
    "thesportsdb_id": 4631,
    "rounds_fetched": [
     19,
-    20
+    20,
+    21
    ],
    "matches": 0,
    "crosschecked": 0,
@@ -163,43 +164,60 @@
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
    "rounds_fetched": [
-    19
+    24,
+    25,
+    26
+   ],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Belgian Pro League": {
+   "thesportsdb_id": 4338,
+   "rounds_fetched": [
+    16,
+    17,
+    18
+   ],
+   "matches": 9,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": []
+  },
+  "Swiss Super League": {
+   "thesportsdb_id": 4675,
+   "rounds_fetched": [
+    19,
+    20,
+    26
+   ],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests",
+    "round 24: HTTP Error 429: Too Many Requests",
+    "round 25: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Danish Superliga": {
+   "thesportsdb_id": 4340,
+   "rounds_fetched": [
+    18
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": []
-  },
-  "Belgian Pro League": {
-   "thesportsdb_id": 4338,
-   "rounds_fetched": [],
-   "matches": 9,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 9
-  },
-  "Swiss Super League": {
-   "thesportsdb_id": 4675,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "Danish Superliga": {
-   "thesportsdb_id": 4340,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
   }
  },
  "matches": [
