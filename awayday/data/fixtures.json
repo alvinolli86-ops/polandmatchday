@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:56:16+00:00",
+ "generated": "2026-12-26T20:06:44+00:00",
  "window": [
   "2026-12-25",
   "2027-01-04"
@@ -35,77 +35,103 @@
   "Championship": {
    "thesportsdb_id": 4329,
    "rounds_fetched": [
-    23,
     24,
     25,
-    26
+    26,
+    27
    ],
-   "matches": 24,
+   "matches": 12,
    "crosschecked": 36,
    "conflicts": 0,
    "errors": []
   },
   "La Liga": {
    "thesportsdb_id": 4335,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    23,
+    24
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
    "thesportsdb_id": 4332,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "Bundesliga": {
-   "thesportsdb_id": 4331,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "2. Bundesliga": {
-   "thesportsdb_id": 4399,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "Ligue 1": {
-   "thesportsdb_id": 4334,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "Eredivisie": {
-   "thesportsdb_id": 4337,
    "rounds_fetched": [
+    17,
     18,
     19,
     20
    ],
-   "matches": 0,
-   "crosschecked": 18,
+   "matches": 10,
+   "crosschecked": 30,
    "conflicts": 0,
    "errors": []
+  },
+  "Bundesliga": {
+   "thesportsdb_id": 4331,
+   "rounds_fetched": [
+    15,
+    16,
+    22
+   ],
+   "matches": 0,
+   "crosschecked": 8,
+   "conflicts": 0,
+   "errors": [
+    "round 17: HTTP Error 429: Too Many Requests",
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "2. Bundesliga": {
+   "thesportsdb_id": 4399,
+   "rounds_fetched": [
+    17,
+    18,
+    19
+   ],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": []
+  },
+  "Ligue 1": {
+   "thesportsdb_id": 4334,
+   "rounds_fetched": [
+    15,
+    16,
+    17
+   ],
+   "matches": 9,
+   "crosschecked": 24,
+   "conflicts": 0,
+   "errors": []
+  },
+  "Eredivisie": {
+   "thesportsdb_id": 4337,
+   "rounds_fetched": [
+    23
+   ],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "round 18: HTTP Error 429: Too Many Requests",
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Primeira Liga": {
    "thesportsdb_id": 4344,
@@ -123,90 +149,64 @@
    "thesportsdb_id": 4330,
    "rounds_fetched": [
     20,
-    26,
-    27
+    21,
+    22,
+    23
    ],
-   "matches": 6,
+   "matches": 12,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests",
-    "round 24: HTTP Error 429: Too Many Requests",
-    "round 25: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Austrian Bundesliga": {
    "thesportsdb_id": 4621,
-   "rounds_fetched": [
-    17,
-    18,
-    19
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Czech First League": {
-   "thesportsdb_id": 4631,
-   "rounds_fetched": [
-    19,
-    20,
-    21
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Slovak First Football League": {
-   "thesportsdb_id": 4672,
-   "rounds_fetched": [
-    24,
-    25,
-    26
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Czech First League": {
+   "thesportsdb_id": 4631,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Slovak First Football League": {
+   "thesportsdb_id": 4672,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
    ]
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
-   "rounds_fetched": [
-    16,
-    17,
-    18
-   ],
+   "rounds_fetched": [],
    "matches": 9,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 9
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
-   "rounds_fetched": [
-    19,
-    20,
-    26
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests",
-    "round 23: HTTP Error 429: Too Many Requests",
-    "round 24: HTTP Error 429: Too Many Requests",
-    "round 25: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
    ]
   },
   "Danish Superliga": {
@@ -232,34 +232,6 @@
    "date_local": "2026-12-26",
    "round": "17",
    "thesportsdb_event": "2494168",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Sheffield United",
-   "away": "Middlesbrough",
-   "venue": "Bramall Lane",
-   "kickoff_utc": "2026-12-26T12:30:00+00:00",
-   "kickoff_local": "Sat 26 Dec 12:30",
-   "kickoff_pl": "Sat 26 Dec 13:30",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501517",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Bolton Wanderers",
-   "away": "Burnley",
-   "venue": "Toughsheet Community Stadium",
-   "kickoff_utc": "2026-12-26T12:30:00+00:00",
-   "kickoff_local": "Sat 26 Dec 12:30",
-   "kickoff_pl": "Sat 26 Dec 13:30",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501519",
    "flags": [],
    "crosscheck": "agrees (date+time)"
   },
@@ -330,146 +302,6 @@
    "date_local": "2026-12-26",
    "round": "17",
    "thesportsdb_event": "2494166",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Wolverhampton Wanderers",
-   "away": "Swansea City",
-   "venue": "Molineux Stadium",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501513",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Cardiff City",
-   "away": "Millwall",
-   "venue": "Cardiff City Stadium",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501514",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "West Ham United",
-   "away": "Norwich City",
-   "venue": "London Stadium",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501515",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Preston North End",
-   "away": "Derby County",
-   "venue": "Deepdale",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501516",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Blackburn Rovers",
-   "away": "Birmingham City",
-   "venue": "Ewood Park",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501518",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Queens Park Rangers",
-   "away": "Bristol City",
-   "venue": "MATRADE Loftus Road",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501520",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Stoke City",
-   "away": "Wrexham",
-   "venue": "bet365 Stadium",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501521",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Charlton Athletic",
-   "away": "Southampton",
-   "venue": "The Valley",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501522",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Portsmouth",
-   "away": "Watford",
-   "venue": "Fratton Park",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501523",
-   "flags": [],
-   "crosscheck": "agrees (date+time)"
-  },
-  {
-   "league": "Championship",
-   "home": "Lincoln City",
-   "away": "West Bromwich Albion",
-   "venue": "LNER Stadium",
-   "kickoff_utc": "2026-12-26T15:00:00+00:00",
-   "kickoff_local": "Sat 26 Dec 15:00",
-   "kickoff_pl": "Sat 26 Dec 16:00",
-   "date_local": "2026-12-26",
-   "round": "23",
-   "thesportsdb_event": "2501524",
    "flags": [],
    "crosscheck": "agrees (date+time)"
   },
@@ -978,6 +810,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Serie A",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "venue": "Unipol Domus",
+   "kickoff_utc": "2027-01-02T11:30:00+00:00",
+   "kickoff_local": "Sat 02 Jan 12:30",
+   "kickoff_pl": "Sat 02 Jan 12:30",
+   "date_local": "2027-01-02",
+   "round": "17",
+   "thesportsdb_event": "2482298",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Premier League",
    "home": "Brighton and Hove Albion",
    "away": "Manchester United",
@@ -990,6 +836,48 @@
    "thesportsdb_event": "2494185",
    "flags": [],
    "crosscheck": "not found in openfootball"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Dundee",
+   "away": "Dundee United",
+   "venue": "Dens Park",
+   "kickoff_utc": "2027-01-02T12:30:00+00:00",
+   "kickoff_local": "Sat 02 Jan 12:30",
+   "kickoff_pl": "Sat 02 Jan 13:30",
+   "date_local": "2027-01-02",
+   "round": "22",
+   "thesportsdb_event": "2494537",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "venue": "Stadio Artemio Franchi",
+   "kickoff_utc": "2027-01-02T14:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 15:00",
+   "kickoff_pl": "Sat 02 Jan 15:00",
+   "date_local": "2027-01-02",
+   "round": "17",
+   "thesportsdb_event": "2482302",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Serie A",
+   "home": "Torino",
+   "away": "Venezia",
+   "venue": "Stadio Olimpico Grande Torino",
+   "kickoff_utc": "2027-01-02T14:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 15:00",
+   "kickoff_pl": "Sat 02 Jan 15:00",
+   "date_local": "2027-01-02",
+   "round": "17",
+   "thesportsdb_event": "2482303",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
    "league": "Premier League",
@@ -1062,6 +950,76 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "Scottish Premiership",
+   "home": "Heart of Midlothian",
+   "away": "Kilmarnock",
+   "venue": "Tynecastle Park",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 15:00",
+   "kickoff_pl": "Sat 02 Jan 16:00",
+   "date_local": "2027-01-02",
+   "round": "22",
+   "thesportsdb_event": "2494538",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Motherwell",
+   "away": "St Johnstone",
+   "venue": "Fir Park",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 15:00",
+   "kickoff_pl": "Sat 02 Jan 16:00",
+   "date_local": "2027-01-02",
+   "round": "22",
+   "thesportsdb_event": "2494539",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "venue": "Falkirk Community Stadium",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 15:00",
+   "kickoff_pl": "Sat 02 Jan 16:00",
+   "date_local": "2027-01-02",
+   "round": "22",
+   "thesportsdb_event": "2494541",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Brest",
+   "away": "Marseille",
+   "venue": "Stade Francis-Le Blé",
+   "kickoff_utc": "2027-01-02T16:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 17:00",
+   "kickoff_pl": "Sat 02 Jan 17:00",
+   "date_local": "2027-01-02",
+   "round": "15",
+   "thesportsdb_event": "2489592",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Serie A",
+   "home": "Roma",
+   "away": "Frosinone",
+   "venue": "Stadio Olimpico",
+   "kickoff_utc": "2027-01-02T17:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 18:00",
+   "kickoff_pl": "Sat 02 Jan 18:00",
+   "date_local": "2027-01-02",
+   "round": "17",
+   "thesportsdb_event": "2482300",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Premier League",
    "home": "Bournemouth",
    "away": "Aston Villa",
@@ -1074,6 +1032,76 @@
    "thesportsdb_event": "2494180",
    "flags": [],
    "crosscheck": "agrees (date+time)"
+  },
+  {
+   "league": "Serie A",
+   "home": "Monza",
+   "away": "AC Milan",
+   "venue": "U-Power Stadium",
+   "kickoff_utc": "2027-01-02T19:45:00+00:00",
+   "kickoff_local": "Sat 02 Jan 20:45",
+   "kickoff_pl": "Sat 02 Jan 20:45",
+   "date_local": "2027-01-02",
+   "round": "17",
+   "thesportsdb_event": "2482307",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Monaco",
+   "away": "Nice",
+   "venue": "Stade Louis II",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 21:00",
+   "kickoff_pl": "Sat 02 Jan 21:00",
+   "date_local": "2027-01-02",
+   "round": "15",
+   "thesportsdb_event": "2489589",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Angers",
+   "venue": "Stadium de Toulouse",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 21:00",
+   "kickoff_pl": "Sat 02 Jan 21:00",
+   "date_local": "2027-01-02",
+   "round": "15",
+   "thesportsdb_event": "2489590",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "venue": "Stade du Moustoir",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 21:00",
+   "kickoff_pl": "Sat 02 Jan 21:00",
+   "date_local": "2027-01-02",
+   "round": "15",
+   "thesportsdb_event": "2489591",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Troyes",
+   "away": "Rennes",
+   "venue": "Stade de l'Aube",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 21:00",
+   "kickoff_pl": "Sat 02 Jan 21:00",
+   "date_local": "2027-01-02",
+   "round": "15",
+   "thesportsdb_event": "2489593",
+   "flags": [],
+   "crosscheck": "not found in openfootball"
   },
   {
    "league": "Primeira Liga",
@@ -1090,6 +1118,34 @@
    "crosscheck": "not found in openfootball"
   },
   {
+   "league": "Serie A",
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "venue": "Stadio Giuseppe Meazza",
+   "kickoff_utc": "2027-01-03T11:30:00+00:00",
+   "kickoff_local": "Sun 03 Jan 12:30",
+   "kickoff_pl": "Sun 03 Jan 12:30",
+   "date_local": "2027-01-03",
+   "round": "17",
+   "thesportsdb_event": "2482304",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Rangers",
+   "away": "Celtic",
+   "venue": "Ibrox Stadium",
+   "kickoff_utc": "2027-01-03T12:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 12:00",
+   "kickoff_pl": "Sun 03 Jan 13:00",
+   "date_local": "2027-01-03",
+   "round": "22",
+   "thesportsdb_event": "2494540",
+   "flags": [],
+   "crosscheck": null
+  },
+  {
    "league": "Premier League",
    "home": "Chelsea",
    "away": "Newcastle United",
@@ -1102,6 +1158,62 @@
    "thesportsdb_event": "2494183",
    "flags": [],
    "crosscheck": "agrees (date+time)"
+  },
+  {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "venue": "Bluenergy Stadium",
+   "kickoff_utc": "2027-01-03T14:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 15:00",
+   "kickoff_pl": "Sun 03 Jan 15:00",
+   "date_local": "2027-01-03",
+   "round": "17",
+   "thesportsdb_event": "2482299",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Serie A",
+   "home": "Como",
+   "away": "Lecce",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "kickoff_utc": "2027-01-03T14:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 15:00",
+   "kickoff_pl": "Sun 03 Jan 15:00",
+   "date_local": "2027-01-03",
+   "round": "17",
+   "thesportsdb_event": "2482306",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "venue": "Stade Marie-Marvingt",
+   "kickoff_utc": "2027-01-03T14:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 15:00",
+   "kickoff_pl": "Sun 03 Jan 15:00",
+   "date_local": "2027-01-03",
+   "round": "15",
+   "thesportsdb_event": "2489595",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "venue": "St Mirren Park Paisley",
+   "kickoff_utc": "2027-01-03T14:30:00+00:00",
+   "kickoff_local": "Sun 03 Jan 14:30",
+   "kickoff_pl": "Sun 03 Jan 15:30",
+   "date_local": "2027-01-03",
+   "round": "22",
+   "thesportsdb_event": "2494536",
+   "flags": [],
+   "crosscheck": null
   },
   {
    "league": "Primeira Liga",
@@ -1118,6 +1230,34 @@
    "crosscheck": "CONFLICT: openfootball has 2026-12-27 (no time)"
   },
   {
+   "league": "Ligue 1",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+   "kickoff_utc": "2027-01-03T16:15:00+00:00",
+   "kickoff_local": "Sun 03 Jan 17:15",
+   "kickoff_pl": "Sun 03 Jan 17:15",
+   "date_local": "2027-01-03",
+   "round": "15",
+   "thesportsdb_event": "2489588",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "venue": "Stade Jean-Bouin",
+   "kickoff_utc": "2027-01-03T16:15:00+00:00",
+   "kickoff_local": "Sun 03 Jan 17:15",
+   "kickoff_pl": "Sun 03 Jan 17:15",
+   "date_local": "2027-01-03",
+   "round": "15",
+   "thesportsdb_event": "2489594",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Premier League",
    "home": "Manchester City",
    "away": "Tottenham Hotspur",
@@ -1128,6 +1268,48 @@
    "date_local": "2027-01-03",
    "round": "19",
    "thesportsdb_event": "2494184",
+   "flags": [],
+   "crosscheck": "agrees (date+time)"
+  },
+  {
+   "league": "Serie A",
+   "home": "Parma",
+   "away": "Napoli",
+   "venue": "Stadio Ennio Tardini",
+   "kickoff_utc": "2027-01-03T17:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 18:00",
+   "kickoff_pl": "Sun 03 Jan 18:00",
+   "date_local": "2027-01-03",
+   "round": "17",
+   "thesportsdb_event": "2482305",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Serie A",
+   "home": "Bologna",
+   "away": "Juventus",
+   "venue": "Stadio Renato Dall'Ara",
+   "kickoff_utc": "2027-01-03T19:45:00+00:00",
+   "kickoff_local": "Sun 03 Jan 20:45",
+   "kickoff_pl": "Sun 03 Jan 20:45",
+   "date_local": "2027-01-03",
+   "round": "17",
+   "thesportsdb_event": "2482301",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
+   "venue": "Stade Bollaert-Delelis",
+   "kickoff_utc": "2027-01-03T19:45:00+00:00",
+   "kickoff_local": "Sun 03 Jan 20:45",
+   "kickoff_pl": "Sun 03 Jan 20:45",
+   "date_local": "2027-01-03",
+   "round": "15",
+   "thesportsdb_event": "2489596",
    "flags": [],
    "crosscheck": "agrees (date+time)"
   },
