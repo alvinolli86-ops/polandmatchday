@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:38:32+00:00",
+ "generated": "2026-12-28T12:59:45+00:00",
  "window": [
   "2026-12-25",
   "2027-01-04"
@@ -38,63 +38,111 @@
    "rounds_fetched": [
     24,
     25,
-    26
+    26,
+    27
    ],
    "matches": 12,
-   "crosschecked": 24,
+   "crosschecked": 36,
    "conflicts": 0,
-   "errors": [
-    "round 27: HTTP Error 429: Too Many Requests",
-    "round 28: HTTP Error 429: Too Many Requests",
-    "round 29: HTTP Error 429: Too Many Requests",
-    "round 30: HTTP Error 429: Too Many Requests",
-    "round 31: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "La Liga": {
    "thesportsdb_id": 4335,
-   "rounds_fetched": [
-    18,
-    19,
-    20
-   ],
+   "rounds_fetched": [],
    "matches": 10,
-   "crosschecked": 27,
+   "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 10
   },
   "Serie A": {
    "thesportsdb_id": 4332,
-   "rounds_fetched": [
-    17,
-    18,
-    19,
-    20
-   ],
+   "rounds_fetched": [],
    "matches": 10,
-   "crosschecked": 30,
+   "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 10
   },
   "Bundesliga": {
    "thesportsdb_id": 4331,
-   "rounds_fetched": [
-    15,
-    21
-   ],
+   "rounds_fetched": [],
    "matches": 0,
-   "crosschecked": 8,
+   "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 16: HTTP Error 429: Too Many Requests",
-    "round 17: HTTP Error 429: Too Many Requests",
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
    ]
   },
   "2. Bundesliga": {
    "thesportsdb_id": 4399,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Ligue 1": {
+   "thesportsdb_id": 4334,
+   "rounds_fetched": [],
+   "matches": 9,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 9
+  },
+  "Eredivisie": {
+   "thesportsdb_id": 4337,
+   "rounds_fetched": [
+    18,
+    19,
+    20
+   ],
+   "matches": 0,
+   "crosschecked": 18,
+   "conflicts": 0,
+   "errors": []
+  },
+  "Primeira Liga": {
+   "thesportsdb_id": 4344,
+   "rounds_fetched": [
+    16,
+    17,
+    18
+   ],
+   "matches": 6,
+   "crosschecked": 20,
+   "conflicts": 2,
+   "errors": []
+  },
+  "Scottish Premiership": {
+   "thesportsdb_id": 4330,
+   "rounds_fetched": [
+    21,
+    27
+   ],
+   "matches": 6,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests",
+    "round 24: HTTP Error 429: Too Many Requests",
+    "round 25: HTTP Error 429: Too Many Requests",
+    "round 26: HTTP Error 429: Too Many Requests"
+   ],
+   "kept_previous": 6
+  },
+  "Austrian Bundesliga": {
+   "thesportsdb_id": 4621,
    "rounds_fetched": [
     17,
     18,
@@ -105,102 +153,62 @@
    "conflicts": 0,
    "errors": []
   },
-  "Ligue 1": {
-   "thesportsdb_id": 4334,
-   "rounds_fetched": [
-    15,
-    16,
-    17
-   ],
-   "matches": 9,
-   "crosschecked": 24,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Eredivisie": {
-   "thesportsdb_id": 4337,
-   "rounds_fetched": [
-    23
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
-   ]
-  },
-  "Primeira Liga": {
-   "thesportsdb_id": 4344,
-   "rounds_fetched": [
-    16,
-    17,
-    18
-   ],
-   "matches": 7,
-   "crosschecked": 20,
-   "conflicts": 2,
-   "errors": []
-  },
-  "Scottish Premiership": {
-   "thesportsdb_id": 4330,
-   "rounds_fetched": [
-    21,
-    22,
-    23,
-    24
-   ],
-   "matches": 6,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Austrian Bundesliga": {
-   "thesportsdb_id": 4621,
-   "rounds_fetched": [],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
-  },
   "Czech First League": {
    "thesportsdb_id": 4631,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    19,
+    20,
+    21
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Slovak First Football League": {
    "thesportsdb_id": 4672,
-   "rounds_fetched": [],
+   "rounds_fetched": [
+    24,
+    25,
+    26
+   ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "next: HTTP Error 429: Too Many Requests"
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests",
+    "round 21: HTTP Error 429: Too Many Requests",
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests"
    ]
   },
   "Belgian Pro League": {
    "thesportsdb_id": 4338,
-   "rounds_fetched": [],
-   "matches": 4,
+   "rounds_fetched": [
+    17,
+    18,
+    19
+   ],
+   "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "next: HTTP Error 429: Too Many Requests"
-   ],
-   "kept_previous": 4
+   "errors": []
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
+   "rounds_fetched": [
+    19,
+    20,
+    21
+   ],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": []
+  },
+  "Danish Superliga": {
+   "thesportsdb_id": 4340,
    "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
@@ -208,89 +216,9 @@
    "errors": [
     "next: HTTP Error 429: Too Many Requests"
    ]
-  },
-  "Danish Superliga": {
-   "thesportsdb_id": 4340,
-   "rounds_fetched": [
-    18
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
   }
  },
  "matches": [
-  {
-   "league": "Belgian Pro League",
-   "home": "Anderlecht",
-   "away": "Sint-Truiden",
-   "venue": "Lotto Park",
-   "kickoff_utc": "2026-12-27T12:30:00+00:00",
-   "kickoff_local": "Sun 27 Dec 13:30",
-   "kickoff_pl": "Sun 27 Dec 13:30",
-   "date_local": "2026-12-27",
-   "round": "16",
-   "thesportsdb_event": "2496827",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Genk",
-   "away": "Lommel",
-   "venue": "Cegeka Arena",
-   "kickoff_utc": "2026-12-27T15:00:00+00:00",
-   "kickoff_local": "Sun 27 Dec 16:00",
-   "kickoff_pl": "Sun 27 Dec 16:00",
-   "date_local": "2026-12-27",
-   "round": "16",
-   "thesportsdb_event": "2496832",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Santa Clara",
-   "away": "Estrela Amadora",
-   "venue": "Estádio de São Miguel",
-   "kickoff_utc": "2026-12-27T15:30:00+00:00",
-   "kickoff_local": "Sun 27 Dec 15:30",
-   "kickoff_pl": "Sun 27 Dec 16:30",
-   "date_local": "2026-12-27",
-   "round": "16",
-   "thesportsdb_event": "2514074",
-   "flags": [],
-   "crosscheck": "not found in openfootball"
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Gent",
-   "away": "Antwerp",
-   "venue": "Planet Group Arena",
-   "kickoff_utc": "2026-12-27T17:30:00+00:00",
-   "kickoff_local": "Sun 27 Dec 18:30",
-   "kickoff_pl": "Sun 27 Dec 18:30",
-   "date_local": "2026-12-27",
-   "round": "16",
-   "thesportsdb_event": "2496829",
-   "flags": [],
-   "crosscheck": null
-  },
-  {
-   "league": "Belgian Pro League",
-   "home": "Mechelen",
-   "away": "Zulte Waregem",
-   "venue": "AFAS Stadion Mechelen",
-   "kickoff_utc": "2026-12-27T18:15:00+00:00",
-   "kickoff_local": "Sun 27 Dec 19:15",
-   "kickoff_pl": "Sun 27 Dec 19:15",
-   "date_local": "2026-12-27",
-   "round": "16",
-   "thesportsdb_event": "2496826",
-   "flags": [],
-   "crosscheck": null
-  },
   {
    "league": "Primeira Liga",
    "home": "Marítimo",
