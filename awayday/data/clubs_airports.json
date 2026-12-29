@@ -1,4 +1,106 @@
 {
+ "Aberdeen": {
+  "league": "Scottish Premiership",
+  "venue": "Pittodrie Stadium",
+  "wikidata": "Q187326",
+  "wikidata_name": "Aberdeen F.C.",
+  "stadium_wikidata": "Pittodrie Stadium",
+  "lat": 57.159166666,
+  "lon": -2.088888888,
+  "nearest_airports": [
+   {
+    "iata": "ABZ",
+    "name": "Aberdeen International Airport",
+    "city": "Aberdeen",
+    "km": 8
+   },
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 97
+   },
+   {
+    "iata": "INV",
+    "name": "Inverness Airport",
+    "city": "Inverness, Highland",
+    "km": 125
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 156
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Académico de Viseu": {
+  "league": "Primeira Liga",
+  "venue": "Estádio do Fontelo",
+  "source": "manual (hand-compiled, verify)",
+  "city": "Viseu",
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Porto Airport",
+    "city": "Porto",
+    "km": 95
+   }
+  ],
+  "note": "approx straight-line km, hand-compiled"
+ },
+ "Alverca": {
+  "league": "Primeira Liga",
+  "venue": "Complexo Desportivo FC Alverca",
+  "source": "manual (hand-compiled, verify)",
+  "city": "Alverca do Ribatejo",
+  "nearest_airports": [
+   {
+    "iata": "LIS",
+    "name": "Lisbon Humberto Delgado Airport",
+    "city": "Lisbon",
+    "km": 20
+   }
+  ],
+  "note": "approx, hand-compiled"
+ },
+ "Arouca": {
+  "league": "Primeira Liga",
+  "venue": "Estádio Municipal de Arouca",
+  "wikidata": "Q1386869",
+  "wikidata_name": "F.C. Arouca",
+  "stadium_wikidata": "Estádio Municipal de Arouca",
+  "lat": 40.92833333,
+  "lon": -8.24861111,
+  "nearest_airports": [
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 38
+   },
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 51
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 59
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 148
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Arsenal": {
   "league": "Premier League",
   "venue": "Emirates Stadium",
@@ -31,6 +133,72 @@
     "name": "London Stansted Airport",
     "city": "London, Essex",
     "km": 44
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Athletic Bilbao": {
+  "league": "La Liga",
+  "venue": "San Mamés Barria",
+  "wikidata": "Q8687",
+  "wikidata_name": "Athletic Club",
+  "stadium_wikidata": "San Mamés Stadium",
+  "lat": 43.264205,
+  "lon": -2.949369,
+  "nearest_airports": [
+   {
+    "iata": "BIO",
+    "name": "Bilbao Airport",
+    "city": "Bilbao",
+    "km": 5
+   },
+   {
+    "iata": "VIT",
+    "name": "Vitoria Airport",
+    "city": "Alava",
+    "km": 46
+   },
+   {
+    "iata": "SDR",
+    "name": "Seve Ballesteros-Santander Airport",
+    "city": "Santander",
+    "km": 73
+   },
+   {
+    "iata": "EAS",
+    "name": "San Sebastián Airport",
+    "city": "Hondarribia",
+    "km": 94
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Atlético Madrid": {
+  "league": "La Liga",
+  "venue": "Riyadh Air Metropolitano",
+  "wikidata": "Q8701",
+  "wikidata_name": "Atlético Madrid",
+  "stadium_wikidata": "Metropolitano Stadium",
+  "lat": 40.436111,
+  "lon": -3.599444,
+  "nearest_airports": [
+   {
+    "iata": "MAD",
+    "name": "Adolfo Suárez Madrid–Barajas Airport",
+    "city": "Madrid",
+    "km": 7
+   },
+   {
+    "iata": "SLM",
+    "name": "Salamanca Airport",
+    "city": "Salamanca",
+    "km": 170
+   },
+   {
+    "iata": "VLL",
+    "name": "Valladolid Airport",
+    "city": "Valladolid",
+    "km": 176
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -139,6 +307,42 @@
     "name": "Exeter International Airport",
     "city": "Exeter, Devon",
     "km": 111
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Braga": {
+  "league": "Primeira Liga",
+  "venue": "Estádio Municipal de Braga",
+  "wikidata": "Q75684",
+  "wikidata_name": "S.C. Braga",
+  "stadium_wikidata": "Estádio Municipal de Braga",
+  "lat": 41.5624,
+  "lon": -8.4308,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 41
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 67
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 76
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 104
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -383,6 +587,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Celtic": {
+  "league": "Scottish Premiership",
+  "venue": "Celtic Park",
+  "wikidata": "Q19593",
+  "wikidata_name": "Celtic F.C.",
+  "stadium_wikidata": "Celtic Park",
+  "lat": 55.849711111,
+  "lon": -4.205588888,
+  "nearest_airports": [
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 14
+   },
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 45
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 53
+   },
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 99
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Chelsea": {
   "league": "Premier League",
   "venue": "Stamford Bridge",
@@ -451,6 +691,78 @@
     "name": "Il Caravaggio International Airport",
     "city": "Orio al Serio (BG)",
     "km": 52
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Deportivo Alavés": {
+  "league": "La Liga",
+  "venue": "Estadio de Mendizorroza",
+  "wikidata": "Q223620",
+  "wikidata_name": "Deportivo Alavés",
+  "stadium_wikidata": "Mendizorrotza Stadium",
+  "lat": 42.837111,
+  "lon": -2.688044,
+  "nearest_airports": [
+   {
+    "iata": "VIT",
+    "name": "Vitoria Airport",
+    "city": "Alava",
+    "km": 6
+   },
+   {
+    "iata": "RJL",
+    "name": "Logroño-Agoncillo Airport",
+    "city": "Logroño",
+    "km": 51
+   },
+   {
+    "iata": "BIO",
+    "name": "Bilbao Airport",
+    "city": "Bilbao",
+    "km": 55
+   },
+   {
+    "iata": "PNA",
+    "name": "Pamplona Airport",
+    "city": "Pamplona",
+    "km": 85
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Deportivo de A Coruña": {
+  "league": "La Liga",
+  "venue": "Estadio Abanca-Riazor",
+  "wikidata": "Q8760",
+  "wikidata_name": "Deportivo de A Coruña",
+  "stadium_wikidata": "Estadio Municipal de Abanca Riazor",
+  "lat": 43.368667,
+  "lon": -8.417372,
+  "nearest_airports": [
+   {
+    "iata": "LCG",
+    "name": "A Coruña Airport",
+    "city": "Culleredo",
+    "km": 8
+   },
+   {
+    "iata": "SCQ",
+    "name": "Santiago-Rosalía de Castro Airport",
+    "city": "Santiago de Compostela",
+    "km": 53
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 128
+   },
+   {
+    "iata": "OVD",
+    "name": "Asturias Airport",
+    "city": "Ranón",
+    "km": 194
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -527,6 +839,78 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Dundee United": {
+  "league": "Scottish Premiership",
+  "venue": "Tannadice Park",
+  "wikidata": "Q192873",
+  "wikidata_name": "Dundee United F.C.",
+  "stadium_wikidata": "Tannadice Park",
+  "lat": 56.474703,
+  "lon": -2.968961,
+  "nearest_airports": [
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 4
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 63
+   },
+   {
+    "iata": "ABZ",
+    "name": "Aberdeen International Airport",
+    "city": "Aberdeen",
+    "km": 93
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 113
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Elche": {
+  "league": "La Liga",
+  "venue": "Estadio Martínez Valero",
+  "wikidata": "Q10512",
+  "wikidata_name": "Elche CF",
+  "stadium_wikidata": "Estadio Manuel Martínez Valero",
+  "lat": 38.266944,
+  "lon": -0.663333,
+  "nearest_airports": [
+   {
+    "iata": "ALC",
+    "name": "Alicante-Elche Miguel Hernández Airport",
+    "city": "Alicante",
+    "km": 9
+   },
+   {
+    "iata": "RMU",
+    "name": "Region of Murcia International Airport",
+    "city": "Corvera",
+    "km": 66
+   },
+   {
+    "iata": "VLC",
+    "name": "Valencia Airport",
+    "city": "Valencia",
+    "km": 137
+   },
+   {
+    "iata": "IBZ",
+    "name": "Ibiza Airport",
+    "city": "Ibiza (Eivissa)",
+    "km": 189
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Espanyol": {
   "league": "La Liga",
   "venue": "RCDE Stadium",
@@ -559,6 +943,36 @@
     "name": "Pirineus - la Seu d'Urgel Airport",
     "city": "La Seu d'Urgell Pyrenees and Andorra",
     "km": 123
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Estrela Amadora": {
+  "league": "Primeira Liga",
+  "venue": "Estádio José Gomes",
+  "wikidata": "Q838134",
+  "wikidata_name": "C.F. Estrela da Amadora",
+  "stadium_wikidata": "Estádio José Gomes",
+  "lat": 38.752036,
+  "lon": -9.227967,
+  "nearest_airports": [
+   {
+    "iata": "LIS",
+    "name": "Lisbon Humberto Delgado Airport",
+    "city": "Lisbon",
+    "km": 9
+   },
+   {
+    "iata": "CAT",
+    "name": "Cascais Airport",
+    "city": "Cascais",
+    "km": 11
+   },
+   {
+    "iata": "PRM",
+    "name": "Portimão Airport",
+    "city": "Portimão",
+    "km": 187
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -599,6 +1013,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Famalicao": {
+  "league": "Primeira Liga",
+  "venue": "Estádio Municipal 22 de Junho",
+  "wikidata": "Q1387105",
+  "wikidata_name": "FC Famalicão",
+  "stadium_wikidata": "Estádio Municipal 22 de Junho",
+  "lat": 41.40127778,
+  "lon": -8.52242222,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 22
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 68
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 92
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 93
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Fiorentina": {
   "league": "Serie A",
   "venue": "Stadio Artemio Franchi",
@@ -631,42 +1081,6 @@
     "name": "Bologna Guglielmo Marconi Airport",
     "city": "Bologna",
     "km": 84
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
- "Gil Vicente": {
-  "league": "Primeira Liga",
-  "venue": "Estádio Cidade de Barcelos",
-  "wikidata": "Q926438",
-  "wikidata_name": "Gil Vicente F.C.",
-  "stadium_wikidata": "Estádio Cidade de Barcelos",
-  "lat": 41.551111111,
-  "lon": -8.622777777,
-  "nearest_airports": [
-   {
-    "iata": "OPO",
-    "name": "Francisco de Sá Carneiro Airport",
-    "city": "Porto",
-    "km": 34
-   },
-   {
-    "iata": "VGO",
-    "name": "Vigo Airport",
-    "city": "Vigo",
-    "km": 76
-   },
-   {
-    "iata": "VRL",
-    "name": "Vila Real Airport",
-    "city": "Vila Real",
-    "km": 81
-   },
-   {
-    "iata": "VSE",
-    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
-    "city": "Viseu",
-    "km": 110
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -707,6 +1121,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Hibernian": {
+  "league": "Scottish Premiership",
+  "venue": "Easter Road",
+  "wikidata": "Q192597",
+  "wikidata_name": "Hibernian F.C.",
+  "stadium_wikidata": "Easter Road",
+  "lat": 55.961666666,
+  "lon": -3.165555555,
+  "nearest_airports": [
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 13
+   },
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 55
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 80
+   },
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 102
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Inter Milan": {
   "league": "Serie A",
   "venue": "Stadio Giuseppe Meazza",
@@ -739,6 +1189,42 @@
     "name": "Lugano Airport",
     "city": "Agno",
     "km": 61
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Kilmarnock": {
+  "league": "Scottish Premiership",
+  "venue": "Rugby Park",
+  "wikidata": "Q210961",
+  "wikidata_name": "Kilmarnock F.C.",
+  "stadium_wikidata": "Rugby Park",
+  "lat": 55.604225,
+  "lon": -4.508122,
+  "nearest_airports": [
+   {
+    "iata": "PIK",
+    "name": "Glasgow Prestwick Airport",
+    "city": "Prestwick, South Ayrshire",
+    "km": 12
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 30
+   },
+   {
+    "iata": "CAL",
+    "name": "Campbeltown Airport",
+    "city": "Campbeltown",
+    "km": 76
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 81
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1031,30 +1517,6 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
- "Marítimo": {
-  "league": "Primeira Liga",
-  "venue": "Estádio do Marítimo",
-  "wikidata": "Q216503",
-  "wikidata_name": "C.S. Marítimo",
-  "stadium_wikidata": "Estádio do Marítimo",
-  "lat": 32.645561,
-  "lon": -16.928331,
-  "nearest_airports": [
-   {
-    "iata": "FNC",
-    "name": "Cristiano Ronaldo International Airport",
-    "city": "Funchal",
-    "km": 16
-   },
-   {
-    "iata": "PXO",
-    "name": "Porto Santo Airport",
-    "city": "Vila Baleira",
-    "km": 72
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
  "Middlesbrough": {
   "league": "Championship",
   "venue": "Riverside Stadium",
@@ -1307,6 +1769,30 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Nacional de Madeira": {
+  "league": "Primeira Liga",
+  "venue": "Estádio da Madeira",
+  "wikidata": "Q216459",
+  "wikidata_name": "C.D. Nacional",
+  "stadium_wikidata": "Estádio da Madeira",
+  "lat": 32.670625,
+  "lon": -16.883525,
+  "nearest_airports": [
+   {
+    "iata": "FNC",
+    "name": "Cristiano Ronaldo International Airport",
+    "city": "Funchal",
+    "km": 11
+   },
+   {
+    "iata": "PXO",
+    "name": "Porto Santo Airport",
+    "city": "Vila Baleira",
+    "km": 67
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Norwich City": {
   "league": "Championship",
   "venue": "Carrow Road",
@@ -1379,6 +1865,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Osasuna": {
+  "league": "La Liga",
+  "venue": "Estadio El Sadar",
+  "wikidata": "Q10286",
+  "wikidata_name": "Club Atlético Osasuna",
+  "stadium_wikidata": "El Sadar Stadium",
+  "lat": 42.796667,
+  "lon": -1.636944,
+  "nearest_airports": [
+   {
+    "iata": "PNA",
+    "name": "Pamplona Airport",
+    "city": "Pamplona",
+    "km": 3
+   },
+   {
+    "iata": "EAS",
+    "name": "San Sebastián Airport",
+    "city": "Hondarribia",
+    "km": 63
+   },
+   {
+    "iata": "RJL",
+    "name": "Logroño-Agoncillo Airport",
+    "city": "Logroño",
+    "km": 67
+   },
+   {
+    "iata": "BIQ",
+    "name": "Biarritz Pays Basque airport",
+    "city": "Biarritz",
+    "km": 75
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Paris FC": {
   "league": "Ligue 1",
   "venue": "Stade Jean-Bouin",
@@ -1447,42 +1969,6 @@
     "name": "Bologna Guglielmo Marconi Airport",
     "city": "Bologna",
     "km": 81
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
- "Porto": {
-  "league": "Primeira Liga",
-  "venue": "Estádio do Dragão",
-  "wikidata": "Q128446",
-  "wikidata_name": "FC Porto",
-  "stadium_wikidata": "Estádio do Dragão",
-  "lat": 41.161758,
-  "lon": -8.583933,
-  "nearest_airports": [
-   {
-    "iata": "OPO",
-    "name": "Francisco de Sá Carneiro Airport",
-    "city": "Porto",
-    "km": 13
-   },
-   {
-    "iata": "VRL",
-    "name": "Vila Real Airport",
-    "city": "Vila Real",
-    "km": 73
-   },
-   {
-    "iata": "VSE",
-    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
-    "city": "Viseu",
-    "km": 76
-   },
-   {
-    "iata": "VGO",
-    "name": "Vigo Airport",
-    "city": "Vigo",
-    "km": 119
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1691,6 +2177,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Rio Ave": {
+  "league": "Primeira Liga",
+  "venue": "Estádio do Rio Ave FC",
+  "wikidata": "Q622432",
+  "wikidata_name": "Rio Ave F.C.",
+  "stadium_wikidata": "Estádio do Rio Ave FC",
+  "lat": 41.362756,
+  "lon": -8.740186,
+  "nearest_airports": [
+   {
+    "iata": "OPO",
+    "name": "Francisco de Sá Carneiro Airport",
+    "city": "Porto",
+    "km": 14
+   },
+   {
+    "iata": "VRL",
+    "name": "Vila Real Airport",
+    "city": "Vila Real",
+    "km": 86
+   },
+   {
+    "iata": "VGO",
+    "name": "Vigo Airport",
+    "city": "Vigo",
+    "km": 97
+   },
+   {
+    "iata": "VSE",
+    "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+    "city": "Viseu",
+    "km": 101
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Roma": {
   "league": "Serie A",
   "venue": "Stadio Olimpico",
@@ -1723,6 +2245,42 @@
     "name": "Abruzzo Airport",
     "city": "Pescara",
     "km": 153
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Sevilla": {
+  "league": "La Liga",
+  "venue": "Estadio Ramón Sánchez Pizjuán",
+  "wikidata": "Q10329",
+  "wikidata_name": "Sevilla FC",
+  "stadium_wikidata": "Ramón Sánchez Pizjuán Stadium",
+  "lat": 37.383878,
+  "lon": -5.970467,
+  "nearest_airports": [
+   {
+    "iata": "SVQ",
+    "name": "Seville Airport",
+    "city": "Seville",
+    "km": 8
+   },
+   {
+    "iata": "XRY",
+    "name": "Jerez Airport",
+    "city": "Jerez de la Frontera",
+    "km": 72
+   },
+   {
+    "iata": "ODB",
+    "name": "Córdoba Airport",
+    "city": "Córdoba",
+    "km": 111
+   },
+   {
+    "iata": "GIB",
+    "name": "Gibraltar Airport",
+    "city": "Gibraltar",
+    "km": 148
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1789,6 +2347,42 @@
     "name": "Portimão Airport",
     "city": "Portimão",
     "km": 186
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "St Johnstone": {
+  "league": "Scottish Premiership",
+  "venue": "McDiarmid Park",
+  "wikidata": "Q268776",
+  "wikidata_name": "St Johnstone F.C.",
+  "stadium_wikidata": "McDiarmid Park",
+  "lat": 56.409686,
+  "lon": -3.476928,
+  "nearest_airports": [
+   {
+    "iata": "DND",
+    "name": "Dundee Airport",
+    "city": "Dundee",
+    "km": 28
+   },
+   {
+    "iata": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Ingliston, Edinburgh",
+    "km": 52
+   },
+   {
+    "iata": "GLA",
+    "name": "Glasgow Airport",
+    "city": "Glasgow",
+    "km": 84
+   },
+   {
+    "iata": "ABZ",
+    "name": "Aberdeen International Airport",
+    "city": "Aberdeen",
+    "km": 118
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2041,6 +2635,42 @@
     "name": "Ljubljana Jože Pučnik Airport",
     "city": "Zgornji Brnik",
     "km": 98
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Valencia": {
+  "league": "La Liga",
+  "venue": "Estadio de Mestalla",
+  "wikidata": "Q10333",
+  "wikidata_name": "Valencia CF",
+  "stadium_wikidata": "Mestalla Stadium",
+  "lat": 39.474722,
+  "lon": -0.358333,
+  "nearest_airports": [
+   {
+    "iata": "VLC",
+    "name": "Valencia Airport",
+    "city": "Valencia",
+    "km": 11
+   },
+   {
+    "iata": "CDT",
+    "name": "Castellón-Costa Azahar Airport",
+    "city": "Castellón de la Plana",
+    "km": 90
+   },
+   {
+    "iata": "ALC",
+    "name": "Alicante-Elche Miguel Hernández Airport",
+    "city": "Alicante",
+    "km": 134
+   },
+   {
+    "iata": "IBZ",
+    "name": "Ibiza Airport",
+    "city": "Ibiza (Eivissa)",
+    "km": 164
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"

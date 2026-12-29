@@ -1,247 +1,19 @@
 {
- "generated": "2026-12-28T13:09:23+00:00",
- "fares_fetched": "2026-12-28T13:09:23+00:00",
- "ecb_pln_per_eur": 4.4243,
- "ecb_date": "2026-12-24",
+ "generated": "2026-12-29T00:47:00+00:00",
+ "fares_fetched": "2026-12-29T00:47:00+00:00",
+ "ecb_pln_per_eur": 4.443,
+ "ecb_date": "2026-12-28",
  "weekends": [
-  [
-   "2026-12-25",
-   "2026-12-28"
-  ],
   [
    "2027-01-01",
    "2027-01-04"
+  ],
+  [
+   "2027-01-08",
+   "2027-01-11"
   ]
  ],
  "trips": [
-  {
-   "league": "Primeira Liga",
-   "home": "Marítimo",
-   "away": "Braga",
-   "venue": "Estádio do Marítimo",
-   "kickoff_utc": "2026-12-28T18:00:00+00:00",
-   "kickoff_local": "Mon 28 Dec 18:00",
-   "kickoff_pl": "Mon 28 Dec 19:00",
-   "date_local": "2026-12-28",
-   "round": "16",
-   "thesportsdb_event": "2514071",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "FNC",
-     "dest_name": "Cristiano Ronaldo International Airport",
-     "km_to_stadium": 16,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": true,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW2712FNC29121?marker=792630"
-    },
-    {
-     "origin": "KTW",
-     "dest": "FNC",
-     "dest_name": "Cristiano Ronaldo International Airport",
-     "km_to_stadium": 16,
-     "airlines": [
-      "Enter Air",
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KTW2712FNC29121?marker=792630"
-    },
-    {
-     "origin": "GDN",
-     "dest": "FNC",
-     "dest_name": "Cristiano Ronaldo International Airport",
-     "km_to_stadium": 16,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/GDN2712FNC29121?marker=792630"
-    }
-   ],
-   "cheapest": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "venue": "Estádio Cidade de Barcelos",
-   "kickoff_utc": "2026-12-28T18:45:00+00:00",
-   "kickoff_local": "Mon 28 Dec 18:45",
-   "kickoff_pl": "Mon 28 Dec 19:45",
-   "date_local": "2026-12-28",
-   "round": "16",
-   "thesportsdb_event": "2514076",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 34,
-     "airlines": [
-      "LOT Polish Airlines",
-      "Ryanair",
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "WMI",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 34,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WMI2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 34,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "KTW",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 34,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KTW2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "WRO",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 34,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WRO2712OPO29121?marker=792630"
-    }
-   ],
-   "cheapest": null
-  },
-  {
-   "league": "Primeira Liga",
-   "home": "Porto",
-   "away": "Nacional de Madeira",
-   "venue": "Estádio do Dragão",
-   "kickoff_utc": "2026-12-28T20:45:00+00:00",
-   "kickoff_local": "Mon 28 Dec 20:45",
-   "kickoff_pl": "Mon 28 Dec 21:45",
-   "date_local": "2026-12-28",
-   "round": "16",
-   "thesportsdb_event": "2514070",
-   "flags": [],
-   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 0,
-   "legs": [
-    {
-     "origin": "WAW",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 13,
-     "airlines": [
-      "LOT Polish Airlines",
-      "Ryanair",
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WAW2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "WMI",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 13,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WMI2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "KRK",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 13,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KRK2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "KTW",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 13,
-     "airlines": [
-      "Wizz Air"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/KTW2712OPO29121?marker=792630"
-    },
-    {
-     "origin": "WRO",
-     "dest": "OPO",
-     "dest_name": "Francisco de Sá Carneiro Airport",
-     "km_to_stadium": 13,
-     "airlines": [
-      "Ryanair"
-     ],
-     "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
-     "check_link": "https://www.aviasales.com/search/WRO2712OPO29121?marker=792630"
-    }
-   ],
-   "cheapest": null
-  },
   {
    "league": "Championship",
    "home": "Millwall",
@@ -255,7 +27,7 @@
    "thesportsdb_event": "2501542",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -549,7 +321,7 @@
    "thesportsdb_event": "2501537",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -962,7 +734,7 @@
    "thesportsdb_event": "2501538",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -1133,7 +905,7 @@
    "thesportsdb_event": "2501540",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -1315,7 +1087,7 @@
    "thesportsdb_event": "2501541",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -1481,7 +1253,7 @@
    "thesportsdb_event": "2501543",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -1772,7 +1544,7 @@
    "thesportsdb_event": "2501544",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -2063,7 +1835,7 @@
    "thesportsdb_event": "2501545",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -2247,7 +2019,7 @@
    "thesportsdb_event": "2501547",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -2387,7 +2159,7 @@
    "thesportsdb_event": "2501548",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -2622,7 +2394,7 @@
    "thesportsdb_event": "2501539",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -2939,7 +2711,7 @@
    "thesportsdb_event": "2494187",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -3177,7 +2949,7 @@
    "thesportsdb_event": "2482298",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -3221,7 +2993,7 @@
    "thesportsdb_event": "2494185",
    "flags": [],
    "crosscheck": "not found in openfootball",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -3293,7 +3065,7 @@
    "thesportsdb_event": "2494537",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -3416,7 +3188,7 @@
    "thesportsdb_event": "2506347",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -3573,7 +3345,7 @@
    "thesportsdb_event": "2482302",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -3697,7 +3469,7 @@
    "thesportsdb_event": "2482303",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -3780,7 +3552,7 @@
    "thesportsdb_event": "2494181",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -4038,7 +3810,7 @@
    "thesportsdb_event": "2494182",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -4376,7 +4148,7 @@
    "thesportsdb_event": "2494186",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -4610,7 +4382,7 @@
    "thesportsdb_event": "2494188",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -4842,7 +4614,7 @@
    "thesportsdb_event": "2494189",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -4901,7 +4673,7 @@
    "thesportsdb_event": "2494538",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -5037,7 +4809,7 @@
    "thesportsdb_event": "2494539",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -5173,7 +4945,7 @@
    "thesportsdb_event": "2494541",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -5309,7 +5081,7 @@
    "thesportsdb_event": "2506342",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -5406,7 +5178,7 @@
    "thesportsdb_event": "2482300",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -5546,15 +5318,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 713,
+      "price": 692,
       "currency": "PLN",
       "airline": "W6",
       "flight_number": "1699",
       "departure_at": "2027-01-01T18:55:00+01:00",
       "return_at": "2027-01-03T22:10:00+01:00",
       "duration_to": 155,
-      "found_on": "2026-12-27",
-      "link": "https://www.aviasales.com/search/GDN0101FCO03011?t=W617988297001798839000000155GDNFCO17990142001799023500000155FCOGDN_7bfe1dddddb3c78dd6d3a9d3d8dd1ea1_14127&search_date=27122026&expected_price_uuid=01a2b960-edba-8031-61eb-e919be0a4510&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-5bCBMeOjXCPTEUXqxLDyw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=713",
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/GDN0101FCO03011?t=W617988297001798839000000155GDNFCO17990142001799023500000155FCOGDN_7bfe1dddddb3c78dd6d3a9d3d8dd1ea1_13647&search_date=28122026&expected_price_uuid=01a2bdec-cf9b-8030-aa86-cb7a392089ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-5bCBMeOjXCPTEUXqxLDyw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=692",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-01",
       "ret_date": "2027-01-03",
@@ -5615,15 +5387,15 @@
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 713,
+     "price": 692,
      "currency": "PLN",
      "airline": "W6",
      "flight_number": "1699",
      "departure_at": "2027-01-01T18:55:00+01:00",
      "return_at": "2027-01-03T22:10:00+01:00",
      "duration_to": 155,
-     "found_on": "2026-12-27",
-     "link": "https://www.aviasales.com/search/GDN0101FCO03011?t=W617988297001798839000000155GDNFCO17990142001799023500000155FCOGDN_7bfe1dddddb3c78dd6d3a9d3d8dd1ea1_14127&search_date=27122026&expected_price_uuid=01a2b960-edba-8031-61eb-e919be0a4510&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-5bCBMeOjXCPTEUXqxLDyw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=713",
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/GDN0101FCO03011?t=W617988297001798839000000155GDNFCO17990142001799023500000155FCOGDN_7bfe1dddddb3c78dd6d3a9d3d8dd1ea1_13647&search_date=28122026&expected_price_uuid=01a2bdec-cf9b-8030-aa86-cb7a392089ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-5bCBMeOjXCPTEUXqxLDyw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=692",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2027-01-01",
      "ret_date": "2027-01-03",
@@ -5646,7 +5418,7 @@
    "thesportsdb_event": "2494180",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -5769,7 +5541,7 @@
    "thesportsdb_event": "2506346",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -5826,7 +5598,7 @@
    "thesportsdb_event": "2482307",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -6132,7 +5904,7 @@
    "thesportsdb_event": "2506343",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -6397,7 +6169,7 @@
    "thesportsdb_event": "2489589",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -6468,7 +6240,7 @@
    "thesportsdb_event": "2489590",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -6499,7 +6271,7 @@
    "thesportsdb_event": "2514081",
    "flags": [],
    "crosscheck": "not found in openfootball",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -6512,8 +6284,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 2236,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1593",
+      "departure_at": "2027-01-02T13:25:00+01:00",
+      "return_at": "2027-01-03T07:05:00Z",
+      "duration_to": 265,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0201LIS03011?t=W617988963001798908600000265WAWLIS17989599001798978200000245LISWAW_766c0cd1b01e4c641a68c62a3d59e48b_44385&search_date=28122026&expected_price_uuid=01a2bd5d-9f57-8030-2033-2a4a464ba53f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gKa5bL8KZeJpd1poq5bqTw&expected_price_source=share&expected_price_currency=pln&expected_price=2236",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-02",
+      "ret_date": "2027-01-03",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0101LIS03011?marker=792630"
     },
     {
@@ -6582,7 +6369,36 @@
      "check_link": "https://www.aviasales.com/search/POZ0101LIS03011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "LIS",
+    "dest_name": "Lisbon Humberto Delgado Airport",
+    "km_to_stadium": 3,
+    "airlines": [
+     "LOT Polish Airlines",
+     "TAP Air Portugal",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 2236,
+     "currency": "PLN",
+     "airline": "W6",
+     "flight_number": "1593",
+     "departure_at": "2027-01-02T13:25:00+01:00",
+     "return_at": "2027-01-03T07:05:00Z",
+     "duration_to": 265,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WAW0201LIS03011?t=W617988963001798908600000265WAWLIS17989599001798978200000245LISWAW_766c0cd1b01e4c641a68c62a3d59e48b_44385&search_date=28122026&expected_price_uuid=01a2bd5d-9f57-8030-2033-2a4a464ba53f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gKa5bL8KZeJpd1poq5bqTw&expected_price_source=share&expected_price_currency=pln&expected_price=2236",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-02",
+     "ret_date": "2027-01-03",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0101LIS03011?marker=792630"
+   }
   },
   {
    "league": "Serie A",
@@ -6597,7 +6413,7 @@
    "thesportsdb_event": "2482304",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -6888,7 +6704,7 @@
    "thesportsdb_event": "2494540",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -7024,7 +6840,7 @@
    "thesportsdb_event": "2506339",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -7121,7 +6937,7 @@
    "thesportsdb_event": "2494183",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -7313,7 +7129,7 @@
    "thesportsdb_event": "2482299",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "KRK",
@@ -7450,7 +7266,7 @@
    "thesportsdb_event": "2482306",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -7741,7 +7557,7 @@
    "thesportsdb_event": "2494536",
    "flags": [],
    "crosscheck": null,
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -7877,7 +7693,7 @@
    "thesportsdb_event": "2506344",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -7891,7 +7707,7 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 792,
+      "price": 793,
       "currency": "PLN",
       "airline": "W6",
       "flight_number": "1471",
@@ -7899,7 +7715,7 @@
       "return_at": "2027-01-04T20:35:00+01:00",
       "duration_to": 215,
       "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WAW0201MAD04011?t=W617988702001798883100000215WAWMAD17990949001799107500000210MADWMI_d02ff50aa58e67f5d8de3f433597b842_15693&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sgdO7IY9IG-Kc0T8BiJXyQ&expected_price_source=share&expected_price_currency=pln&expected_price=792",
+      "link": "https://www.aviasales.com/search/WAW0201MAD04011?t=W617988702001798883100000215WAWMAD17990949001799107500000210MADWMI_d02ff50aa58e67f5d8de3f433597b842_15693&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sgdO7IY9IG-Kc0T8BiJXyQ&expected_price_source=share&expected_price_currency=pln&expected_price=793",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -7919,7 +7735,7 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 760,
+      "price": 761,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "1063",
@@ -7927,7 +7743,7 @@
       "return_at": "2027-01-04T20:35:00+01:00",
       "duration_to": 225,
       "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WMI0201MAD04011?t=FR17989107001798924200000225WMIMAD17990949001799107500000210MADWMI_75e7ed36f6e3a64a7829976af08145e5_15056&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PEkYp_tsrdpwSLAJFEDXfA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=760",
+      "link": "https://www.aviasales.com/search/WMI0201MAD04011?t=FR17989107001798924200000225WMIMAD17990949001799107500000210MADWMI_75e7ed36f6e3a64a7829976af08145e5_15056&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PEkYp_tsrdpwSLAJFEDXfA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=761",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8003,7 +7819,7 @@
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 760,
+     "price": 761,
      "currency": "PLN",
      "airline": "FR",
      "flight_number": "1063",
@@ -8011,7 +7827,7 @@
      "return_at": "2027-01-04T20:35:00+01:00",
      "duration_to": 225,
      "found_on": "2026-12-28",
-     "link": "https://www.aviasales.com/search/WMI0201MAD04011?t=FR17989107001798924200000225WMIMAD17990949001799107500000210MADWMI_75e7ed36f6e3a64a7829976af08145e5_15056&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PEkYp_tsrdpwSLAJFEDXfA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=760",
+     "link": "https://www.aviasales.com/search/WMI0201MAD04011?t=FR17989107001798924200000225WMIMAD17990949001799107500000210MADWMI_75e7ed36f6e3a64a7829976af08145e5_15056&search_date=28122026&expected_price_uuid=01a2bc5e-bbfe-8031-6198-6950fc495927&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PEkYp_tsrdpwSLAJFEDXfA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=761",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2027-01-02",
      "ret_date": "2027-01-04",
@@ -8034,7 +7850,7 @@
    "thesportsdb_event": "2514072",
    "flags": [],
    "crosscheck": "CONFLICT: openfootball has 2026-12-27 (no time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8119,7 +7935,7 @@
    "thesportsdb_event": "2489588",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8229,7 +8045,7 @@
    "thesportsdb_event": "2489594",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8242,7 +8058,7 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1574,
+      "price": 1576,
       "currency": "PLN",
       "airline": "W6",
       "flight_number": "1353",
@@ -8250,7 +8066,7 @@
       "return_at": "2027-01-04T14:00:00+01:00",
       "duration_to": 155,
       "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WAW0201ORY04011?t=W617988870001798896300000155WAWORY17990712001799079600000140ORYWAW_287fac5bddd8e0ae3284a797196368f9_31351&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lvzhu0vhbltF9AWXAgPn2g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1574",
+      "link": "https://www.aviasales.com/search/WAW0201ORY04011?t=W617988870001798896300000155WAWORY17990712001799079600000140ORYWAW_287fac5bddd8e0ae3284a797196368f9_31351&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lvzhu0vhbltF9AWXAgPn2g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1576",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8297,7 +8113,7 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1773,
+      "price": 1774,
       "currency": "PLN",
       "airline": "AF",
       "flight_number": "1147",
@@ -8305,7 +8121,7 @@
       "return_at": "2027-01-04T16:10:00+01:00",
       "duration_to": 160,
       "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WAW0201CDG04011?t=AF17988951001798904700000160WAWCDG17990790001799087100000135CDGWAW_6b57ed9f36ff603f64530d199acfc653_35302&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=riTUmtOfvyjX608PiZ1ZuQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1773",
+      "link": "https://www.aviasales.com/search/WAW0201CDG04011?t=AF17988951001798904700000160WAWCDG17990790001799087100000135CDGWAW_6b57ed9f36ff603f64530d199acfc653_35302&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=riTUmtOfvyjX608PiZ1ZuQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1774",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8339,7 +8155,7 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1457,
+      "price": 1458,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "1888",
@@ -8347,7 +8163,7 @@
       "return_at": "2027-01-04T08:50:00+01:00",
       "duration_to": 145,
       "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1457",
+      "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1458",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8420,7 +8236,7 @@
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 1457,
+     "price": 1458,
      "currency": "PLN",
      "airline": "FR",
      "flight_number": "1888",
@@ -8428,7 +8244,7 @@
      "return_at": "2027-01-04T08:50:00+01:00",
      "duration_to": 145,
      "found_on": "2026-12-28",
-     "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1457",
+     "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1458",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2027-01-02",
      "ret_date": "2027-01-04",
@@ -8451,7 +8267,7 @@
    "thesportsdb_event": "2494184",
    "flags": [],
    "crosscheck": "agrees (date+time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8749,7 +8565,7 @@
    "thesportsdb_event": "2482305",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8859,7 +8675,7 @@
    "thesportsdb_event": "2506340",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -8987,7 +8803,7 @@
    "thesportsdb_event": "2506348",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -9044,7 +8860,7 @@
    "thesportsdb_event": "2482301",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -9115,7 +8931,7 @@
    "thesportsdb_event": "2506341",
    "flags": [],
    "crosscheck": "not found in openfootball",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WMI",
@@ -9146,7 +8962,7 @@
    "thesportsdb_event": "2514073",
    "flags": [],
    "crosscheck": "CONFLICT: openfootball has 2026-12-27 (no time)",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -9231,7 +9047,7 @@
    "thesportsdb_event": "2506345",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [
     {
      "origin": "WAW",
@@ -9275,6 +9091,3573 @@
     }
    ],
    "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Elche",
+   "away": "Getafe",
+   "venue": "Estadio Martínez Valero",
+   "kickoff_utc": "2027-01-08T20:00:00+00:00",
+   "kickoff_local": "Fri 08 Jan 21:00",
+   "kickoff_pl": "Fri 08 Jan 21:00",
+   "date_local": "2027-01-08",
+   "round": "19",
+   "thesportsdb_event": "2506358",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "LCJ",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LCJ0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0701ALC09011?marker=792630"
+    },
+    {
+     "origin": "BZG",
+     "dest": "ALC",
+     "dest_name": "Alicante-Elche Miguel Hernández Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/BZG0701ALC09011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Atlético Madrid",
+   "away": "Racing de Santander",
+   "venue": "Riyadh Air Metropolitano",
+   "kickoff_utc": "2027-01-09T13:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 14:00",
+   "kickoff_pl": "Sat 09 Jan 14:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506349",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 7,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801MAD10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Monza",
+   "away": "Frosinone",
+   "venue": "U-Power Stadium",
+   "kickoff_utc": "2027-01-09T14:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 15:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2482327",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "LCJ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LCJ0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 33,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0801BGY10011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 45,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Neos",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801MXP10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 45,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801MXP10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 45,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801MXP10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 45,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801MXP10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 45,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801MXP10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Celtic",
+   "away": "Dundee",
+   "venue": "Celtic Park",
+   "kickoff_utc": "2027-01-09T15:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 16:00",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494542",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "easyJet",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "venue": "Easter Road",
+   "kickoff_utc": "2027-01-09T15:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 16:00",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494543",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "easyJet",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 13,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 80,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 80,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 80,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "venue": "Rugby Park",
+   "kickoff_utc": "2027-01-09T15:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 16:00",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494544",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 30,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 30,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 30,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "easyJet",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Aberdeen",
+   "away": "Heart of Midlothian",
+   "venue": "Pittodrie Stadium",
+   "kickoff_utc": "2027-01-09T15:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 16:00",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494545",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "ABZ",
+     "dest_name": "Aberdeen International Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801ABZ10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "ABZ",
+     "dest_name": "Aberdeen International Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801ABZ10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "St Johnstone",
+   "away": "Falkirk",
+   "venue": "McDiarmid Park",
+   "kickoff_utc": "2027-01-09T15:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:00",
+   "kickoff_pl": "Sat 09 Jan 16:00",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494546",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "easyJet",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801GLA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "GLA",
+     "dest_name": "Glasgow Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Deportivo de A Coruña",
+   "away": "Rayo Vallecano",
+   "venue": "Estadio Abanca-Riazor",
+   "kickoff_utc": "2027-01-09T15:15:00+00:00",
+   "kickoff_local": "Sat 09 Jan 16:15",
+   "kickoff_pl": "Sat 09 Jan 16:15",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506356",
+   "flags": [],
+   "crosscheck": "not found in openfootball",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "SCQ",
+     "dest_name": "Santiago-Rosalía de Castro Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801SCQ10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Roma",
+   "away": "AC Milan",
+   "venue": "Stadio Olimpico",
+   "kickoff_utc": "2027-01-09T17:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 18:00",
+   "kickoff_pl": "Sat 09 Jan 18:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2482320",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "CIA",
+     "dest_name": "Ciampino–G. B. Pastine International Airport",
+     "km_to_stadium": 19,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801CIA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "CIA",
+     "dest_name": "Ciampino–G. B. Pastine International Airport",
+     "km_to_stadium": 19,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801CIA10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "CIA",
+     "dest_name": "Ciampino–G. B. Pastine International Airport",
+     "km_to_stadium": 19,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801CIA10011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801FCO10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "FCO",
+     "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801FCO10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Valencia",
+   "away": "Málaga",
+   "venue": "Estadio de Mestalla",
+   "kickoff_utc": "2027-01-09T17:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 18:30",
+   "kickoff_pl": "Sat 09 Jan 18:30",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506351",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "VLC",
+     "dest_name": "Valencia Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801VLC10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "VLC",
+     "dest_name": "Valencia Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801VLC10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "VLC",
+     "dest_name": "Valencia Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801VLC10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "VLC",
+     "dest_name": "Valencia Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801VLC10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "VLC",
+     "dest_name": "Valencia Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801VLC10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "CDT",
+     "dest_name": "Castellón-Costa Azahar Airport",
+     "km_to_stadium": 90,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801CDT10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Dundee United",
+   "away": "Rangers",
+   "venue": "Tannadice Park",
+   "kickoff_utc": "2027-01-09T17:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 17:30",
+   "kickoff_pl": "Sat 09 Jan 18:30",
+   "date_local": "2027-01-09",
+   "round": "23",
+   "thesportsdb_event": "2494547",
+   "flags": [],
+   "crosscheck": null,
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WMI",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "easyJet",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "EDI",
+     "dest_name": "Edinburgh Airport",
+     "km_to_stadium": 63,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "ABZ",
+     "dest_name": "Aberdeen International Airport",
+     "km_to_stadium": 93,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801ABZ10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "ABZ",
+     "dest_name": "Aberdeen International Airport",
+     "km_to_stadium": 93,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801ABZ10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Bologna",
+   "away": "Genoa",
+   "venue": "Stadio Renato Dall'Ara",
+   "kickoff_utc": "2027-01-09T19:45:00+00:00",
+   "kickoff_local": "Sat 09 Jan 20:45",
+   "kickoff_pl": "Sat 09 Jan 20:45",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2482321",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801BLQ10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801BLQ10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801BLQ10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801BLQ10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Levante",
+   "venue": "Estadio Santiago Bernabéu",
+   "kickoff_utc": "2027-01-09T20:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 21:00",
+   "kickoff_pl": "Sat 09 Jan 21:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506354",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801MAD10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "MAD",
+     "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801MAD10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Como",
+   "away": "Lazio",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "kickoff_utc": "2027-01-10T11:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 12:30",
+   "kickoff_pl": "Sun 10 Jan 12:30",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2482326",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 34,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Neos",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 34,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 34,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 34,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 34,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "LCJ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LCJ0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0901BGY11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Deportivo Alavés",
+   "away": "Real Sociedad",
+   "venue": "Estadio de Mendizorroza",
+   "kickoff_utc": "2027-01-10T13:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 14:00",
+   "kickoff_pl": "Sun 10 Jan 14:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506355",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 55,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BIO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 55,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BIO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 55,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BIO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Lecce",
+   "venue": "Stadio Artemio Franchi",
+   "kickoff_utc": "2027-01-10T14:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:00",
+   "kickoff_pl": "Sun 10 Jan 15:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2482322",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "PSA",
+     "dest_name": "Pisa International Airport",
+     "km_to_stadium": 72,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901PSA11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "PSA",
+     "dest_name": "Pisa International Airport",
+     "km_to_stadium": 72,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901PSA11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "PSA",
+     "dest_name": "Pisa International Airport",
+     "km_to_stadium": 72,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901PSA11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "PSA",
+     "dest_name": "Pisa International Airport",
+     "km_to_stadium": 72,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901PSA11011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BLQ11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Parma",
+   "away": "Venezia",
+   "venue": "Stadio Ennio Tardini",
+   "kickoff_utc": "2027-01-10T14:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:00",
+   "kickoff_pl": "Sun 10 Jan 15:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2482325",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "VRN",
+     "dest_name": "Verona Villafranca Valerio Catullo Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901VRN11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "VRN",
+     "dest_name": "Verona Villafranca Valerio Catullo Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901VRN11011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "VRN",
+     "dest_name": "Verona Villafranca Valerio Catullo Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0901VRN11011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BLQ11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BLQ",
+     "dest_name": "Bologna Guglielmo Marconi Airport",
+     "km_to_stadium": 81,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BLQ11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Real Betis",
+   "venue": "RCDE Stadium",
+   "kickoff_utc": "2027-01-10T15:15:00+00:00",
+   "kickoff_local": "Sun 10 Jan 16:15",
+   "kickoff_pl": "Sun 10 Jan 16:15",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506353",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BCN",
+     "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+     "km_to_stadium": 6,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BCN11011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Smartwings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Enter Air",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Enter Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0901GRO11011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "GRO",
+     "dest_name": "Girona-Costa Brava Airport",
+     "km_to_stadium": 84,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0901GRO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Nacional de Madeira",
+   "away": "Gil Vicente",
+   "venue": "Estádio da Madeira",
+   "kickoff_utc": "2027-01-10T15:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:30",
+   "kickoff_pl": "Sun 10 Jan 16:30",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514079",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "FNC",
+     "dest_name": "Cristiano Ronaldo International Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901FNC11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "FNC",
+     "dest_name": "Cristiano Ronaldo International Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Enter Air",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901FNC11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "FNC",
+     "dest_name": "Cristiano Ronaldo International Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901FNC11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Alverca",
+   "away": "Marítimo",
+   "venue": "Complexo Desportivo FC Alverca",
+   "kickoff_utc": "2027-01-10T15:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:30",
+   "kickoff_pl": "Sun 10 Jan 16:30",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514085",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "LOT Polish Airlines",
+      "TAP Air Portugal",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901LIS11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901LIS11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901LIS11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Buzz"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901LIS11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901LIS11011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 20,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0901LIS11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Torino",
+   "away": "Atalanta",
+   "venue": "Stadio Olimpico Grande Torino",
+   "kickoff_utc": "2027-01-10T17:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:00",
+   "kickoff_pl": "Sun 10 Jan 18:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2482323",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "TRN",
+     "dest_name": "Turin Airport",
+     "km_to_stadium": 18,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901TRN11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "TRN",
+     "dest_name": "Turin Airport",
+     "km_to_stadium": 18,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901TRN11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "TRN",
+     "dest_name": "Turin Airport",
+     "km_to_stadium": 18,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901TRN11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "TRN",
+     "dest_name": "Turin Airport",
+     "km_to_stadium": 18,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901TRN11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "TRN",
+     "dest_name": "Turin Airport",
+     "km_to_stadium": 18,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901TRN11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Bilbao",
+   "away": "Villarreal",
+   "venue": "San Mamés Barria",
+   "kickoff_utc": "2027-01-10T17:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:30",
+   "kickoff_pl": "Sun 10 Jan 18:30",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506350",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BIO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BIO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BIO",
+     "dest_name": "Bilbao Airport",
+     "km_to_stadium": 5,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BIO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Rio Ave",
+   "away": "Moreirense",
+   "venue": "Estádio do Rio Ave FC",
+   "kickoff_utc": "2027-01-10T18:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:00",
+   "kickoff_pl": "Sun 10 Jan 19:00",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514080",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 14,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901OPO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Académico de Viseu",
+   "away": "Casa Pia",
+   "venue": "Estádio do Fontelo",
+   "kickoff_utc": "2027-01-10T18:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:00",
+   "kickoff_pl": "Sun 10 Jan 19:00",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514082",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "OPO",
+     "dest_name": "Porto Airport",
+     "km_to_stadium": 95,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "OPO",
+     "dest_name": "Porto Airport",
+     "km_to_stadium": 95,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "OPO",
+     "dest_name": "Porto Airport",
+     "km_to_stadium": 95,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "OPO",
+     "dest_name": "Porto Airport",
+     "km_to_stadium": 95,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "OPO",
+     "dest_name": "Porto Airport",
+     "km_to_stadium": 95,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901OPO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Arouca",
+   "away": "Benfica",
+   "venue": "Estádio Municipal de Arouca",
+   "kickoff_utc": "2027-01-10T18:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:00",
+   "kickoff_pl": "Sun 10 Jan 19:00",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514083",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 51,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 51,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 51,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 51,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 51,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901OPO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Inter Milan",
+   "away": "Juventus",
+   "venue": "Stadio Giuseppe Meazza",
+   "kickoff_utc": "2027-01-10T19:45:00+00:00",
+   "kickoff_local": "Sun 10 Jan 20:45",
+   "kickoff_pl": "Sun 10 Jan 20:45",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2482324",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Neos",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "RZE",
+     "dest": "MXP",
+     "dest_name": "Milan Malpensa International Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/RZE0901MXP11011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "LCJ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LCJ0901BGY11011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "BGY",
+     "dest_name": "Il Caravaggio International Airport",
+     "km_to_stadium": 50,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0901BGY11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Braga",
+   "away": "Porto",
+   "venue": "Estádio Municipal de Braga",
+   "kickoff_utc": "2027-01-10T20:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 20:30",
+   "kickoff_pl": "Sun 10 Jan 21:30",
+   "date_local": "2027-01-10",
+   "round": "17",
+   "thesportsdb_event": "2514078",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 41,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 41,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 41,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 41,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0901OPO11011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 41,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0901OPO11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Cagliari",
+   "away": "Sassuolo",
+   "venue": "Unipol Domus",
+   "kickoff_utc": "2027-01-11T17:30:00+00:00",
+   "kickoff_local": "Mon 11 Jan 18:30",
+   "kickoff_pl": "Mon 11 Jan 18:30",
+   "date_local": "2027-01-11",
+   "round": "19",
+   "thesportsdb_event": "2482318",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "CAG",
+     "dest_name": "Cagliari Elmas Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001CAG12011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "CAG",
+     "dest_name": "Cagliari Elmas Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ1001CAG12011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Famalicao",
+   "away": "Vitória de Guimarães",
+   "venue": "Estádio Municipal 22 de Junho",
+   "kickoff_utc": "2027-01-11T18:45:00+00:00",
+   "kickoff_local": "Mon 11 Jan 18:45",
+   "kickoff_pl": "Mon 11 Jan 19:45",
+   "date_local": "2027-01-11",
+   "round": "17",
+   "thesportsdb_event": "2514084",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1001OPO12011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI1001OPO12011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001OPO12011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW1001OPO12011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "OPO",
+     "dest_name": "Francisco de Sá Carneiro Airport",
+     "km_to_stadium": 22,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1001OPO12011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Napoli",
+   "venue": "Bluenergy Stadium",
+   "kickoff_utc": "2027-01-11T19:45:00+00:00",
+   "kickoff_local": "Mon 11 Jan 20:45",
+   "kickoff_pl": "Mon 11 Jan 20:45",
+   "date_local": "2027-01-11",
+   "round": "19",
+   "thesportsdb_event": "2482319",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "TRS",
+     "dest_name": "Trieste Airport",
+     "km_to_stadium": 35,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001TRS12011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "TSF",
+     "dest_name": "Treviso Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI1001TSF12011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "TSF",
+     "dest_name": "Treviso Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW1001TSF12011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "TSF",
+     "dest_name": "Treviso Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN1001TSF12011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "TSF",
+     "dest_name": "Treviso Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1001TSF12011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "TSF",
+     "dest_name": "Treviso Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ1001TSF12011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "VCE",
+     "dest_name": "Venice Marco Polo Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1001VCE12011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "VCE",
+     "dest_name": "Venice Marco Polo Airport",
+     "km_to_stadium": 92,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001VCE12011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "LJU",
+     "dest_name": "Ljubljana Jože Pučnik Airport",
+     "km_to_stadium": 98,
+     "airlines": [
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1001LJU12011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Sevilla",
+   "away": "Celta Vigo",
+   "venue": "Estadio Ramón Sánchez Pizjuán",
+   "kickoff_utc": "2027-01-11T20:00:00+00:00",
+   "kickoff_local": "Mon 11 Jan 21:00",
+   "kickoff_pl": "Mon 11 Jan 21:00",
+   "date_local": "2027-01-11",
+   "round": "19",
+   "thesportsdb_event": "2506352",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "SVQ",
+     "dest_name": "Seville Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1001SVQ12011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "SVQ",
+     "dest_name": "Seville Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001SVQ12011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "SVQ",
+     "dest_name": "Seville Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1001SVQ12011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Primeira Liga",
+   "home": "Estrela Amadora",
+   "away": "Estoril Praia",
+   "venue": "Estádio José Gomes",
+   "kickoff_utc": "2027-01-11T20:15:00+00:00",
+   "kickoff_local": "Mon 11 Jan 20:15",
+   "kickoff_pl": "Mon 11 Jan 21:15",
+   "date_local": "2027-01-11",
+   "round": "17",
+   "thesportsdb_event": "2514086",
+   "flags": [],
+   "crosscheck": "not found in openfootball",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "LOT Polish Airlines",
+      "TAP Air Portugal",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW1001LIS12011?marker=792630"
+    },
+    {
+     "origin": "WMI",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WMI1001LIS12011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK1001LIS12011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Buzz"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW1001LIS12011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO1001LIS12011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "LIS",
+     "dest_name": "Lisbon Humberto Delgado Airport",
+     "km_to_stadium": 9,
+     "airlines": [
+      "Ryanair"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ1001LIS12011?marker=792630"
+    }
+   ],
+   "cheapest": null
   }
  ],
  "unreachable": [
@@ -9291,7 +12674,7 @@
    "thesportsdb_event": "2501546",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [],
    "cheapest": null
   },
@@ -9308,7 +12691,7 @@
    "thesportsdb_event": "2489592",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [],
    "cheapest": null
   },
@@ -9325,7 +12708,7 @@
    "thesportsdb_event": "2489591",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [],
    "cheapest": null
   },
@@ -9342,7 +12725,7 @@
    "thesportsdb_event": "2489593",
    "flags": [],
    "crosscheck": "not found in openfootball",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [],
    "cheapest": null
   },
@@ -9359,7 +12742,7 @@
    "thesportsdb_event": "2489595",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
-   "weekend": 1,
+   "weekend": 0,
    "legs": [],
    "cheapest": null
   },
@@ -9376,6 +12759,23 @@
    "thesportsdb_event": "2489596",
    "flags": [],
    "crosscheck": "agrees (date+time)",
+   "weekend": 0,
+   "legs": [],
+   "cheapest": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Osasuna",
+   "away": "Barcelona",
+   "venue": "Estadio El Sadar",
+   "kickoff_utc": "2027-01-10T20:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 21:00",
+   "kickoff_pl": "Sun 10 Jan 21:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506357",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
    "weekend": 1,
    "legs": [],
    "cheapest": null
