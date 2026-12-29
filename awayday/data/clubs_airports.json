@@ -1,4 +1,76 @@
 {
+ "ADO Den Haag": {
+  "league": "Eredivisie",
+  "venue": "Cars Jeans Stadion",
+  "wikidata": "Q24904",
+  "wikidata_name": "ADO Den Haag",
+  "stadium_wikidata": "WerkTalent Stadion",
+  "lat": 52.062778,
+  "lon": 4.383056,
+  "nearest_airports": [
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 12
+   },
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 38
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 96
+   },
+   {
+    "iata": "ANR",
+    "name": "Antwerp International Airport (Deurne)",
+    "city": "Antwerp",
+    "km": 97
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "AZ Alkmaar": {
+  "league": "Eredivisie",
+  "venue": "AFAS Stadion Alkmaar",
+  "wikidata": "Q191264",
+  "wikidata_name": "AZ Alkmaar",
+  "stadium_wikidata": "AFAS Stadion",
+  "lat": 52.6125,
+  "lon": 4.741667,
+  "nearest_airports": [
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 34
+   },
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 76
+   },
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 136
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 136
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Aberdeen": {
   "league": "Scottish Premiership",
   "venue": "Pittodrie Stadium",
@@ -695,42 +767,6 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
- "Chelsea": {
-  "league": "Premier League",
-  "venue": "Stamford Bridge",
-  "wikidata": "Q9616",
-  "wikidata_name": "Chelsea F.C.",
-  "stadium_wikidata": "Stamford Bridge",
-  "lat": 51.481666666,
-  "lon": -0.191111111,
-  "nearest_airports": [
-   {
-    "iata": "LCY",
-    "name": "London City Airport",
-    "city": "London",
-    "km": 17
-   },
-   {
-    "iata": "LHR",
-    "name": "London Heathrow Airport",
-    "city": "London",
-    "km": 19
-   },
-   {
-    "iata": "LGW",
-    "name": "London Gatwick Airport",
-    "city": "London",
-    "km": 37
-   },
-   {
-    "iata": "LTN",
-    "name": "London Luton Airport",
-    "city": "Luton, Luton",
-    "km": 45
-   }
-  ],
-  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
- },
  "Como": {
   "league": "Serie A",
   "venue": "Stadio Giuseppe Sinigaglia",
@@ -1157,6 +1193,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Feyenoord": {
+  "league": "Eredivisie",
+  "venue": "Stadion Feyenoord",
+  "wikidata": "Q134241",
+  "wikidata_name": "Feyenoord Rotterdam",
+  "stadium_wikidata": "De Kuip",
+  "lat": 51.893894444,
+  "lon": 4.523252777,
+  "nearest_airports": [
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 9
+   },
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 49
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 77
+   },
+   {
+    "iata": "ANR",
+    "name": "Antwerp International Airport (Deurne)",
+    "city": "Antwerp",
+    "km": 78
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Fiorentina": {
   "league": "Serie A",
   "venue": "Stadio Artemio Franchi",
@@ -1189,6 +1261,42 @@
     "name": "Bologna Guglielmo Marconi Airport",
     "city": "Bologna",
     "km": 84
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Groningen": {
+  "league": "Eredivisie",
+  "venue": "Euroborg",
+  "wikidata": "Q24711",
+  "wikidata_name": "FC Groningen",
+  "stadium_wikidata": "Euroborg",
+  "lat": 53.206111111,
+  "lon": 6.591388888,
+  "nearest_airports": [
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 10
+   },
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 140
+   },
+   {
+    "iata": "BRE",
+    "name": "Bremen Airport",
+    "city": "Bremen",
+    "km": 148
+   },
+   {
+    "iata": "FCN",
+    "name": "Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase",
+    "city": "Wurster Nordseeküste",
+    "km": 150
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -1985,6 +2093,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "NEC Nijmegen": {
+  "league": "Eredivisie",
+  "venue": "Goffertstadion",
+  "wikidata": "Q318348",
+  "wikidata_name": "N.E.C.",
+  "stadium_wikidata": "Stadion de Goffert",
+  "lat": 51.8225,
+  "lon": 5.836667,
+  "nearest_airports": [
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 32
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 52
+   },
+   {
+    "iata": "DUS",
+    "name": "Düsseldorf Airport",
+    "city": "Düsseldorf",
+    "km": 87
+   },
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 91
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Nacional de Madeira": {
   "league": "Primeira Liga",
   "venue": "Estádio da Madeira",
@@ -2113,6 +2257,42 @@
     "name": "Biarritz Pays Basque airport",
     "city": "Biarritz",
     "km": 75
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "PEC Zwolle": {
+  "league": "Eredivisie",
+  "venue": "MAC³PARK Stadion",
+  "wikidata": "Q269151",
+  "wikidata_name": "PEC Zwolle",
+  "stadium_wikidata": "MAC³PARK stadion",
+  "lat": 52.517292,
+  "lon": 6.121911,
+  "nearest_airports": [
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 74
+   },
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 95
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 102
+   },
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 115
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
@@ -2573,6 +2753,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Sparta Rotterdam": {
+  "league": "Eredivisie",
+  "venue": "Spartastadion",
+  "wikidata": "Q209895",
+  "wikidata_name": "Sparta Rotterdam",
+  "stadium_wikidata": "Sparta Stadion Het Kasteel",
+  "lat": 51.919444,
+  "lon": 4.433333,
+  "nearest_airports": [
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 4
+   },
+   {
+    "iata": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Amsterdam",
+    "km": 49
+   },
+   {
+    "iata": "ANR",
+    "name": "Antwerp International Airport (Deurne)",
+    "city": "Antwerp",
+    "km": 81
+   },
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 83
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Sporting CP": {
   "league": "Primeira Liga",
   "venue": "Estádio José Alvalade",
@@ -2891,6 +3107,42 @@
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"
  },
+ "Twente": {
+  "league": "Eredivisie",
+  "venue": "De Grolsch Veste",
+  "wikidata": "Q19603",
+  "wikidata_name": "FC Twente",
+  "stadium_wikidata": "De Grolsch Veste",
+  "lat": 52.236666666,
+  "lon": 6.8375,
+  "nearest_airports": [
+   {
+    "iata": "FMO",
+    "name": "Münster Osnabrück Airport",
+    "city": "Greven",
+    "km": 59
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 85
+   },
+   {
+    "iata": "DTM",
+    "name": "Dortmund Airport",
+    "city": "Dortmund",
+    "km": 96
+   },
+   {
+    "iata": "GRQ",
+    "name": "Groningen Airport Eelde",
+    "city": "Groningen",
+    "km": 100
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
  "Udinese": {
   "league": "Serie A",
   "venue": "Bluenergy Stadium",
@@ -3139,6 +3391,42 @@
     "name": "Liverpool John Lennon Airport",
     "city": "Liverpool",
     "km": 109
+   }
+  ],
+  "source": "Wikidata stadium coords + OurAirports (straight-line km)"
+ },
+ "Willem II": {
+  "league": "Eredivisie",
+  "venue": "Koning Willem II Stadion",
+  "wikidata": "Q332664",
+  "wikidata_name": "Willem II",
+  "stadium_wikidata": "Koning Willem II Stadion",
+  "lat": 51.542778,
+  "lon": 5.066944,
+  "nearest_airports": [
+   {
+    "iata": "EIN",
+    "name": "Eindhoven Airport",
+    "city": "Eindhoven",
+    "km": 24
+   },
+   {
+    "iata": "ANR",
+    "name": "Antwerp International Airport (Deurne)",
+    "city": "Antwerp",
+    "km": 57
+   },
+   {
+    "iata": "RTM",
+    "name": "Rotterdam The Hague Airport",
+    "city": "Rotterdam",
+    "km": 63
+   },
+   {
+    "iata": "NRN",
+    "name": "Weeze (Niederrhein) Airport",
+    "city": "Weeze",
+    "km": 75
    }
   ],
   "source": "Wikidata stadium coords + OurAirports (straight-line km)"

@@ -282,12 +282,12 @@
   "qid": "Q2052",
   "name": "ACF Fiorentina",
   "aliases": [
-   "Fiorentina",
    "A.C. Fiorentina",
    "A.C.F.Fiorentina",
    "AC Fiorentina",
    "Associazione Calcio Fiorentina",
-   "Florentia Viola"
+   "Florentia Viola",
+   "Fiorentina"
   ],
   "venues": [
    {
@@ -515,10 +515,10 @@
   "qid": "Q845137",
   "name": "Angers SCO",
   "aliases": [
-   "Angers",
    "SCO",
    "Angers Sporting Club de l'Ouest",
-   "SCO of Angers"
+   "SCO of Angers",
+   "Angers"
   ],
   "venues": [
    {
@@ -957,10 +957,10 @@
   "qid": "Q211906",
   "name": "Brøndby IF",
   "aliases": [
-   "BIF",
    "Brondby Idraetsforening",
    "Brondby IF",
-   "Brøndbyernes Idrætsforening"
+   "Brøndbyernes Idrætsforening",
+   "BIF"
   ],
   "venues": [
    {
@@ -1187,13 +1187,13 @@
   "qid": "Q19462",
   "name": "Charlton Athletic F.C.",
   "aliases": [
+   "Charlton Athletic FC",
+   "Charlton Athletic Football Club",
+   "The Addicks",
    "Athletic",
    "Charlton",
    "CAFC",
-   "Charlton Athletic",
-   "Charlton Athletic FC",
-   "Charlton Athletic Football Club",
-   "The Addicks"
+   "Charlton Athletic"
   ],
   "venues": [
    {
@@ -1205,29 +1205,6 @@
   ],
   "leagues": [
    "Championship"
-  ]
- },
- {
-  "qid": "Q9616",
-  "name": "Chelsea F.C.",
-  "aliases": [
-   "Chelsea",
-   "CFC",
-   "The Blues",
-   "Chelsea FC",
-   "Chelsea Football Club",
-   "The Pensioners"
-  ],
-  "venues": [
-   {
-    "name": "Stamford Bridge",
-    "lat": 51.481666666,
-    "lon": -0.191111111,
-    "admin": "Fulham"
-   }
-  ],
-  "leagues": [
-   "EPL"
   ]
  },
  {
@@ -1385,14 +1362,14 @@
   "qid": "Q8760",
   "name": "Deportivo de A Coruña",
   "aliases": [
+   "Depor",
+   "Deportivo",
    "Club Deportivo de la Sala Calvet, Turcos",
    "Dépor",
    "R.C. Deportivo de La Coruña",
    "Real Club Deportivo de La Coruña",
    "Real Club Deportivo de La Coruña S.A.D.",
-   "Real Club Deportivo de A Coruña",
-   "Depor",
-   "Deportivo"
+   "Real Club Deportivo de A Coruña"
   ],
   "venues": [
    {
@@ -1751,22 +1728,6 @@
   ]
  },
  {
-  "qid": "Q97905916",
-  "name": "FC Augsburg",
-  "aliases": [],
-  "venues": [
-   {
-    "name": "WWK Arena",
-    "lat": 48.3233205,
-    "lon": 10.8859261,
-    "admin": "Augsburg"
-   }
-  ],
-  "leagues": [
-   "Bundesliga"
-  ]
- },
- {
   "qid": "Q329471",
   "name": "FC Baník Ostrava",
   "aliases": [
@@ -1782,33 +1743,6 @@
   ],
   "leagues": [
    "Czech First League"
-  ]
- },
- {
-  "qid": "Q7156",
-  "name": "FC Barcelona",
-  "aliases": [
-   "Barcelona FC",
-   "Barcelona Football Club",
-   "F.C.Barcelona",
-   "FC Barcelona Football",
-   "FCBarcelona",
-   "Football Club Barcelona",
-   "Football Club of Barcelona",
-   "F.C. Barcelona",
-   "Fútbol Club Barcelona",
-   "F.C.B."
-  ],
-  "venues": [
-   {
-    "name": "Camp Nou",
-    "lat": 41.380833333,
-    "lon": 2.122777777,
-    "admin": "La Maternitat i Sant Ramon"
-   }
-  ],
-  "leagues": [
-   "La Liga"
   ]
  },
  {
@@ -1839,8 +1773,6 @@
   "qid": "Q15789",
   "name": "FC Bayern Munich",
   "aliases": [
-   "Bavaria Munich",
-   "FC Bavaria Munich",
    "Munich",
    "Bayern",
    "FCBM",
@@ -1856,7 +1788,9 @@
    "FC Bayern Munchen",
    "FC Hollywood",
    "FCB Munich",
-   "FCBM 1900"
+   "FCBM 1900",
+   "Bavaria Munich",
+   "FC Bavaria Munich"
   ],
   "venues": [
    {
@@ -2078,11 +2012,11 @@
   "qid": "Q994811",
   "name": "FC Red Bull Salzburg",
   "aliases": [
+   "FCRBS",
+   "Football Club Red Bull Salzburg",
    "Salzburg",
    "Red Bull",
-   "Red Bull Salzburg",
-   "FCRBS",
-   "Football Club Red Bull Salzburg"
+   "Red Bull Salzburg"
   ],
   "venues": [
    {
@@ -2475,11 +2409,11 @@
   "qid": "Q219241",
   "name": "Falkirk F.C.",
   "aliases": [
+   "Falkirk",
+   "FFC",
    "Falkirk FC",
    "Falkirk Football Club",
-   "The Bairns",
-   "Falkirk",
-   "FFC"
+   "The Bairns"
   ],
   "venues": [
    {
@@ -2726,15 +2660,15 @@
   "qid": "Q51974",
   "name": "Hamburger SV",
   "aliases": [
+   "Hamburg",
+   "Hamburger",
+   "HSV",
    "H.S.V.",
    "Hamburg Sport Club",
    "Hamburg SV",
    "Hamburger S.V.",
    "Hamburger Sport-Verein",
-   "HamburgerSV",
-   "Hamburg",
-   "Hamburger",
-   "HSV"
+   "HamburgerSV"
   ],
   "venues": [
    {
@@ -2746,28 +2680,6 @@
   ],
   "leagues": [
    "Bundesliga"
-  ]
- },
- {
-  "qid": "Q97905930",
-  "name": "Hamburger SV",
-  "aliases": [
-   "Hamburg",
-   "Hamburger",
-   "HSV",
-   "Hamburg SV",
-   "Hamburger Sport-Verein"
-  ],
-  "venues": [
-   {
-    "name": "Volksparkstadion",
-    "lat": 53.586944,
-    "lon": 9.898611,
-    "admin": "Altona"
-   }
-  ],
-  "leagues": [
-   "2. Bundesliga"
   ]
  },
  {
@@ -2938,14 +2850,14 @@
   "qid": "Q9653",
   "name": "Ipswich Town F.C.",
   "aliases": [
-   "Ipswich Town",
-   "Ipswich Town FC",
-   "Ipswich Town Football Club",
-   "The Tractor Boys",
    "Ipswich",
    "Town",
    "The Blues",
-   "ITFC"
+   "ITFC",
+   "Ipswich Town",
+   "Ipswich Town FC",
+   "Ipswich Town Football Club",
+   "The Tractor Boys"
   ],
   "venues": [
    {
@@ -3288,9 +3200,9 @@
   "qid": "Q1130849",
   "name": "Liverpool F.C.",
   "aliases": [
+   "The Kop",
    "Liverpool",
    "The Reds",
-   "The Kop",
    "L.F.C.",
    "LiverpoolF.C.",
    "LiverpoolFC"
@@ -3405,14 +3317,14 @@
   "qid": "Q18656",
   "name": "Manchester United F.C.",
   "aliases": [
+   "Manchester United",
+   "Red Devils",
    "MUFC",
    "Man U",
    "Man United",
    "Man Utd",
    "Manchester United FC",
-   "Manchester United Football Club",
-   "Manchester United",
-   "Red Devils"
+   "Manchester United Football Club"
   ],
   "venues": [
    {
@@ -3740,10 +3652,10 @@
   "qid": "Q269151",
   "name": "PEC Zwolle",
   "aliases": [
-   "PEC",
    "FC Zwolle",
    "PEC Zwolle '82",
-   "Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle"
+   "Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle",
+   "PEC"
   ],
   "venues": [
    {
@@ -4102,12 +4014,12 @@
   "qid": "Q19597",
   "name": "Rangers F.C.",
   "aliases": [
-   "RFC",
-   "Rangers",
    "Glasgow Rangers",
    "Rangers FC",
    "Rangers Football Club",
-   "The Gers"
+   "The Gers",
+   "RFC",
+   "Rangers"
   ],
   "venues": [
    {
@@ -4253,10 +4165,10 @@
   "qid": "Q732002",
   "name": "Royal Antwerp F.C.",
   "aliases": [
-   "Royal Antwerp",
    "Antwerp F.C.",
    "Antwerp FC",
-   "Royal Antwerp FC"
+   "Royal Antwerp FC",
+   "Royal Antwerp"
   ],
   "venues": [
    {
@@ -4481,10 +4393,10 @@
   "qid": "Q160532",
   "name": "SC Paderborn 07",
   "aliases": [
-   "Die Ostwestfalen",
    "Paderborn 07",
    "SCP 07",
-   "Sport-Club Paderborn 07 e.V."
+   "Sport-Club Paderborn 07 e.V.",
+   "Die Ostwestfalen"
   ],
   "venues": [
    {
@@ -4757,12 +4669,12 @@
   "qid": "Q32494",
   "name": "Schalke 04",
   "aliases": [
+   "FC Schalke 04",
+   "S04",
    "F.C. Schalke 04",
    "FC Gelsenkirchen-Schalke 04",
    "Schalke 0",
-   "Schalke04",
-   "FC Schalke 04",
-   "S04"
+   "Schalke04"
   ],
   "venues": [
    {
@@ -4857,8 +4769,8 @@
   "qid": "Q723489",
   "name": "Silkeborg IF",
   "aliases": [
-   "Silkeborg",
-   "Silkeborg Idrætsforening"
+   "Silkeborg Idrætsforening",
+   "Silkeborg"
   ],
   "venues": [
    {
@@ -4958,10 +4870,10 @@
   "qid": "Q75729",
   "name": "Sporting CP",
   "aliases": [
+   "SCP",
    "Sporting Club Portugal",
    "Sporting Lisbon",
-   "Sporting Portugal",
-   "SCP"
+   "Sporting Portugal"
   ],
   "venues": [
    {
@@ -5102,9 +5014,9 @@
   "qid": "Q190561",
   "name": "Standard Liège",
   "aliases": [
-   "Standard Liege",
    "Royal Standard Club de Liege",
-   "Royal Standard Club de Liège"
+   "Royal Standard Club de Liège",
+   "Standard Liege"
   ],
   "venues": [
    {
