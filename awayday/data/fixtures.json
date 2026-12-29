@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:37:13+00:00",
+ "generated": "2026-12-29T12:25:37+00:00",
  "window": [
   "2027-01-01",
   "2027-01-11"
@@ -79,18 +79,18 @@
   "Bundesliga": {
    "thesportsdb_id": 4331,
    "rounds_fetched": [
-    20,
+    15,
     21
    ],
-   "matches": 0,
+   "matches": 9,
    "crosschecked": 8,
    "conflicts": 0,
    "errors": [
-    "round 15: HTTP Error 429: Too Many Requests",
     "round 16: HTTP Error 429: Too Many Requests",
     "round 17: HTTP Error 429: Too Many Requests",
     "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests"
+    "round 19: HTTP Error 429: Too Many Requests",
+    "round 20: HTTP Error 429: Too Many Requests"
    ]
   },
   "2. Bundesliga": {
@@ -280,7 +280,7 @@
    "league": "Championship",
    "home": "Bristol City",
    "away": "West Ham United",
-   "venue": "Ashton Gate Stadium",
+   "venue": "Ashton Gate",
    "kickoff_utc": "2027-01-01T15:00:00+00:00",
    "kickoff_local": "Fri 01 Jan 15:00",
    "kickoff_pl": "Fri 01 Jan 16:00",
@@ -1061,6 +1061,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "venue": "Signal Iduna Park",
+   "kickoff_utc": "2027-01-08T19:30:00+00:00",
+   "kickoff_local": "Fri 08 Jan 20:30",
+   "kickoff_pl": "Fri 08 Jan 20:30",
+   "date_local": "2027-01-08",
+   "round": "15",
+   "thesportsdb_event": "2508857",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "La Liga",
    "home": "Elche",
    "away": "Getafe",
@@ -1099,6 +1113,76 @@
    "date_local": "2027-01-09",
    "round": "19",
    "thesportsdb_event": "2482327",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hoffenheim",
+   "away": "Elversberg",
+   "venue": "PreZero Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508858",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Eintracht Frankfurt",
+   "away": "Schalke 04",
+   "venue": "Deutsche Bank Park",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508859",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Stuttgart",
+   "away": "Augsburg",
+   "venue": "MHP Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508860",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Paderborn",
+   "away": "RB Leipzig",
+   "venue": "Home Deluxe Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508862",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Köln",
+   "away": "Freiburg",
+   "venue": "RheinEnergieStadion",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508863",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
@@ -1215,6 +1299,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Bundesliga",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern Munich",
+   "venue": "Stadion im Borussia-Park",
+   "kickoff_utc": "2027-01-09T17:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 18:30",
+   "kickoff_pl": "Sat 09 Jan 18:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508856",
+   "flags": [],
+   "crosscheck": "not found in openfootball"
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Dundee United",
    "away": "Rangers",
@@ -1313,6 +1411,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Union Berlin",
+   "venue": "wohninvest WESERSTADION",
+   "kickoff_utc": "2027-01-10T14:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:30",
+   "kickoff_pl": "Sun 10 Jan 15:30",
+   "date_local": "2027-01-10",
+   "round": "15",
+   "thesportsdb_event": "2508855",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "La Liga",
    "home": "Espanyol",
    "away": "Real Betis",
@@ -1351,6 +1463,20 @@
    "date_local": "2027-01-10",
    "round": "17",
    "thesportsdb_event": "2514085",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hamburg",
+   "away": "Bayer Leverkusen",
+   "venue": "Volksparkstadion",
+   "kickoff_utc": "2027-01-10T16:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 17:30",
+   "kickoff_pl": "Sun 10 Jan 17:30",
+   "date_local": "2027-01-10",
+   "round": "15",
+   "thesportsdb_event": "2508861",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },

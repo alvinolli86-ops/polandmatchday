@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T00:47:00+00:00",
- "fares_fetched": "2026-12-29T00:47:00+00:00",
+ "generated": "2026-12-29T12:36:28+00:00",
+ "fares_fetched": "2026-12-29T12:36:27+00:00",
  "ecb_pln_per_eur": 4.443,
  "ecb_date": "2026-12-28",
  "weekends": [
@@ -41,15 +41,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1129,
+      "price": 1248,
       "currency": "PLN",
       "airline": "LO",
       "flight_number": "285",
       "departure_at": "2026-12-31T20:15:00+01:00",
       "return_at": "2027-01-02T06:30:00Z",
       "duration_to": 165,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_22529&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1129",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_24638&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1248",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -139,15 +139,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 722,
+      "price": 1043,
       "currency": "PLN",
       "airline": "W6",
-      "flight_number": "1305",
-      "departure_at": "2026-12-31T14:05:00+01:00",
-      "return_at": "2027-01-02T19:05:00Z",
+      "flight_number": "1307",
+      "departure_at": "2026-12-31T16:35:00+01:00",
+      "return_at": "2027-01-02T08:30:00Z",
       "duration_to": 165,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WAW3112LTN02011?t=W617987259001798732200000165WAWLTN17989167001798929000000145LTNWAW_a77567a1a0c6a8c83027e2c505294b68_14410&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=722",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW3112LTN02011?t=W617987349001798741200000165WAWLTN17988786001798890900000145LTNWAW_31796d4345521f70963b5a3ce10406c5_20597&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eXtYqa1rlrSyiut_fpn4cw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1043",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -235,7 +235,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ3112LTN02011?marker=792630"
     },
     {
@@ -280,32 +280,33 @@
     }
    ],
    "cheapest": {
-    "origin": "WAW",
-    "dest": "LTN",
-    "dest_name": "London Luton Airport",
-    "km_to_stadium": 48,
+    "origin": "KRK",
+    "dest": "LGW",
+    "dest_name": "London Gatwick Airport",
+    "km_to_stadium": 39,
     "airlines": [
+     "easyJet",
      "Wizz Air"
     ],
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 722,
+     "price": 889,
      "currency": "PLN",
      "airline": "W6",
-     "flight_number": "1305",
-     "departure_at": "2026-12-31T14:05:00+01:00",
-     "return_at": "2027-01-02T19:05:00Z",
-     "duration_to": 165,
-     "found_on": "2026-12-23",
-     "link": "https://www.aviasales.com/search/WAW3112LTN02011?t=W617987259001798732200000165WAWLTN17989167001798929000000145LTNWAW_a77567a1a0c6a8c83027e2c505294b68_14410&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=722",
+     "flight_number": "2007",
+     "departure_at": "2026-12-31T06:00:00+01:00",
+     "return_at": "2027-01-02T08:25:00Z",
+     "duration_to": 155,
+     "found_on": "2026-12-24",
+     "link": "https://www.aviasales.com/search/KRK3112LGW02011?t=W617986968001798702500000155KRKLGW17988783001798890600000145LGWKRK_461b472d843eb3841ebe6860d3736078_17646&search_date=24122026&expected_price_uuid=01a2a970-03c7-8030-a662-b84f9d1b209a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cEPsd69i14Lnebro020QMA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=889",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2026-12-31",
      "ret_date": "2027-01-02",
      "out_kind": "day before"
     },
     "checked": true,
-    "check_link": "https://www.aviasales.com/search/WAW3112LTN02011?marker=792630"
+    "check_link": "https://www.aviasales.com/search/KRK3112LGW02011?marker=792630"
    }
   },
   {
@@ -335,15 +336,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1129,
+      "price": 1248,
       "currency": "PLN",
       "airline": "LO",
       "flight_number": "285",
       "departure_at": "2026-12-31T20:15:00+01:00",
       "return_at": "2027-01-02T06:30:00Z",
       "duration_to": 165,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_22529&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1129",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_24638&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1248",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -391,15 +392,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 722,
+      "price": 1043,
       "currency": "PLN",
       "airline": "W6",
-      "flight_number": "1305",
-      "departure_at": "2026-12-31T14:05:00+01:00",
-      "return_at": "2027-01-02T19:05:00Z",
+      "flight_number": "1307",
+      "departure_at": "2026-12-31T16:35:00+01:00",
+      "return_at": "2027-01-02T08:30:00Z",
       "duration_to": 165,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WAW3112LTN02011?t=W617987259001798732200000165WAWLTN17989167001798929000000145LTNWAW_a77567a1a0c6a8c83027e2c505294b68_14410&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vMr93eZcCOd8DdXt68LZ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=722",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW3112LTN02011?t=W617987349001798741200000165WAWLTN17988786001798890900000145LTNWAW_31796d4345521f70963b5a3ce10406c5_20597&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eXtYqa1rlrSyiut_fpn4cw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1043",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -487,7 +488,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ3112LTN02011?marker=792630"
     },
     {
@@ -541,15 +542,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 610,
+      "price": 964,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "1835",
       "departure_at": "2026-12-31T21:55:00+01:00",
       "return_at": "2027-01-02T06:30:00Z",
       "duration_to": 150,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WMI3112STN02011?t=FR17987541001798759500000150WMISTN17988714001798883100000135STNWMI_66b57e465afc6b72fe0e466f203965a1_12169&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C2R1DZntPv60oWFTkVnPSA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=610",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WMI3112STN02011?t=FR17987541001798759500000150WMISTN17988714001798883100000135STNWMI_66b57e465afc6b72fe0e466f203965a1_19021&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C2R1DZntPv60oWFTkVnPSA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=964",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -635,8 +636,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1126,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1751",
+      "departure_at": "2027-01-01T07:55:00+01:00",
+      "return_at": "2027-01-02T17:20:00Z",
+      "duration_to": 130,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101STN02011?t=FR17987901001798794300000130POZSTN17989104001798921200000120STNPOZ_2dfc31949099e4cf5607315fee1083c0_22292&search_date=29122026&expected_price_uuid=01a2c17b-6601-8030-e98c-fba151bfc63c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YOJWMufyN0ejOP220YGATQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1126",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-01",
+      "ret_date": "2027-01-02",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ3112STN02011?marker=792630"
     },
     {
@@ -693,32 +709,33 @@
     }
    ],
    "cheapest": {
-    "origin": "WMI",
+    "origin": "KRK",
     "dest": "STN",
     "dest_name": "London Stansted Airport",
     "km_to_stadium": 51,
     "airlines": [
+     "Jet2.com",
      "Ryanair"
     ],
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 610,
+     "price": 848,
      "currency": "PLN",
      "airline": "FR",
-     "flight_number": "1835",
-     "departure_at": "2026-12-31T21:55:00+01:00",
-     "return_at": "2027-01-02T06:30:00Z",
+     "flight_number": "2363",
+     "departure_at": "2026-12-31T11:05:00+01:00",
+     "return_at": "2027-01-02T17:55:00Z",
      "duration_to": 150,
-     "found_on": "2026-12-23",
-     "link": "https://www.aviasales.com/search/WMI3112STN02011?t=FR17987541001798759500000150WMISTN17988714001798883100000135STNWMI_66b57e465afc6b72fe0e466f203965a1_12169&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C2R1DZntPv60oWFTkVnPSA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=610",
+     "found_on": "2026-12-24",
+     "link": "https://www.aviasales.com/search/KRK3112STN02011?t=FR17987151001798720500000150KRKSTN17989125001798924500000140STNKRK_37f27b8bd63abc8ef412453c88990325_16834&search_date=24122026&expected_price_uuid=01a2a970-03c7-8030-a662-b84f9d1b209a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dwXhX83ig_-u3t7Vb9JVUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=848",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2026-12-31",
      "ret_date": "2027-01-02",
      "out_kind": "day before"
     },
     "checked": true,
-    "check_link": "https://www.aviasales.com/search/WMI3112STN02011?marker=792630"
+    "check_link": "https://www.aviasales.com/search/KRK3112STN02011?marker=792630"
    }
   },
   {
@@ -816,15 +833,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1129,
+      "price": 1248,
       "currency": "PLN",
       "airline": "LO",
       "flight_number": "285",
       "departure_at": "2026-12-31T20:15:00+01:00",
       "return_at": "2027-01-02T06:30:00Z",
       "duration_to": 165,
-      "found_on": "2026-12-23",
-      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_22529&search_date=23122026&expected_price_uuid=01a2a46b-027f-8030-6b97-e8a4cc25f3ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1129",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW3112LHR02011?t=LO17987481001798754400000165WAWLHR17988714001798884000000150LHRWAW_56250a20b623d1029c23b638bd804f7d_24638&search_date=29122026&expected_price_uuid=01a2c124-59df-8030-6168-d46f931a0467&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T9uuVtpUygW76X0RjWFJ5Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1248",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2026-12-31",
       "ret_date": "2027-01-02",
@@ -1078,7 +1095,7 @@
    "league": "Championship",
    "home": "Bristol City",
    "away": "West Ham United",
-   "venue": "Ashton Gate Stadium",
+   "venue": "Ashton Gate",
    "kickoff_utc": "2027-01-01T15:00:00+00:00",
    "kickoff_local": "Fri 01 Jan 15:00",
    "kickoff_pl": "Fri 01 Jan 16:00",
@@ -3930,8 +3947,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1067,
+      "currency": "PLN",
+      "airline": "W9",
+      "flight_number": "5390",
+      "departure_at": "2027-01-01T11:25:00+01:00",
+      "return_at": "2027-01-03T07:45:00Z",
+      "duration_to": 135,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101LTN03011?t=W917988027001798807200000135POZLTN17989623001798973400000125LTNPOZ_1f4ffb007ecf5e1e30ad36b04a994742_21124&search_date=29122026&expected_price_uuid=01a2c17a-8035-8030-27ab-5e4d521a8530&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=un6p3ezV3jxzmLyYbQLd0Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1067",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-01",
+      "ret_date": "2027-01-03",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ0101LTN03011?marker=792630"
     },
     {
@@ -4049,8 +4081,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1147,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1751",
+      "departure_at": "2027-01-01T07:55:00+01:00",
+      "return_at": "2027-01-03T07:35:00Z",
+      "duration_to": 130,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101STN03011?t=FR17987901001798794300000130POZSTN17989617001798972500000120STNPOZ_1950c8f3493e3246338ab307f29b798b_22707&search_date=29122026&expected_price_uuid=01a2c17a-8035-8030-27ab-5e4d521a8530&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Krx1bsqH0d3WM_jVwbIAg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1147",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-01",
+      "ret_date": "2027-01-03",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ0101STN03011?marker=792630"
     },
     {
@@ -4295,8 +4342,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 1067,
+      "currency": "PLN",
+      "airline": "W9",
+      "flight_number": "5390",
+      "departure_at": "2027-01-01T11:25:00+01:00",
+      "return_at": "2027-01-03T07:45:00Z",
+      "duration_to": 135,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101LTN03011?t=W917988027001798807200000135POZLTN17989623001798973400000125LTNPOZ_1f4ffb007ecf5e1e30ad36b04a994742_21124&search_date=29122026&expected_price_uuid=01a2c17a-8035-8030-27ab-5e4d521a8530&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=un6p3ezV3jxzmLyYbQLd0Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1067",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-01",
+      "ret_date": "2027-01-03",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/POZ0101LTN03011?marker=792630"
     },
     {
@@ -5232,15 +5294,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 909,
+      "price": 1129,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "7171",
       "departure_at": "2027-01-01T18:40:00+01:00",
       "return_at": "2027-01-03T09:45:00+01:00",
       "duration_to": 130,
-      "found_on": "2026-12-26",
-      "link": "https://www.aviasales.com/search/POZ0101CIA03011?t=FR17988288001798836600000130POZCIA17989695001798977300000130CIAPOZ_41c1bfd97088e588e27ee5dc52002b43_18019&search_date=26122026&expected_price_uuid=01a2b2bd-20ea-8030-a1ac-f007d351819a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4LTqSCI4HHTzolSQTgDsbQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=909",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101CIA03011?t=FR17988288001798836600000130POZCIA17989695001798977300000130CIAPOZ_41c1bfd97088e588e27ee5dc52002b43_22351&search_date=29122026&expected_price_uuid=01a2c17a-8000-8030-e7f4-23612814c05f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4LTqSCI4HHTzolSQTgDsbQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1129",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-01",
       "ret_date": "2027-01-03",
@@ -5678,8 +5740,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 696,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "3409",
+      "departure_at": "2027-01-01T13:10:00+01:00",
+      "return_at": "2027-01-03T15:10:00+01:00",
+      "duration_to": 110,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/KTW0101BGY03011?t=FR17988090001798815600000110KTWBGY17989890001798995300000105BGYKTW_5cc8f1522bc6fb08cdc7c0dd7096269c_13737&search_date=29122026&expected_price_uuid=01a2c1b7-2b73-8030-a423-fe7e27ef23f5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IbnDHNlVPQHAFuWgD024jg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=696",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-01",
+      "ret_date": "2027-01-03",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KTW0101BGY03011?marker=792630"
     },
     {
@@ -5719,15 +5796,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 369,
+      "price": 640,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "3594",
       "departure_at": "2027-01-01T06:00:00+01:00",
-      "return_at": "2027-01-03T18:35:00+01:00",
+      "return_at": "2027-01-03T08:35:00+01:00",
       "duration_to": 110,
-      "found_on": "2026-12-26",
-      "link": "https://www.aviasales.com/search/POZ0101BGY03011?t=FR17987832001798789800000110POZBGY17990013001799007600000105BGYPOZ_3f60224b0b4f4057dcfd520216ef0471_7315&search_date=26122026&expected_price_uuid=01a2b2bb-5b27-8031-69b6-9ba4ffb369e1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eBW0QFvorr9gUikWduGRDg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=369",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/POZ0101BGY03011?t=FR17987832001798789800000110POZBGY17989653001798971600000105BGYPOZ_d5cb0a1dd2ece45f44c3d253280c9a87_12670&search_date=29122026&expected_price_uuid=01a2c17a-7fa7-8031-68cc-00e5b2d2ee6b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xtrkCz0gBm6qePo7BWYiGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=640",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-01",
       "ret_date": "2027-01-03",
@@ -5873,15 +5950,15 @@
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 369,
+     "price": 640,
      "currency": "PLN",
      "airline": "FR",
      "flight_number": "3594",
      "departure_at": "2027-01-01T06:00:00+01:00",
-     "return_at": "2027-01-03T18:35:00+01:00",
+     "return_at": "2027-01-03T08:35:00+01:00",
      "duration_to": 110,
-     "found_on": "2026-12-26",
-     "link": "https://www.aviasales.com/search/POZ0101BGY03011?t=FR17987832001798789800000110POZBGY17990013001799007600000105BGYPOZ_3f60224b0b4f4057dcfd520216ef0471_7315&search_date=26122026&expected_price_uuid=01a2b2bb-5b27-8031-69b6-9ba4ffb369e1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eBW0QFvorr9gUikWduGRDg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=369",
+     "found_on": "2026-12-29",
+     "link": "https://www.aviasales.com/search/POZ0101BGY03011?t=FR17987832001798789800000110POZBGY17989653001798971600000105BGYPOZ_d5cb0a1dd2ece45f44c3d253280c9a87_12670&search_date=29122026&expected_price_uuid=01a2c17a-7fa7-8031-68cc-00e5b2d2ee6b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xtrkCz0gBm6qePo7BWYiGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=640",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2027-01-01",
      "ret_date": "2027-01-03",
@@ -8058,15 +8135,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1576,
+      "price": 1604,
       "currency": "PLN",
       "airline": "W6",
       "flight_number": "1353",
       "departure_at": "2027-01-02T10:50:00+01:00",
       "return_at": "2027-01-04T14:00:00+01:00",
       "duration_to": 155,
-      "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WAW0201ORY04011?t=W617988870001798896300000155WAWORY17990712001799079600000140ORYWAW_287fac5bddd8e0ae3284a797196368f9_31351&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lvzhu0vhbltF9AWXAgPn2g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1576",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW0201ORY04011?t=W617988870001798896300000155WAWORY17990712001799079600000140ORYWAW_287fac5bddd8e0ae3284a797196368f9_31659&search_date=29122026&expected_price_uuid=01a2c1a6-9295-8030-e206-9fb65e6620aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lvzhu0vhbltF9AWXAgPn2g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1604",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8113,15 +8190,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1774,
+      "price": 1846,
       "currency": "PLN",
       "airline": "AF",
       "flight_number": "1147",
       "departure_at": "2027-01-02T13:05:00+01:00",
-      "return_at": "2027-01-04T16:10:00+01:00",
+      "return_at": "2027-01-04T14:15:00+01:00",
       "duration_to": 160,
-      "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WAW0201CDG04011?t=AF17988951001798904700000160WAWCDG17990790001799087100000135CDGWAW_6b57ed9f36ff603f64530d199acfc653_35302&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=riTUmtOfvyjX608PiZ1ZuQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1774",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW0201CDG04011?t=AF17988951001798904700000160WAWCDG17990721001799080200000135CDGWAW_ff0447d9aea547426e6ed51183b4e388_36441&search_date=29122026&expected_price_uuid=01a2c1a6-9295-8030-e206-9fb65e6620aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pfcJtv5s3ayK1rFTeS8TkA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=1846",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8155,15 +8232,15 @@
      "seasonal_flag": false,
      "fare": {
       "status": "cached",
-      "price": 1458,
+      "price": 1543,
       "currency": "PLN",
       "airline": "FR",
       "flight_number": "1888",
       "departure_at": "2027-01-02T11:15:00+01:00",
       "return_at": "2027-01-04T08:50:00+01:00",
       "duration_to": 145,
-      "found_on": "2026-12-28",
-      "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1458",
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_30455&search_date=29122026&expected_price_uuid=01a2c1a6-9295-8030-e206-9fb65e6620aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1543",
       "note": "Cached fare found by Aviasales users, not live.",
       "out_date": "2027-01-02",
       "ret_date": "2027-01-04",
@@ -8236,15 +8313,15 @@
     "seasonal_flag": false,
     "fare": {
      "status": "cached",
-     "price": 1458,
+     "price": 1543,
      "currency": "PLN",
      "airline": "FR",
      "flight_number": "1888",
      "departure_at": "2027-01-02T11:15:00+01:00",
      "return_at": "2027-01-04T08:50:00+01:00",
      "duration_to": 145,
-     "found_on": "2026-12-28",
-     "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_29017&search_date=28122026&expected_price_uuid=01a2bc9a-e745-8030-6bea-fbaa6bbd0f30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1458",
+     "found_on": "2026-12-29",
+     "link": "https://www.aviasales.com/search/WMI0201BVA04011?t=FR17988885001798897200000145WMIBVA17990526001799060700000135BVAWMI_f4bc74414b0132c4c77e26f3ece01abd_30455&search_date=29122026&expected_price_uuid=01a2c1a6-9295-8030-e206-9fb65e6620aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MbvXGRBQybl-DKz5LiSCYg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=1543",
      "note": "Cached fare found by Aviasales users, not live.",
      "out_date": "2027-01-02",
      "ret_date": "2027-01-04",
@@ -9093,6 +9170,116 @@
    "cheapest": null
   },
   {
+   "league": "Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "venue": "Signal Iduna Park",
+   "kickoff_utc": "2027-01-08T19:30:00+00:00",
+   "kickoff_local": "Fri 08 Jan 20:30",
+   "kickoff_pl": "Fri 08 Jan 20:30",
+   "date_local": "2027-01-08",
+   "round": "15",
+   "thesportsdb_event": "2508857",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0701DTM09011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0701DTM09011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0701DTM09011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0701DTM09011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Eurowings",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0701DUS09011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0701DUS09011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 53,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0701DUS09011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
    "league": "La Liga",
    "home": "Elche",
    "away": "Getafe",
@@ -9117,8 +9304,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 837,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "6073",
+      "departure_at": "2027-01-07T11:10:00+01:00",
+      "return_at": "2027-01-09T10:05:00+01:00",
+      "duration_to": 210,
+      "found_on": "2026-12-25",
+      "link": "https://www.aviasales.com/search/WAW0701ALC09011?t=FR17993202001799332800000210WAWALC17994891001799501700000210ALCWAW_4fcd0000f38cfd6a81b7d933feef7e27_16620&search_date=25122026&expected_price_uuid=01a2aeb6-483f-8030-a7de-e1b3ce10609c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6WJm0t4cW2Dbj0j9v5wKpw&expected_price_source=share&expected_price_currency=pln&expected_price=837",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-07",
+      "ret_date": "2027-01-09",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0701ALC09011?marker=792630"
     },
     {
@@ -9241,7 +9443,35 @@
      "check_link": "https://www.aviasales.com/search/BZG0701ALC09011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "ALC",
+    "dest_name": "Alicante-Elche Miguel Hernández Airport",
+    "km_to_stadium": 9,
+    "airlines": [
+     "Ryanair",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 837,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "6073",
+     "departure_at": "2027-01-07T11:10:00+01:00",
+     "return_at": "2027-01-09T10:05:00+01:00",
+     "duration_to": 210,
+     "found_on": "2026-12-25",
+     "link": "https://www.aviasales.com/search/WAW0701ALC09011?t=FR17993202001799332800000210WAWALC17994891001799501700000210ALCWAW_4fcd0000f38cfd6a81b7d933feef7e27_16620&search_date=25122026&expected_price_uuid=01a2aeb6-483f-8030-a7de-e1b3ce10609c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6WJm0t4cW2Dbj0j9v5wKpw&expected_price_source=share&expected_price_currency=pln&expected_price=837",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-07",
+     "ret_date": "2027-01-09",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0701ALC09011?marker=792630"
+   }
   },
   {
    "league": "La Liga",
@@ -9268,8 +9498,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 547,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1471",
+      "departure_at": "2027-01-09T06:10:00+01:00",
+      "return_at": "2027-01-10T12:40:00+01:00",
+      "duration_to": 215,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901MAD10011?t=W617994750001799487900000215WAWMAD17995848001799597400000210MADWMI_cb0113aaddcf7024cbd7b57b0fad523f_10888&search_date=28122026&expected_price_uuid=01a2bc8f-8c01-8031-609a-34de98e6a990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XAWk0tf8O08nv1eopgu84Q&expected_price_source=share&expected_price_currency=pln&expected_price=547",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-10",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
     },
     {
@@ -9282,7 +9527,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0801MAD10011?marker=792630"
     },
     {
@@ -9341,7 +9586,35 @@
      "check_link": "https://www.aviasales.com/search/WRO0801MAD10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "MAD",
+    "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+    "km_to_stadium": 7,
+    "airlines": [
+     "LOT Polish Airlines",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 547,
+     "currency": "PLN",
+     "airline": "W6",
+     "flight_number": "1471",
+     "departure_at": "2027-01-09T06:10:00+01:00",
+     "return_at": "2027-01-10T12:40:00+01:00",
+     "duration_to": 215,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WAW0901MAD10011?t=W617994750001799487900000215WAWMAD17995848001799597400000210MADWMI_cb0113aaddcf7024cbd7b57b0fad523f_10888&search_date=28122026&expected_price_uuid=01a2bc8f-8c01-8031-609a-34de98e6a990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XAWk0tf8O08nv1eopgu84Q&expected_price_source=share&expected_price_currency=pln&expected_price=547",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-10",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
+   }
   },
   {
    "league": "Serie A",
@@ -9367,8 +9640,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 215,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1431",
+      "departure_at": "2027-01-09T05:35:00+01:00",
+      "return_at": "2027-01-10T08:20:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-26",
+      "link": "https://www.aviasales.com/search/WAW0901BGY10011?t=W617994729001799480700000130WAWBGY17995692001799576400000120BGYWAW_84a459178da0af31234846d3584571d8_4254&search_date=26122026&expected_price_uuid=01a2b1eb-beb3-8031-6e18-40e946342ef1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PvSzJ767vntoc2EupyvaQg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=215",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-10",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0801BGY10011?marker=792630"
     },
     {
@@ -9380,8 +9668,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 340,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "3340",
+      "departure_at": "2027-01-08T16:20:00+01:00",
+      "return_at": "2027-01-10T16:40:00+01:00",
+      "duration_to": 125,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WMI0801BGY10011?t=FR17994252001799432700000125WMIBGY17995992001799606100000115BGYWMI_896073aed73161386bba24fd8dc8648d_6706&search_date=28122026&expected_price_uuid=01a2bdc2-508f-8030-6918-265e6562dc6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3szfTu5DvRTZ8SDxq_9yzA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=340",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0801BGY10011?marker=792630"
     },
     {
@@ -9419,8 +9722,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 266,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "3279",
+      "departure_at": "2027-01-08T14:15:00+01:00",
+      "return_at": "2027-01-10T12:25:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/GDN0801BGY10011?t=FR17994177001799425500000130GDNBGY17995839001799591400000125BGYGDN_6d1bcdfc48762d0ec9537bfd9a0cca60_5248&search_date=28122026&expected_price_uuid=01a2be0d-93f9-8030-e280-5f6dfa4cbe11&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OHWLuNonRBvjMuzL1gr83w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=266",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/GDN0801BGY10011?marker=792630"
     },
     {
@@ -9486,8 +9804,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 246,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "6390",
+      "departure_at": "2027-01-08T18:15:00+01:00",
+      "return_at": "2027-01-10T07:00:00+01:00",
+      "duration_to": 135,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0801MXP10011?t=W617994321001799440200000135WAWMXP17995644001799572200000130MXPWAW_15fa01cc5966e020b111e5a83bb24a6e_4852&search_date=28122026&expected_price_uuid=01a2bdc2-508f-8030-6918-265e6562dc6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1if7KooCa9xpulHnv3fkBQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=246",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0801MXP10011?marker=792630"
     },
     {
@@ -9499,8 +9832,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 193,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "5820",
+      "departure_at": "2027-01-08T10:40:00+01:00",
+      "return_at": "2027-01-10T08:35:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WMI0801MXP10011?t=FR17994048001799412600000130WMIMXP17995701001799577600000125MXPWMI_f71223dc0cc0589d481ff662634332ae_3807&search_date=28122026&expected_price_uuid=01a2bdc2-508f-8030-6918-265e6562dc6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1CvDlnE50QKSKEM6ddjtXg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=193",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0801MXP10011?marker=792630"
     },
     {
@@ -9527,8 +9875,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 208,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "3116",
+      "departure_at": "2027-01-08T06:05:00+01:00",
+      "return_at": "2027-01-10T09:20:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/GDN0801MXP10011?t=FR17993883001799396100000130GDNMXP17995728001799580600000130MXPGDN_bdb7628ad0d09731a0b8500ff5c8d6da_4100&search_date=28122026&expected_price_uuid=01a2be0d-93f9-8030-e280-5f6dfa4cbe11&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hx3ySZ13IEWqsdBakd8fiA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=208",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/GDN0801MXP10011?marker=792630"
     },
     {
@@ -9543,6 +9906,505 @@
      "fare": null,
      "checked": false,
      "check_link": "https://www.aviasales.com/search/RZE0801MXP10011?marker=792630"
+    }
+   ],
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "MXP",
+    "dest_name": "Milan Malpensa International Airport",
+    "km_to_stadium": 45,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 193,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "5820",
+     "departure_at": "2027-01-08T10:40:00+01:00",
+     "return_at": "2027-01-10T08:35:00+01:00",
+     "duration_to": 130,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WMI0801MXP10011?t=FR17994048001799412600000130WMIMXP17995701001799577600000125MXPWMI_f71223dc0cc0589d481ff662634332ae_3807&search_date=28122026&expected_price_uuid=01a2bdc2-508f-8030-6918-265e6562dc6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1CvDlnE50QKSKEM6ddjtXg&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=193",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI0801MXP10011?marker=792630"
+   }
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hoffenheim",
+   "away": "Elversberg",
+   "venue": "PreZero Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508858",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "STR",
+     "dest_name": "Stuttgart Airport",
+     "km_to_stadium": 66,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801STR10011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "Air Dolomiti",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "El Al"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "BZG",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 91,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/BZG0801FRA10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Eintracht Frankfurt",
+   "away": "Schalke 04",
+   "venue": "Deutsche Bank Park",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508859",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "LOT Polish Airlines",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Air Dolomiti",
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "POZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/POZ0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "El Al"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0801FRA10011?marker=792630"
+    },
+    {
+     "origin": "BZG",
+     "dest": "FRA",
+     "dest_name": "Frankfurt Main Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Lufthansa"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/BZG0801FRA10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Stuttgart",
+   "away": "Augsburg",
+   "venue": "MHP Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508860",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "KRK",
+     "dest": "STR",
+     "dest_name": "Stuttgart Airport",
+     "km_to_stadium": 11,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801STR10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Paderborn",
+   "away": "RB Leipzig",
+   "venue": "Home Deluxe Arena",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508862",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 79,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801DTM10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Köln",
+   "away": "Freiburg",
+   "venue": "RheinEnergieStadion",
+   "kickoff_utc": "2027-01-09T14:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 15:30",
+   "kickoff_pl": "Sat 09 Jan 15:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508863",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 40,
+     "airlines": [
+      "Eurowings",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 40,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 40,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "MST",
+     "dest_name": "Maastricht Aachen Airport",
+     "km_to_stadium": 78,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801MST10011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "MST",
+     "dest_name": "Maastricht Aachen Airport",
+     "km_to_stadium": 78,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0801MST10011?marker=792630"
+    },
+    {
+     "origin": "WAW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801DTM10011?marker=792630"
+    },
+    {
+     "origin": "WRO",
+     "dest": "DTM",
+     "dest_name": "Dortmund Airport",
+     "km_to_stadium": 83,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WRO0801DTM10011?marker=792630"
     }
    ],
    "cheapest": null
@@ -9624,8 +10486,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 398,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "359",
+      "departure_at": "2027-01-08T22:25:00+01:00",
+      "return_at": "2027-01-10T18:50:00Z",
+      "duration_to": 175,
+      "found_on": "2026-12-22",
+      "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
     },
     {
@@ -9681,7 +10558,35 @@
      "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "KRK",
+    "dest": "EDI",
+    "dest_name": "Edinburgh Airport",
+    "km_to_stadium": 53,
+    "airlines": [
+     "easyJet",
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 398,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "359",
+     "departure_at": "2027-01-08T22:25:00+01:00",
+     "return_at": "2027-01-10T18:50:00Z",
+     "duration_to": 175,
+     "found_on": "2026-12-22",
+     "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+   }
   },
   {
    "league": "Scottish Premiership",
@@ -9721,8 +10626,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 398,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "359",
+      "departure_at": "2027-01-08T22:25:00+01:00",
+      "return_at": "2027-01-10T18:50:00Z",
+      "duration_to": 175,
+      "found_on": "2026-12-22",
+      "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
     },
     {
@@ -9817,7 +10737,35 @@
      "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "KRK",
+    "dest": "EDI",
+    "dest_name": "Edinburgh Airport",
+    "km_to_stadium": 13,
+    "airlines": [
+     "easyJet",
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 398,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "359",
+     "departure_at": "2027-01-08T22:25:00+01:00",
+     "return_at": "2027-01-10T18:50:00Z",
+     "duration_to": 175,
+     "found_on": "2026-12-22",
+     "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+   }
   },
   {
    "league": "Scottish Premiership",
@@ -9896,8 +10844,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 398,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "359",
+      "departure_at": "2027-01-08T22:25:00+01:00",
+      "return_at": "2027-01-10T18:50:00Z",
+      "duration_to": 175,
+      "found_on": "2026-12-22",
+      "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
     },
     {
@@ -9953,7 +10916,35 @@
      "check_link": "https://www.aviasales.com/search/RZE0801EDI10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "KRK",
+    "dest": "EDI",
+    "dest_name": "Edinburgh Airport",
+    "km_to_stadium": 81,
+    "airlines": [
+     "easyJet",
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 398,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "359",
+     "departure_at": "2027-01-08T22:25:00+01:00",
+     "return_at": "2027-01-10T18:50:00Z",
+     "duration_to": 175,
+     "found_on": "2026-12-22",
+     "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+   }
   },
   {
    "league": "Scottish Premiership",
@@ -10037,8 +11028,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 398,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "359",
+      "departure_at": "2027-01-08T22:25:00+01:00",
+      "return_at": "2027-01-10T18:50:00Z",
+      "duration_to": 175,
+      "found_on": "2026-12-22",
+      "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
     },
     {
@@ -10133,7 +11139,35 @@
      "check_link": "https://www.aviasales.com/search/WRO0801GLA10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "KRK",
+    "dest": "EDI",
+    "dest_name": "Edinburgh Airport",
+    "km_to_stadium": 52,
+    "airlines": [
+     "easyJet",
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 398,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "359",
+     "departure_at": "2027-01-08T22:25:00+01:00",
+     "return_at": "2027-01-10T18:50:00Z",
+     "duration_to": 175,
+     "found_on": "2026-12-22",
+     "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+   }
   },
   {
    "league": "La Liga",
@@ -10190,8 +11224,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 285,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "7026",
+      "departure_at": "2027-01-08T19:20:00+01:00",
+      "return_at": "2027-01-10T06:30:00+01:00",
+      "duration_to": 140,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WMI0801CIA10011?t=FR17994360001799444400000140WMICIA17995626001799570700000135CIAWMI_b7a4421eb59ea4e3720dc640802f66fe_5639&search_date=29122026&expected_price_uuid=01a2c163-69a1-8030-e120-603a195297b8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upCfLnjz-VQGxlUCPt0gtA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=285",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0801CIA10011?marker=792630"
     },
     {
@@ -10230,8 +11279,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 275,
+      "currency": "PLN",
+      "airline": "W4",
+      "flight_number": "1445",
+      "departure_at": "2027-01-08T21:20:00+01:00",
+      "return_at": "2027-01-10T08:40:00+01:00",
+      "duration_to": 145,
+      "found_on": "2026-12-29",
+      "link": "https://www.aviasales.com/search/WAW0801FCO10011?t=W417994432001799451900000145WAWFCO17995704001799579100000145FCOWAW_0f1f3671bd075715d675da59267c2e8e_5452&search_date=29122026&expected_price_uuid=01a2c163-69a1-8030-e120-603a195297b8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=275",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0801FCO10011?marker=792630"
     },
     {
@@ -10272,8 +11336,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 332,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1699",
+      "departure_at": "2027-01-08T18:55:00+01:00",
+      "return_at": "2027-01-10T22:10:00+01:00",
+      "duration_to": 155,
+      "found_on": "2026-12-26",
+      "link": "https://www.aviasales.com/search/GDN0801FCO10011?t=W617994345001799443800000155GDNFCO17996190001799628300000155FCOGDN_39cada6a3b8b1ffc10a9cb4d204970c1_6569&search_date=26122026&expected_price_uuid=01a2b246-4e2a-8030-671e-192b653101a0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-5bCBMeOjXCPTEUXqxLDyw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=332",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/GDN0801FCO10011?marker=792630"
     },
     {
@@ -10316,7 +11395,35 @@
      "check_link": "https://www.aviasales.com/search/RZE0801FCO10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "FCO",
+    "dest_name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+    "km_to_stadium": 22,
+    "airlines": [
+     "LOT Polish Airlines",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 275,
+     "currency": "PLN",
+     "airline": "W4",
+     "flight_number": "1445",
+     "departure_at": "2027-01-08T21:20:00+01:00",
+     "return_at": "2027-01-10T08:40:00+01:00",
+     "duration_to": 145,
+     "found_on": "2026-12-29",
+     "link": "https://www.aviasales.com/search/WAW0801FCO10011?t=W417994432001799451900000145WAWFCO17995704001799579100000145FCOWAW_0f1f3671bd075715d675da59267c2e8e_5452&search_date=29122026&expected_price_uuid=01a2c163-69a1-8030-e120-603a195297b8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuFPGiq5yllE5CXerOqX3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=275",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0801FCO10011?marker=792630"
+   }
   },
   {
    "league": "La Liga",
@@ -10416,6 +11523,90 @@
    "cheapest": null
   },
   {
+   "league": "Bundesliga",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern Munich",
+   "venue": "Stadion im Borussia-Park",
+   "kickoff_utc": "2027-01-09T17:30:00+00:00",
+   "kickoff_local": "Sat 09 Jan 18:30",
+   "kickoff_pl": "Sat 09 Jan 18:30",
+   "date_local": "2027-01-09",
+   "round": "15",
+   "thesportsdb_event": "2508856",
+   "flags": [],
+   "crosscheck": "not found in openfootball",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 29,
+     "airlines": [
+      "Eurowings",
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "KRK",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 29,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KRK0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "DUS",
+     "dest_name": "Düsseldorf Airport",
+     "km_to_stadium": 29,
+     "airlines": [
+      "Eurowings"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0801DUS10011?marker=792630"
+    },
+    {
+     "origin": "KTW",
+     "dest": "MST",
+     "dest_name": "Maastricht Aachen Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": true,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/KTW0801MST10011?marker=792630"
+    },
+    {
+     "origin": "LUZ",
+     "dest": "MST",
+     "dest_name": "Maastricht Aachen Airport",
+     "km_to_stadium": 52,
+     "airlines": [
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/LUZ0801MST10011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Dundee United",
    "away": "Rangers",
@@ -10453,8 +11644,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 398,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "359",
+      "departure_at": "2027-01-08T22:25:00+01:00",
+      "return_at": "2027-01-10T18:50:00Z",
+      "duration_to": 175,
+      "found_on": "2026-12-22",
+      "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-08",
+      "ret_date": "2027-01-10",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
     },
     {
@@ -10536,7 +11742,35 @@
      "check_link": "https://www.aviasales.com/search/GDN0801ABZ10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "KRK",
+    "dest": "EDI",
+    "dest_name": "Edinburgh Airport",
+    "km_to_stadium": 63,
+    "airlines": [
+     "easyJet",
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 398,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "359",
+     "departure_at": "2027-01-08T22:25:00+01:00",
+     "return_at": "2027-01-10T18:50:00Z",
+     "duration_to": 175,
+     "found_on": "2026-12-22",
+     "link": "https://www.aviasales.com/search/KRK0801EDI10011?t=FR17994471001799454000000175KRKEDI17996070001799620500000165EDIKRK_ae99271be4a3e3abc42c6f0cf8254996_7907&search_date=22122026&expected_price_uuid=01a29e88-d79d-8040-2829-30831f30a660&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPi7bKzwR19Xihvose905g&expected_price_source=share&expected_price_currency=pln&expected_price=398",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-08",
+     "ret_date": "2027-01-10",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/KRK0801EDI10011?marker=792630"
+   }
   },
   {
    "league": "Serie A",
@@ -10634,8 +11868,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 547,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1471",
+      "departure_at": "2027-01-09T06:10:00+01:00",
+      "return_at": "2027-01-10T12:40:00+01:00",
+      "duration_to": 215,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901MAD10011?t=W617994750001799487900000215WAWMAD17995848001799597400000210MADWMI_cb0113aaddcf7024cbd7b57b0fad523f_10888&search_date=28122026&expected_price_uuid=01a2bc8f-8c01-8031-609a-34de98e6a990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XAWk0tf8O08nv1eopgu84Q&expected_price_source=share&expected_price_currency=pln&expected_price=547",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-10",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
     },
     {
@@ -10648,7 +11897,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0801MAD10011?marker=792630"
     },
     {
@@ -10707,7 +11956,35 @@
      "check_link": "https://www.aviasales.com/search/WRO0801MAD10011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "MAD",
+    "dest_name": "Adolfo Suárez Madrid–Barajas Airport",
+    "km_to_stadium": 11,
+    "airlines": [
+     "LOT Polish Airlines",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 547,
+     "currency": "PLN",
+     "airline": "W6",
+     "flight_number": "1471",
+     "departure_at": "2027-01-09T06:10:00+01:00",
+     "return_at": "2027-01-10T12:40:00+01:00",
+     "duration_to": 215,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WAW0901MAD10011?t=W617994750001799487900000215WAWMAD17995848001799597400000210MADWMI_cb0113aaddcf7024cbd7b57b0fad523f_10888&search_date=28122026&expected_price_uuid=01a2bc8f-8c01-8031-609a-34de98e6a990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XAWk0tf8O08nv1eopgu84Q&expected_price_source=share&expected_price_currency=pln&expected_price=547",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-10",
+     "out_kind": "match day"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0801MAD10011?marker=792630"
+   }
   },
   {
    "league": "Serie A",
@@ -10735,8 +12012,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 209,
+      "currency": "PLN",
+      "airline": "W4",
+      "flight_number": "6388",
+      "departure_at": "2027-01-09T09:45:00+01:00",
+      "return_at": "2027-01-11T08:55:00+01:00",
+      "duration_to": 135,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901MXP11011?t=W417994879001799496000000135WAWMXP17996577001799665200000125MXPWMI_fb95c8694add9bf991cdd78c0c29d2b7_4130&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ZBq-tlkMQpijFNB6h6qnw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=209",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
     },
     {
@@ -10763,7 +12055,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0901MXP11011?marker=792630"
     },
     {
@@ -10802,8 +12094,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 305,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1433",
+      "departure_at": "2027-01-09T17:45:00+01:00",
+      "return_at": "2027-01-11T08:20:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901BGY11011?t=W617995167001799524500000130WAWBGY17996556001799662800000120BGYWAW_2845061a3c14b82534b2cb782dbcb3cd_6035&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnYQBPKo21qnPF2Fry7iWA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=305",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901BGY11011?marker=792630"
     },
     {
@@ -10815,8 +12122,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 321,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1904",
+      "departure_at": "2027-01-09T08:20:00+01:00",
+      "return_at": "2027-01-11T15:05:00+01:00",
+      "duration_to": 125,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WMI0901BGY11011?t=FR17994828001799490300000125WMIBGY17996799001799686800000115BGYWMI_e9f6a1cc95ae1a2d7bb715fa2117be68_6353&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nimGy_MxPXLtFzENiwS1pw&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=321",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0901BGY11011?marker=792630"
     },
     {
@@ -10829,7 +12151,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0901BGY11011?marker=792630"
     },
     {
@@ -10911,7 +12233,36 @@
      "check_link": "https://www.aviasales.com/search/LUZ0901BGY11011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "MXP",
+    "dest_name": "Milan Malpensa International Airport",
+    "km_to_stadium": 34,
+    "airlines": [
+     "LOT Polish Airlines",
+     "Neos",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 209,
+     "currency": "PLN",
+     "airline": "W4",
+     "flight_number": "6388",
+     "departure_at": "2027-01-09T09:45:00+01:00",
+     "return_at": "2027-01-11T08:55:00+01:00",
+     "duration_to": 135,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WAW0901MXP11011?t=W417994879001799496000000135WAWMXP17996577001799665200000125MXPWMI_fb95c8694add9bf991cdd78c0c29d2b7_4130&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ZBq-tlkMQpijFNB6h6qnw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=209",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-11",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
+   }
   },
   {
    "league": "La Liga",
@@ -11205,6 +12556,51 @@
    "cheapest": null
   },
   {
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Union Berlin",
+   "venue": "wohninvest WESERSTADION",
+   "kickoff_utc": "2027-01-10T14:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 15:30",
+   "kickoff_pl": "Sun 10 Jan 15:30",
+   "date_local": "2027-01-10",
+   "round": "15",
+   "thesportsdb_event": "2508855",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "HAM",
+     "dest_name": "Hamburg Helmut Schmidt Airport",
+     "km_to_stadium": 99,
+     "airlines": [
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901HAM11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "HAM",
+     "dest_name": "Hamburg Helmut Schmidt Airport",
+     "km_to_stadium": 99,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901HAM11011?marker=792630"
+    }
+   ],
+   "cheapest": null
+  },
+  {
    "league": "La Liga",
    "home": "Espanyol",
    "away": "Real Betis",
@@ -11228,8 +12624,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 353,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1477",
+      "departure_at": "2027-01-09T15:05:00+01:00",
+      "return_at": "2027-01-11T15:25:00+01:00",
+      "duration_to": 190,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901BCN11011?t=W617995071001799518500000190WAWBCN17996811001799692500000190BCNWMI_89c58560364ffb8508a0c543de4605d5_7004&search_date=28122026&expected_price_uuid=01a2bd5a-6c93-8030-aea4-5f06bfdff779&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QhEviz9Ukl4Cj3P-557dxQ&expected_price_source=share&expected_price_currency=pln&expected_price=353",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901BCN11011?marker=792630"
     },
     {
@@ -11242,8 +12653,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 266,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "4083",
+      "departure_at": "2027-01-09T15:30:00+01:00",
+      "return_at": "2027-01-11T19:45:00+01:00",
+      "duration_to": 185,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WMI0901BCN11011?t=FR17995086001799519700000185WMIBCN17996967001799707500000180BCNWMI_90d909a021169f0cb617d1e0b43480cf_5280&search_date=28122026&expected_price_uuid=01a2bd5a-6c93-8030-aea4-5f06bfdff779&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gH3bmONcMEAMIFytCw7-ig&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=266",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0901BCN11011?marker=792630"
     },
     {
@@ -11257,8 +12683,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 413,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "2047",
+      "departure_at": "2027-01-09T05:30:00+01:00",
+      "return_at": "2027-01-11T09:25:00+01:00",
+      "duration_to": 175,
+      "found_on": "2026-12-26",
+      "link": "https://www.aviasales.com/search/KRK0901BCN11011?t=W617994726001799483100000175KRKBCN17996595001799670000000175BCNKRK_c4113933a3731790186aaa9405828dd4_8181&search_date=26122026&expected_price_uuid=01a2b337-f330-8030-ef0c-eb680c17d43f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5_BC7_-GasnONGEmSfk_xw&expected_price_source=share&expected_price_currency=pln&expected_price=413",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0901BCN11011?marker=792630"
     },
     {
@@ -11395,7 +12836,35 @@
      "check_link": "https://www.aviasales.com/search/LUZ0901GRO11011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "BCN",
+    "dest_name": "Josep Tarradellas Barcelona-El Prat Airport",
+    "km_to_stadium": 6,
+    "airlines": [
+     "Ryanair",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 266,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "4083",
+     "departure_at": "2027-01-09T15:30:00+01:00",
+     "return_at": "2027-01-11T19:45:00+01:00",
+     "duration_to": 185,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WMI0901BCN11011?t=FR17995086001799519700000185WMIBCN17996967001799707500000180BCNWMI_90d909a021169f0cb617d1e0b43480cf_5280&search_date=28122026&expected_price_uuid=01a2bd5a-6c93-8030-aea4-5f06bfdff779&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gH3bmONcMEAMIFytCw7-ig&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=266",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-11",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI0901BCN11011?marker=792630"
+   }
   },
   {
    "league": "Primeira Liga",
@@ -11481,8 +12950,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 500,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1593",
+      "departure_at": "2027-01-09T13:25:00+01:00",
+      "return_at": "2027-01-11T17:05:00Z",
+      "duration_to": 265,
+      "found_on": "2026-12-24",
+      "link": "https://www.aviasales.com/search/WAW0901LIS11011?t=W617995011001799513400000265WAWLIS17996871001799705400000245LISWMI_2e0727070fee5c37a5ab75b0a5531dd0_9924&search_date=24122026&expected_price_uuid=01a2a928-2974-8030-2720-329f49b2582c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UiVjUJedbRf9jEhZyqobxQ&expected_price_source=share&expected_price_currency=pln&expected_price=500",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901LIS11011?marker=792630"
     },
     {
@@ -11494,8 +12978,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 451,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "2263",
+      "departure_at": "2027-01-09T15:25:00+01:00",
+      "return_at": "2027-01-11T17:05:00Z",
+      "duration_to": 260,
+      "found_on": "2026-12-24",
+      "link": "https://www.aviasales.com/search/WMI0901LIS11011?t=FR17995083001799520300000260WMILIS17996871001799705400000245LISWMI_1dbaeb44b1fcf50d4178853854877c47_8958&search_date=24122026&expected_price_uuid=01a2a928-2974-8030-2720-329f49b2582c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N-_yvRG4jivaj3roQngzsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=451",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0901LIS11011?marker=792630"
     },
     {
@@ -11549,6 +13048,78 @@
      "fare": null,
      "checked": false,
      "check_link": "https://www.aviasales.com/search/POZ0901LIS11011?marker=792630"
+    }
+   ],
+   "cheapest": {
+    "origin": "WMI",
+    "dest": "LIS",
+    "dest_name": "Lisbon Humberto Delgado Airport",
+    "km_to_stadium": 20,
+    "airlines": [
+     "Ryanair"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 451,
+     "currency": "PLN",
+     "airline": "FR",
+     "flight_number": "2263",
+     "departure_at": "2027-01-09T15:25:00+01:00",
+     "return_at": "2027-01-11T17:05:00Z",
+     "duration_to": 260,
+     "found_on": "2026-12-24",
+     "link": "https://www.aviasales.com/search/WMI0901LIS11011?t=FR17995083001799520300000260WMILIS17996871001799705400000245LISWMI_1dbaeb44b1fcf50d4178853854877c47_8958&search_date=24122026&expected_price_uuid=01a2a928-2974-8030-2720-329f49b2582c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N-_yvRG4jivaj3roQngzsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=pln&expected_price=451",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-11",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WMI0901LIS11011?marker=792630"
+   }
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hamburg",
+   "away": "Bayer Leverkusen",
+   "venue": "Volksparkstadion",
+   "kickoff_utc": "2027-01-10T16:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 17:30",
+   "kickoff_pl": "Sun 10 Jan 17:30",
+   "date_local": "2027-01-10",
+   "round": "15",
+   "thesportsdb_event": "2508861",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet",
+   "weekend": 1,
+   "legs": [
+    {
+     "origin": "WAW",
+     "dest": "HAM",
+     "dest_name": "Hamburg Helmut Schmidt Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "LOT Polish Airlines"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/WAW0901HAM11011?marker=792630"
+    },
+    {
+     "origin": "GDN",
+     "dest": "HAM",
+     "dest_name": "Hamburg Helmut Schmidt Airport",
+     "km_to_stadium": 8,
+     "airlines": [
+      "Ryanair",
+      "Wizz Air"
+     ],
+     "seasonal_flag": false,
+     "fare": null,
+     "checked": false,
+     "check_link": "https://www.aviasales.com/search/GDN0901HAM11011?marker=792630"
     }
    ],
    "cheapest": null
@@ -11974,8 +13545,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 209,
+      "currency": "PLN",
+      "airline": "W4",
+      "flight_number": "6388",
+      "departure_at": "2027-01-09T09:45:00+01:00",
+      "return_at": "2027-01-11T08:55:00+01:00",
+      "duration_to": 135,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901MXP11011?t=W417994879001799496000000135WAWMXP17996577001799665200000125MXPWMI_fb95c8694add9bf991cdd78c0c29d2b7_4130&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ZBq-tlkMQpijFNB6h6qnw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=209",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
     },
     {
@@ -12002,7 +13588,7 @@
      ],
      "seasonal_flag": false,
      "fare": null,
-     "checked": false,
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0901MXP11011?marker=792630"
     },
     {
@@ -12041,8 +13627,23 @@
       "Wizz Air"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 305,
+      "currency": "PLN",
+      "airline": "W6",
+      "flight_number": "1433",
+      "departure_at": "2027-01-09T17:45:00+01:00",
+      "return_at": "2027-01-11T08:20:00+01:00",
+      "duration_to": 130,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WAW0901BGY11011?t=W617995167001799524500000130WAWBGY17996556001799662800000120BGYWAW_2845061a3c14b82534b2cb782dbcb3cd_6035&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnYQBPKo21qnPF2Fry7iWA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=305",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WAW0901BGY11011?marker=792630"
     },
     {
@@ -12054,8 +13655,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 321,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "1904",
+      "departure_at": "2027-01-09T08:20:00+01:00",
+      "return_at": "2027-01-11T15:05:00+01:00",
+      "duration_to": 125,
+      "found_on": "2026-12-28",
+      "link": "https://www.aviasales.com/search/WMI0901BGY11011?t=FR17994828001799490300000125WMIBGY17996799001799686800000115BGYWMI_e9f6a1cc95ae1a2d7bb715fa2117be68_6353&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nimGy_MxPXLtFzENiwS1pw&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=pln&expected_price=321",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-09",
+      "ret_date": "2027-01-11",
+      "out_kind": "day before"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/WMI0901BGY11011?marker=792630"
     },
     {
@@ -12067,8 +13683,23 @@
       "Ryanair"
      ],
      "seasonal_flag": false,
-     "fare": null,
-     "checked": false,
+     "fare": {
+      "status": "cached",
+      "price": 562,
+      "currency": "PLN",
+      "airline": "FR",
+      "flight_number": "889",
+      "departure_at": "2027-01-10T12:40:00+01:00",
+      "return_at": "2027-01-11T13:45:00+01:00",
+      "duration_to": 110,
+      "found_on": "2026-12-27",
+      "link": "https://www.aviasales.com/search/KRK1001BGY11011?t=FR17995848001799591400000110KRKBGY17996751001799681400000105BGYKRK_2eb30331821ad1aa38c54ed9a31a5087_11134&search_date=27122026&expected_price_uuid=01a2b99a-c315-8030-29ab-5da19f357ade&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oNTOXe46wyFngKT8bEYbuQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=562",
+      "note": "Cached fare found by Aviasales users, not live.",
+      "out_date": "2027-01-10",
+      "ret_date": "2027-01-11",
+      "out_kind": "match day"
+     },
+     "checked": true,
      "check_link": "https://www.aviasales.com/search/KRK0901BGY11011?marker=792630"
     },
     {
@@ -12150,7 +13781,36 @@
      "check_link": "https://www.aviasales.com/search/LUZ0901BGY11011?marker=792630"
     }
    ],
-   "cheapest": null
+   "cheapest": {
+    "origin": "WAW",
+    "dest": "MXP",
+    "dest_name": "Milan Malpensa International Airport",
+    "km_to_stadium": 35,
+    "airlines": [
+     "LOT Polish Airlines",
+     "Neos",
+     "Wizz Air"
+    ],
+    "seasonal_flag": false,
+    "fare": {
+     "status": "cached",
+     "price": 209,
+     "currency": "PLN",
+     "airline": "W4",
+     "flight_number": "6388",
+     "departure_at": "2027-01-09T09:45:00+01:00",
+     "return_at": "2027-01-11T08:55:00+01:00",
+     "duration_to": 135,
+     "found_on": "2026-12-28",
+     "link": "https://www.aviasales.com/search/WAW0901MXP11011?t=W417994879001799496000000135WAWMXP17996577001799665200000125MXPWMI_fb95c8694add9bf991cdd78c0c29d2b7_4130&search_date=28122026&expected_price_uuid=01a2bc43-5c7d-8030-a3ee-438fb93fa68e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ZBq-tlkMQpijFNB6h6qnw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=pln&expected_price=209",
+     "note": "Cached fare found by Aviasales users, not live.",
+     "out_date": "2027-01-09",
+     "ret_date": "2027-01-11",
+     "out_kind": "day before"
+    },
+    "checked": true,
+    "check_link": "https://www.aviasales.com/search/WAW0901MXP11011?marker=792630"
+   }
   },
   {
    "league": "Primeira Liga",
