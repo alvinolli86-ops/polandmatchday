@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:14:38+00:00",
+ "generated": "2027-01-01T12:44:50+00:00",
  "window": [
   "2027-01-01",
   "2027-01-11"
@@ -29,7 +29,7 @@
    ],
    "matches": 10,
    "crosschecked": 27,
-   "conflicts": 0,
+   "conflicts": 11,
    "errors": []
   },
   "Championship": {
@@ -47,18 +47,19 @@
   "La Liga": {
    "thesportsdb_id": 4335,
    "rounds_fetched": [
-    23,
-    24
+    18,
+    19,
+    25
    ],
-   "matches": 0,
-   "crosschecked": 7,
+   "matches": 20,
+   "crosschecked": 18,
    "conflicts": 0,
    "errors": [
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
     "round 20: HTTP Error 429: Too Many Requests",
     "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
+    "round 22: HTTP Error 429: Too Many Requests",
+    "round 23: HTTP Error 429: Too Many Requests",
+    "round 24: HTTP Error 429: Too Many Requests"
    ]
   },
   "Serie A": {
@@ -160,81 +161,63 @@
    "thesportsdb_id": 4621,
    "rounds_fetched": [
     17,
-    23,
-    24
+    18,
+    19
    ],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": [
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Czech First League": {
    "thesportsdb_id": 4631,
-   "rounds_fetched": [
-    19,
-    20,
-    21
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Slovak First Football League": {
-   "thesportsdb_id": 4672,
-   "rounds_fetched": [
-    19,
-    20
-   ],
-   "matches": 0,
-   "crosschecked": 0,
-   "conflicts": 0,
-   "errors": []
-  },
-  "Belgian Pro League": {
-   "thesportsdb_id": 4338,
-   "rounds_fetched": [
-    17,
-    23
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
    "errors": [
-    "round 18: HTTP Error 429: Too Many Requests",
-    "round 19: HTTP Error 429: Too Many Requests",
-    "round 20: HTTP Error 429: Too Many Requests",
-    "round 21: HTTP Error 429: Too Many Requests",
-    "round 22: HTTP Error 429: Too Many Requests"
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Slovak First Football League": {
+   "thesportsdb_id": 4672,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
+  },
+  "Belgian Pro League": {
+   "thesportsdb_id": 4338,
+   "rounds_fetched": [],
+   "matches": 0,
+   "crosschecked": 0,
+   "conflicts": 0,
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
    ]
   },
   "Swiss Super League": {
    "thesportsdb_id": 4675,
-   "rounds_fetched": [
-    19,
-    20,
-    21
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Danish Superliga": {
    "thesportsdb_id": 4340,
-   "rounds_fetched": [
-    18
-   ],
+   "rounds_fetched": [],
    "matches": 0,
    "crosschecked": 0,
    "conflicts": 0,
-   "errors": []
+   "errors": [
+    "next: HTTP Error 429: Too Many Requests"
+   ]
   }
  },
  "matches": [
@@ -463,6 +446,20 @@
    "crosscheck": null
   },
   {
+   "league": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "venue": "Estadio de Vallecas",
+   "kickoff_utc": "2027-01-02T13:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 14:00",
+   "kickoff_pl": "Sat 02 Jan 14:00",
+   "date_local": "2027-01-02",
+   "round": "18",
+   "thesportsdb_event": "2506347",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Serie A",
    "home": "Fiorentina",
    "away": "Lazio",
@@ -603,6 +600,20 @@
    "crosscheck": null
   },
   {
+   "league": "La Liga",
+   "home": "Levante",
+   "away": "Valencia",
+   "venue": "Estadio Ciudad de Valencia",
+   "kickoff_utc": "2027-01-02T15:15:00+00:00",
+   "kickoff_local": "Sat 02 Jan 16:15",
+   "kickoff_pl": "Sat 02 Jan 16:15",
+   "date_local": "2027-01-02",
+   "round": "18",
+   "thesportsdb_event": "2506342",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Ligue 1",
    "home": "Brest",
    "away": "Marseille",
@@ -645,6 +656,20 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "venue": "Reale Arena",
+   "kickoff_utc": "2027-01-02T17:30:00+00:00",
+   "kickoff_local": "Sat 02 Jan 18:30",
+   "kickoff_pl": "Sat 02 Jan 18:30",
+   "date_local": "2027-01-02",
+   "round": "18",
+   "thesportsdb_event": "2506346",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Serie A",
    "home": "Monza",
    "away": "AC Milan",
@@ -655,6 +680,20 @@
    "date_local": "2027-01-02",
    "round": "17",
    "thesportsdb_event": "2482307",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "venue": "RCDE Stadium",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "kickoff_local": "Sat 02 Jan 21:00",
+   "kickoff_pl": "Sat 02 Jan 21:00",
+   "date_local": "2027-01-02",
+   "round": "18",
+   "thesportsdb_event": "2506343",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
@@ -757,6 +796,20 @@
    "crosscheck": null
   },
   {
+   "league": "La Liga",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "venue": "Estadio de la Cerámica",
+   "kickoff_utc": "2027-01-03T13:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 14:00",
+   "kickoff_pl": "Sun 03 Jan 14:00",
+   "date_local": "2027-01-03",
+   "round": "18",
+   "thesportsdb_event": "2506339",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Premier League",
    "home": "Chelsea",
    "away": "Newcastle United",
@@ -827,6 +880,20 @@
    "crosscheck": null
   },
   {
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "venue": "Estadio Santiago Bernabéu",
+   "kickoff_utc": "2027-01-03T15:15:00+00:00",
+   "kickoff_local": "Sun 03 Jan 16:15",
+   "kickoff_pl": "Sun 03 Jan 16:15",
+   "date_local": "2027-01-03",
+   "round": "18",
+   "thesportsdb_event": "2506344",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Ligue 1",
    "home": "Lille",
    "away": "Strasbourg",
@@ -883,6 +950,34 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "La Liga",
+   "home": "Málaga",
+   "away": "Elche",
+   "venue": "Estadio La Rosaleda",
+   "kickoff_utc": "2027-01-03T17:30:00+00:00",
+   "kickoff_local": "Sun 03 Jan 18:30",
+   "kickoff_pl": "Sun 03 Jan 18:30",
+   "date_local": "2027-01-03",
+   "round": "18",
+   "thesportsdb_event": "2506340",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Racing de Santander",
+   "away": "Athletic Bilbao",
+   "venue": "Campos de Sport de El Sardinero",
+   "kickoff_utc": "2027-01-03T17:30:00+00:00",
+   "kickoff_local": "Sun 03 Jan 18:30",
+   "kickoff_pl": "Sun 03 Jan 18:30",
+   "date_local": "2027-01-03",
+   "round": "18",
+   "thesportsdb_event": "2506348",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Serie A",
    "home": "Bologna",
    "away": "Juventus",
@@ -911,6 +1006,34 @@
    "crosscheck": "agrees (date+time)"
   },
   {
+   "league": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Deportivo de A Coruña",
+   "venue": "Estadio Abanca-Balaídos",
+   "kickoff_utc": "2027-01-03T20:00:00+00:00",
+   "kickoff_local": "Sun 03 Jan 21:00",
+   "kickoff_pl": "Sun 03 Jan 21:00",
+   "date_local": "2027-01-03",
+   "round": "18",
+   "thesportsdb_event": "2506341",
+   "flags": [],
+   "crosscheck": "not found in openfootball"
+  },
+  {
+   "league": "La Liga",
+   "home": "Real Betis",
+   "away": "Deportivo Alavés",
+   "venue": "Estadio de La Cartuja",
+   "kickoff_utc": "2027-01-04T20:00:00+00:00",
+   "kickoff_local": "Mon 04 Jan 21:00",
+   "kickoff_pl": "Mon 04 Jan 21:00",
+   "date_local": "2027-01-04",
+   "round": "18",
+   "thesportsdb_event": "2506345",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Eredivisie",
    "home": "Twente",
    "away": "Fortuna Sittard",
@@ -935,6 +1058,34 @@
    "date_local": "2027-01-08",
    "round": "15",
    "thesportsdb_event": "2508857",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Elche",
+   "away": "Getafe",
+   "venue": "Estadio Martínez Valero",
+   "kickoff_utc": "2027-01-08T20:00:00+00:00",
+   "kickoff_local": "Fri 08 Jan 21:00",
+   "kickoff_pl": "Fri 08 Jan 21:00",
+   "date_local": "2027-01-08",
+   "round": "19",
+   "thesportsdb_event": "2506358",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Atlético Madrid",
+   "away": "Racing de Santander",
+   "venue": "Riyadh Air Metropolitano",
+   "kickoff_utc": "2027-01-09T13:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 14:00",
+   "kickoff_pl": "Sat 09 Jan 14:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506349",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
@@ -1093,6 +1244,20 @@
    "crosscheck": null
   },
   {
+   "league": "La Liga",
+   "home": "Deportivo de A Coruña",
+   "away": "Rayo Vallecano",
+   "venue": "Estadio Abanca-Riazor",
+   "kickoff_utc": "2027-01-09T15:15:00+00:00",
+   "kickoff_local": "Sat 09 Jan 16:15",
+   "kickoff_pl": "Sat 09 Jan 16:15",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506356",
+   "flags": [],
+   "crosscheck": "not found in openfootball"
+  },
+  {
    "league": "Eredivisie",
    "home": "Sparta Rotterdam",
    "away": "Excelsior",
@@ -1191,6 +1356,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Levante",
+   "venue": "Estadio Santiago Bernabéu",
+   "kickoff_utc": "2027-01-09T20:00:00+00:00",
+   "kickoff_local": "Sat 09 Jan 21:00",
+   "kickoff_pl": "Sat 09 Jan 21:00",
+   "date_local": "2027-01-09",
+   "round": "19",
+   "thesportsdb_event": "2506354",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Eredivisie",
    "home": "AZ Alkmaar",
    "away": "Heerenveen",
@@ -1229,6 +1408,20 @@
    "date_local": "2027-01-10",
    "round": "19",
    "thesportsdb_event": "2482326",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Deportivo Alavés",
+   "away": "Real Sociedad",
+   "venue": "Estadio de Mendizorroza",
+   "kickoff_utc": "2027-01-10T13:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 14:00",
+   "kickoff_pl": "Sun 10 Jan 14:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506355",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
@@ -1303,6 +1496,34 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "La Liga",
+   "home": "Valencia",
+   "away": "Málaga",
+   "venue": "Estadio de Mestalla",
+   "kickoff_utc": "2027-01-10T15:15:00+00:00",
+   "kickoff_local": "Sun 10 Jan 16:15",
+   "kickoff_pl": "Sun 10 Jan 16:15",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506351",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Real Betis",
+   "venue": "RCDE Stadium",
+   "kickoff_utc": "2027-01-10T15:15:00+00:00",
+   "kickoff_local": "Sun 10 Jan 16:15",
+   "kickoff_pl": "Sun 10 Jan 16:15",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506353",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Primeira Liga",
    "home": "Nacional de Madeira",
    "away": "Gil Vicente",
@@ -1373,6 +1594,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "La Liga",
+   "home": "Athletic Bilbao",
+   "away": "Villarreal",
+   "venue": "San Mamés Barria",
+   "kickoff_utc": "2027-01-10T17:30:00+00:00",
+   "kickoff_local": "Sun 10 Jan 18:30",
+   "kickoff_pl": "Sun 10 Jan 18:30",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506350",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Primeira Liga",
    "home": "Rio Ave",
    "away": "Moreirense",
@@ -1429,6 +1664,20 @@
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
   {
+   "league": "La Liga",
+   "home": "Osasuna",
+   "away": "Barcelona",
+   "venue": "Estadio El Sadar",
+   "kickoff_utc": "2027-01-10T20:00:00+00:00",
+   "kickoff_local": "Sun 10 Jan 21:00",
+   "kickoff_pl": "Sun 10 Jan 21:00",
+   "date_local": "2027-01-10",
+   "round": "19",
+   "thesportsdb_event": "2506357",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
    "league": "Primeira Liga",
    "home": "Braga",
    "away": "Porto",
@@ -1481,6 +1730,20 @@
    "date_local": "2027-01-11",
    "round": "19",
    "thesportsdb_event": "2482319",
+   "flags": [],
+   "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
+  },
+  {
+   "league": "La Liga",
+   "home": "Sevilla",
+   "away": "Celta Vigo",
+   "venue": "Estadio Ramón Sánchez Pizjuán",
+   "kickoff_utc": "2027-01-11T20:00:00+00:00",
+   "kickoff_local": "Mon 11 Jan 21:00",
+   "kickoff_pl": "Mon 11 Jan 21:00",
+   "date_local": "2027-01-11",
+   "round": "19",
+   "thesportsdb_event": "2506352",
    "flags": [],
    "crosscheck": "openfootball has only the nominal matchday date, no kickoff yet"
   },
